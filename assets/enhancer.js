@@ -4148,3 +4148,18 @@
     try {
       if (typeof window.pressfromAPP === 'function' && window.pressfromAPP !== nmPress) {
         window.__NM_SITE_PRESS__ = window.pressfromAPP;
+      }
+      const desc = Object.getOwnPropertyDescriptor(window, 'pressfromAPP');
+      if (!desc || desc.configurable) {
+        Object.defineProperty(window, 'pressfromAPP', {
+          configurable: true,
+          enumerable: true,
+          get: function () { return nmPress; },
+          set: function (fn) {
+            if (typeof fn === 'function' && fn !== nmPress) {
+              window.__NM_SITE_PRESS__ = fn;
+            }
+          }
+        });
+      } else {
+        window.pressfromAPP = nmPress;
