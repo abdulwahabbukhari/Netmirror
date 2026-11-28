@@ -1957,3 +1957,17 @@
     #player .jw-settings-topbar-buttons .jw-icon[aria-expanded="true"]::after {
       content: "";
       position: absolute;
+      left: 3px;
+      right: 3px;
+      bottom: -9px;
+      height: 2.5px;
+      background: #e0525c;
+      border-radius: 2px;
+    }
+    #player .jw-submenu-topbar {
+      background: rgba(255, 255, 255, 0.04) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      text-align: center !important;
+      padding: 4px 0 !important;
+    }
+    #player .jw-submenu-topbar button.jw-settings-content-item {
