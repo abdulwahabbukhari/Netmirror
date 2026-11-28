@@ -1072,3 +1072,17 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     }
     .nm-item-icon.sq {
+      border-radius: 13px;
+    }
+    .nm-item-vsep {
+      width: 1px;
+      height: 28px;
+      background: var(--nm-divider);
+      margin-right: 14px;
+      flex-shrink: 0;
+    }
+
+    .nm-item-text {
+      flex: 1;
+      min-width: 0;
+    }
