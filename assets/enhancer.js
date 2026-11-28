@@ -2349,3 +2349,17 @@
     const isToday = d.toDateString() === now.toDateString();
     const timeStr = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
     return (isToday ? 'Today, ' : d.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ', ') + timeStr;
+  }
+
+  function formatDayHeading(ts) {
+    const d = new Date(ts);
+    const now = new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+    const dayStart = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    const diffDays = Math.round((todayStart - dayStart) / DAY_MS);
+    if (diffDays === 0) return 'Today';
+    if (diffDays === 1) return 'Yesterday';
+    return d.toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' });
+  }
+
+  function openItemFromLibrary(item) {
