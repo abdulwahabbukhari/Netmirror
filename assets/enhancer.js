@@ -1609,3 +1609,17 @@
       backdrop-filter: blur(10px) !important;
       border: 1px solid rgba(255, 255, 255, 0.16) !important;
       padding: 0 !important;
+      z-index: 5 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      color: #fff !important;
+      cursor: pointer !important;
+    }
+    #exampleModalScrollable .btn-close2 {
+      right: 22px !important;
+      left: unset !important;
+      background-size: 14px auto !important;
+    }
+    #exampleModalScrollable .nm-modal-back {
+      left: 22px !important;
