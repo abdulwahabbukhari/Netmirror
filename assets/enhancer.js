@@ -3481,3 +3481,17 @@
   // ==========================================
   function getModalCurrentItem() {
     const modal = document.getElementById('exampleModalScrollable');
+    if (!modal) return null;
+    const id = modal.getAttribute('data-post') || '';
+    if (!id) return null;
+    const title = (modal.querySelector('.model-title')?.textContent || '').trim() || 'Untitled';
+    const dataType = modal.getAttribute('data-type') || '';
+    const type = dataType === 't' ? 'series' : 'movie';
+    return {
+      id: id,
+      title: title,
+      poster: 'https://imgcdn.kim/poster/h/' + id + '.jpg',
+      vPoster: 'https://imgcdn.kim/nf/v/200/' + id + '.jpg',
+      type: type
+    };
+  }
