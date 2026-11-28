@@ -2247,3 +2247,18 @@
     const icon = document.querySelector('.account .profile-icon') || document.querySelector('.account');
     if (!icon || !card) return { dx: 120, dy: -260 };
     const ir = icon.getBoundingClientRect();
+    const cr = card.getBoundingClientRect();
+    const ix = ir.left + ir.width / 2;
+    const iy = ir.top + ir.height / 2;
+    const cx = cr.left + cr.width / 2;
+    const cy = cr.top + cr.height / 2;
+    return { dx: Math.round(ix - cx), dy: Math.round(iy - cy) };
+  }
+
+  function openProfilePopup() {
+    if (profileAnimLock) return;
+    createProfilePopupDOM();
+    const pop = document.getElementById('nm-profile-pop');
+    const card = document.getElementById('nm-profile-card');
+    if (!pop || !card) return;
+    if (pop.classList.contains('open')) return;
