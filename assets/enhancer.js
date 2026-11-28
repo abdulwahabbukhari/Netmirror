@@ -3728,3 +3728,17 @@
 
         pl.on('levels', applyPreferredQuality);
         pl.on('firstFrame', applyPreferredQuality);
+        applyPreferredQuality();
+      } catch (e) {}
+    }, 350);
+  }
+
+  // ==========================================
+  // 10. FLOATING DOCK NAVIGATION & PLAYER VIEWPORT SYNC
+  // ==========================================
+  function getRouteSectionIndex() {
+    const p = (window.location.pathname || '').toLowerCase();
+    if (p.indexOf('series') !== -1) return 1;
+    if (p.indexOf('movie') !== -1) return 2;
+    return 0;
+  }
