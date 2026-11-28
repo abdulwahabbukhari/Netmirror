@@ -3771,3 +3771,18 @@
       const glowWidth = btnRect.width * 1.15;
       ambientFollower.style.width = glowWidth + 'px';
       ambientFollower.style.transform = 'translate3d(' + (centerX - (glowWidth / 2)) + 'px, 0, 0)';
+    }
+    if (topReflectionFollower) {
+      const topWidth = btnRect.width * 0.65;
+      topReflectionFollower.style.width = topWidth + 'px';
+      topReflectionFollower.style.transform = 'translate3d(' + (centerX - (topWidth / 2)) + 'px, 0, 0)';
+    }
+    window.__NM_DOCK_SECTION__ = sectionIdx;
+  }
+
+  window.__NM_SYNC_DOCK__ = updateDockIndicator;
+
+  function getLegacyNavUrl(sectionIdx) {
+    const links = Array.from(document.querySelectorAll('.bottom-navigation-container a.nav-link'));
+    let matchLink = null;
+    if (sectionIdx === 0) {
