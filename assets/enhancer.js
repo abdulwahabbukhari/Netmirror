@@ -3786,3 +3786,17 @@
     const links = Array.from(document.querySelectorAll('.bottom-navigation-container a.nav-link'));
     let matchLink = null;
     if (sectionIdx === 0) {
+      matchLink = links.find(function (a) { return /home/i.test(a.textContent || '') || /home/i.test(a.getAttribute('onclick') || ''); });
+    } else if (sectionIdx === 1) {
+      matchLink = links.find(function (a) { return /series/i.test(a.textContent || '') || /series/i.test(a.getAttribute('onclick') || ''); });
+    } else if (sectionIdx === 2) {
+      matchLink = links.find(function (a) { return /movie/i.test(a.textContent || '') || /movie/i.test(a.getAttribute('onclick') || ''); });
+    }
+    if (matchLink) {
+      const m = (matchLink.getAttribute('onclick') || '').match(/location\.href\s*=\s*['"]([^'"]+)['"]/);
+      if (m) return m[1];
+    }
+    if (sectionIdx === 1) return '/mobile/series?app=1';
+    if (sectionIdx === 2) return '/mobile/movies?app=1';
+    return '/mobile/home?app=1';
+  }
