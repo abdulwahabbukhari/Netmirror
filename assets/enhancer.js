@@ -2436,3 +2436,17 @@
     }
 
     const grid = document.createElement('div');
+    grid.className = 'nm-poster-grid';
+    list.forEach(function (it) {
+      const card = document.createElement('div');
+      card.className = 'nm-grid-card';
+      card.innerHTML = `
+        <img src="${escapeHtml(it.vPoster || it.poster)}" alt="${escapeHtml(it.title)}" loading="lazy" onerror="this.src='${escapeHtml(it.poster)}'">
+        ${isSaved ? '<button type="button" class="nm-grid-remove" aria-label="Remove">✕</button>' : ''}
+      `;
+      if (isSaved) {
+        card.querySelector('.nm-grid-remove').addEventListener('click', function (e) {
+          e.stopPropagation();
+          NMLibrary.removeSaved(it.id);
+          showToast('Removed from Saved');
+          renderSavedGrid(window.__NM_SAVED_TAB__ || 'series');
