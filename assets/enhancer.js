@@ -1260,3 +1260,18 @@
       transition: background 180ms ease;
       flex-shrink: 0;
     }
+    .nm-copy-btn:active {
+      background: var(--nm-pill-bg);
+      color: var(--nm-text);
+    }
+
+    /* App Updates Cards & Crimson Button */
+    .nm-upd-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--nm-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
