@@ -2595,3 +2595,18 @@
     const apkSize = (window.NetMirrorNative && window.NetMirrorNative.getApkSizeMb)
       ? window.NetMirrorNative.getApkSizeMb()
       : '';
+    const sizeText = apkSize ? ' • ' + apkSize : '';
+
+    // Main Settings Screen (Matches photo_1_2026-11-28_22-13-26.jpg + requested section order)
+    const settingsDiv = document.createElement('div');
+    settingsDiv.id = 'nm-settings-screen';
+    settingsDiv.innerHTML = `
+      <div class="nm-settings-topbar">
+        <div class="nm-settings-title-lg">Settings</div>
+        <button type="button" class="nm-top-icon-btn" id="nm-settings-search-btn" aria-label="Search Settings">${ICONS.search}</button>
+      </div>
+      <div class="nm-search-bar-wrap" id="nm-settings-search-wrap">
+        <input type="search" class="nm-search-input" id="nm-settings-search-input" placeholder="Search settings...">
+      </div>
+      <div class="nm-content" id="nm-settings-content">
+        <div class="nm-section-title" data-sec="library">Library &amp; Personalization</div>
