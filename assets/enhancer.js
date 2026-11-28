@@ -2842,3 +2842,18 @@
     appSub.innerHTML = `
       <div class="nm-sub-header">
         <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Appearance</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Theme Mode</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-dark-row">
+            <div class="nm-item-text">
+              <div class="nm-item-title">Dark Mode</div>
+              <div class="nm-item-subtitle" id="nm-dark-status">Grey dark mode enabled</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-dark-checkbox">
+              <span class="nm-slider"></span>
