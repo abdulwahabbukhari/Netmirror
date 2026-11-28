@@ -1246,3 +1246,17 @@
       justify-content: center;
       margin-right: 12px;
       color: var(--nm-subtext);
+      flex-shrink: 0;
+    }
+    .nm-copy-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--nm-subtext);
+      cursor: pointer;
+      transition: background 180ms ease;
+      flex-shrink: 0;
+    }
