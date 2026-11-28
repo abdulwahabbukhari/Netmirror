@@ -2886,3 +2886,17 @@
         </div>
         <div style="font-size:12.5px; color:var(--nm-subtext); margin:12px 10px 0 10px; line-height:1.45;">
           Turning Dark Mode off switches the entire app interface to optimized Light Mode while keeping the video player dark. Enable Follow system to match your device theme automatically.
+        </div>
+      </div>
+    `;
+    document.body.appendChild(appSub);
+
+    // Subpage 5: Video Quality
+    const vqSub = document.createElement('div');
+    vqSub.id = 'nm-sub-quality';
+    vqSub.className = 'nm-subpage';
+    vqSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Video Quality</div>
