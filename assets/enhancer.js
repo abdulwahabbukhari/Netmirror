@@ -1304,3 +1304,17 @@
       background: var(--nm-pill-bg);
       color: var(--nm-text);
     }
+    .nm-upd-action-btn {
+      width: 100%;
+      margin-top: 22px;
+      height: 54px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 120, 140, 0.35);
+      background: linear-gradient(180deg, #6d0c1f 0%, #9b1030 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
