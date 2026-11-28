@@ -3873,3 +3873,17 @@
       </button>
 
       <button type="button" data-section="1" class="nm-dock-item" aria-label="Series">
+        <div class="nm-dock-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8.5 3.5L12 7l3.5-3.5" />
+            <rect x="4" y="7" width="16" height="11" rx="2.2" />
+            <path d="M8.5 21h7" />
+            <path d="M12 18v3" />
+          </svg>
+        </div>
+        <span class="nm-dock-label">Series</span>
+      </button>
+
+      <div class="nm-dock-center">
+        <div class="nm-dock-center-halo"></div>
+        <div class="nm-dock-n-wrap">
