@@ -3510,3 +3510,17 @@
         ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
         : '<img class="svg-icon" src="/mobile/img/plus2222.svg">';
     }
+
+    // Inject N SERIES / N MOVIE badge if empty
+    const badgeWrap = modal.querySelector('.model-film-series-img');
+    const dataType = modal.getAttribute('data-type');
+    if (badgeWrap && !badgeWrap.querySelector('img') && id) {
+      const lbl = dataType === 't' ? 'SERIES' : 'FILM';
+      badgeWrap.innerHTML = '<div class="nm-type-badge"><span class="nm-type-n">N</span><span class="nm-type-lbl">' + lbl + '</span></div>';
+    }
+  }
+
+  function enhanceModalUI() {
+    const modal = document.getElementById('exampleModalScrollable');
+    if (!modal || modal._nmEnhanced) return;
+    modal._nmEnhanced = true;
