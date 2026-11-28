@@ -2566,3 +2566,18 @@
           mq.addEventListener('change', checkSysChange);
         } else if (mq && typeof mq.addListener === 'function') {
           mq.addListener(checkSysChange);
+        }
+      }
+    } catch (e) {}
+
+    window.addEventListener('focus', checkSysChange);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) checkSysChange();
+    });
+    setInterval(checkSysChange, 1500);
+  }
+
+  function syncVideoQualityUI() {
+    const q = getPreferredQuality();
+    document.querySelectorAll('#nm-vq-tabs .nm-capsule-opt').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-q') === q);
