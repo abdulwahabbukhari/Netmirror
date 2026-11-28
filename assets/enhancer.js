@@ -1594,3 +1594,18 @@
       border: 1px solid rgba(255, 255, 255, 0.16) !important;
       border-radius: 8px !important;
       padding: 4px 10px !important;
+      font-size: 12px !important;
+      font-weight: 600 !important;
+      color: #fff !important;
+    }
+    #exampleModalScrollable .btn-close2,
+    #exampleModalScrollable .nm-modal-back {
+      position: absolute !important;
+      top: 22px !important;
+      width: 34px !important;
+      height: 34px !important;
+      border-radius: 50% !important;
+      background-color: rgba(20, 20, 24, 0.62) !important;
+      backdrop-filter: blur(10px) !important;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+      padding: 0 !important;
