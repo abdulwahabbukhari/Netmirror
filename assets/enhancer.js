@@ -2000,3 +2000,18 @@
       background: rgba(255, 255, 255, 0.06) !important;
     }
     #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item.jw-settings-item-active {
+      background: rgba(255, 255, 255, 0.11) !important;
+      border-left: 3px solid #e50914 !important;
+      color: #46d369 !important;
+      font-weight: 700 !important;
+    }
+    #player .jw-settings-item-active::before {
+      content: "\\25B6" !important;
+      margin-left: 0 !important;
+      margin-right: 12px !important;
+      font-size: 11px !important;
+      color: #46d369 !important;
+    }
+
+    /* Branded Toast */
+    #nm-toast {
