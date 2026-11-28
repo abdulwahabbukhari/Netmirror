@@ -1667,3 +1667,17 @@
       font-size: 21px !important;
       font-weight: 700 !important;
       color: var(--nm-text) !important;
+      margin-bottom: 6px !important;
+    }
+    #exampleModalScrollable .model-info {
+      display: flex !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 8px !important;
+      margin-bottom: 10px !important;
+      font-size: 13.5px !important;
+    }
+    #exampleModalScrollable .model-match {
+      color: #22c55e !important;
+      font-weight: 700 !important;
+      margin-right: 0 !important;
