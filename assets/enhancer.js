@@ -1840,3 +1840,18 @@
       color: var(--nm-subtext) !important;
       font-size: 12.5px !important;
     }
+
+    /* Light Mode Modal Specifics */
+    html.nm-theme-light #exampleModalScrollable .modal-content {
+      background-color: #f8f9fa !important;
+      color: #111827 !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-btn-play {
+      background: #111827 !important;
+      color: #ffffff !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-btn-play img {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-btn-download {
+      background: rgba(15, 23, 42, 0.08) !important;
