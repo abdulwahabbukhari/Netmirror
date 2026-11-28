@@ -3974,3 +3974,17 @@
         navigateSectionSpa(getLegacyNavUrl(sec), sec);
       });
     });
+
+    requestAnimationFrame(function () {
+      updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+    });
+  }
+
+  function setupBottomNav() {
+    if (window.__NM_NAV_HOOKED__) return;
+    window.__NM_NAV_HOOKED__ = true;
+
+    window.addEventListener('resize', function () {
+      const idx = window.__NM_SETTINGS_OPEN__ ? 3 : (typeof window.__NM_DOCK_SECTION__ === 'number' ? window.__NM_DOCK_SECTION__ : getRouteSectionIndex());
+      updateDockIndicator(idx);
+    });
