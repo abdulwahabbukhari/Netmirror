@@ -1783,3 +1783,17 @@
     }
     #exampleModalScrollable .model-morethis .model-col {
       border: none !important;
+      padding: 10px 8px !important;
+      border-radius: 999px !important;
+      font-size: 13.5px !important;
+      font-weight: 600 !important;
+      color: var(--nm-subtext) !important;
+      transition: all 240ms ease !important;
+      white-space: nowrap !important;
+    }
+    #exampleModalScrollable .model-morethis .model-col.active {
+      background: #b9101a !important;
+      color: #ffffff !important;
+      border-bottom: none !important;
+      box-shadow: 0 4px 14px rgba(185, 16, 26, 0.45) !important;
+    }
