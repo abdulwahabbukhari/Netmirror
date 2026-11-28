@@ -389,3 +389,18 @@
       pointer-events: none;
       filter: grayscale(0.2);
       transition: opacity 260ms ease;
+    }
+
+    /* 1. Suppress legacy ad elements, legacy floating popups, and clutter */
+    .info2, .adboxing, .dark-bg, #ad-banner-test, .appdownload, .app-download,
+    #setting-box, #loginform, div[style*="max-width:700px"][style*="position:fixed"],
+    div[style*="background:rgb(255,0,0)"],
+    #exampleModalScrollable .btn-close-moveable,
+    #exampleModalScrollable .scroll-box {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+      height: 0 !important;
+      max-height: 0 !important;
+      overflow: hidden !important;
