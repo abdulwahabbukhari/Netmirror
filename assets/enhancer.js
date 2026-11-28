@@ -404,3 +404,17 @@
       height: 0 !important;
       max-height: 0 !important;
       overflow: hidden !important;
+    }
+
+    /* 2. Global Smooth Scrolling & Hardware Acceleration */
+    * {
+      -webkit-tap-highlight-color: transparent !important;
+      -webkit-font-smoothing: antialiased !important;
+      box-sizing: border-box !important;
+    }
+
+    html, body {
+      scroll-behavior: smooth !important;
+      overscroll-behavior-y: contain !important;
+      background-color: var(--nm-bg-site) !important;
+      color: var(--nm-text) !important;
