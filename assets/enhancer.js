@@ -2189,3 +2189,18 @@
     const ifr = document.createElement('iframe');
     ifr.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0.01;bottom:-999px;pointer-events:none;';
     ifr.src = userverUrl;
+    document.body.appendChild(ifr);
+
+    let attempts = 0;
+    const poller = setInterval(function () {
+      attempts++;
+      fetch('/mobile/verify2.php', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+          'X-Requested-With': 'XMLHttpRequest'
+        },
+        body: 'verify=' + encodeURIComponent(addhash)
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
