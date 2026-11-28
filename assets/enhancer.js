@@ -3016,3 +3016,18 @@
     document.body.appendChild(updatesSub);
 
     // Subpage 8: Advanced (Refresh Rate)
+    const advSub = document.createElement('div');
+    advSub.id = 'nm-sub-advanced';
+    advSub.className = 'nm-subpage';
+    advSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Advanced</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Display Refresh Rate</div>
+        <div class="nm-card-group" id="nm-refresh-options">
+          <div class="nm-radio-item" data-rate="60">
+            <div class="nm-radio-circle"></div>
