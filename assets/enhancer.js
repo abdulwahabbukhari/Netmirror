@@ -665,3 +665,18 @@
     /* ==========================================
        LIGHT MODE COMPLETE SITE RESTYLING (EXCLUDES VIDEO PLAYER)
        ========================================== */
+    html.nm-theme-light body,
+    html.nm-theme-light .app {
+      background: #f4f5f7 !important;
+      color: #111827 !important;
+    }
+    html.nm-theme-light .app a,
+    html.nm-theme-light .app span,
+    html.nm-theme-light .app h2,
+    html.nm-theme-light .app h4,
+    html.nm-theme-light .app p,
+    html.nm-theme-light .tray-container .tray-wrapper .tray-carousel .tray-title .tray-link,
+    html.nm-theme-light #top10 span,
+    html.nm-theme-light .ott-list .ott-head {
+      color: #111827 !important;
+    }
