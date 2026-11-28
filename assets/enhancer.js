@@ -2465,3 +2465,17 @@
   function renderLikesGrid(cat) {
     window.__NM_LIKES_TAB__ = cat || 'series';
     const tab = window.__NM_LIKES_TAB__;
+    document.querySelectorAll('#nm-likes-tabs .nm-capsule-opt').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-cat') === tab);
+    });
+    const list = NMLibrary.getLikes(tab);
+    renderCategoryGrid(
+      'nm-likes-grid',
+      list,
+      'No Liked ' + (tab === 'series' ? 'Series' : 'Movies') + ' Yet',
+      'Likes system is currently under development and will be connected in the next update.',
+      false
+    );
+  }
+
+  function renderSavedGrid(cat) {
