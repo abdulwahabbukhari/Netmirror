@@ -123,9 +123,168 @@
     .end annotation
 
     .line 33
-    const-string v0, "3.4.1"
+    const-string v0, "3.5.0"
 
     return-object v0
+.end method
+
+.method public getApkSizeMb()Ljava/lang/String;
+    .locals 6
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    const-string v0, ""
+
+    iget-object v1, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    if-nez v1, :cond_0
+
+    return-object v0
+
+    :cond_0
+    :try_start_0
+    invoke-virtual {v1}, Landroid/app/Activity;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+
+    move-result-object v1
+
+    iget-object v1, v1, Landroid/content/pm/ApplicationInfo;->sourceDir:Ljava/lang/String;
+
+    if-nez v1, :cond_1
+
+    return-object v0
+
+    :cond_1
+    new-instance v2, Ljava/io/File;
+
+    invoke-direct {v2, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Ljava/io/File;->length()J
+
+    move-result-wide v1
+
+    long-to-double v1, v1
+
+    const-wide/high16 v3, 0x4130000000000000L    # 1048576.0
+
+    div-double/2addr v1, v3
+
+    sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    const-string v4, "%.1f MB"
+
+    const/4 v5, 0x1
+
+    new-array v5, v5, [Ljava/lang/Object;
+
+    invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    aput-object v1, v5, v2
+
+    invoke-static {v3, v4, v5}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v1
+
+    return-object v0
+.end method
+
+.method public shareText(Ljava/lang/String;)V
+    .locals 2
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    if-eqz v0, :cond_1
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;
+
+    invoke-direct {v1, p0, p1}, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;-><init>(Lcom/reactnativecommunity/webview/NetMirrorBridge;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public isSystemDarkMode()Z
+    .locals 3
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-static {}, Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/content/res/Configuration;->uiMode:I
+
+    and-int/lit8 v1, v1, 0x30
+
+    const/16 v2, 0x20
+
+    if-ne v1, v2, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    iget-object v1, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    if-eqz v1, :cond_1
+
+    const-string v2, "uimode"
+
+    invoke-virtual {v1, v2}, Landroid/app/Activity;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/app/UiModeManager;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/app/UiModeManager;->getNightMode()I
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_1
+
+    const/4 v0, 0x1
+
+    :cond_1
+    return v0
+
+    :catchall_0
+    move-exception v1
+
+    return v0
 .end method
 
 .method public getCurrentRefreshRate()I
