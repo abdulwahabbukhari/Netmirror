@@ -317,3 +317,17 @@
       --nm-card: rgba(255, 255, 255, 0.045);
       --nm-card-glass: rgba(14, 14, 18, 0.94);
       --nm-card-solid: #0a0a0d;
+      --nm-border: rgba(255, 255, 255, 0.09);
+      --nm-divider: rgba(255, 255, 255, 0.07);
+      --nm-text: #ffffff;
+      --nm-subtext: #9ca3af;
+      --nm-muted: #6b7280;
+      --nm-accent: #e50914;
+      --nm-switch-off: rgba(120, 120, 128, 0.36);
+      --nm-switch-on: #2f7cf6;
+      --nm-nav-bg: rgba(0, 0, 0, 0.96);
+      --nm-blob-opacity: 0;
+      --nm-pill-bg: rgba(255, 255, 255, 0.06);
+      --nm-pill-border: rgba(255, 255, 255, 0.13);
+      --nm-shadow: 0 12px 32px rgba(0, 0, 0, 0.85);
+    }
