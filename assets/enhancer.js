@@ -970,3 +970,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      color: var(--nm-text);
+      cursor: pointer;
+      background: transparent;
+      border: none;
+      transition: background 180ms ease, transform 180ms ease;
+    }
+    .nm-sub-back:active {
+      background: var(--nm-pill-bg);
+      transform: scale(0.9);
+    }
+    .nm-sub-title {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
