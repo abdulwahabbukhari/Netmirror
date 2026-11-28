@@ -926,3 +926,18 @@
       position: relative;
       z-index: 10;
       display: none;
+    }
+    .nm-search-bar-wrap.open {
+      display: block;
+    }
+    .nm-search-input {
+      width: 100%;
+      height: 44px;
+      border-radius: 14px;
+      border: 1px solid var(--nm-border);
+      background: var(--nm-card-glass);
+      color: var(--nm-text);
+      padding: 0 40px 0 16px;
+      font-size: 15px;
+      outline: none;
+      -webkit-user-select: text !important;
