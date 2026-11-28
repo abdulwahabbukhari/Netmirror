@@ -3103,3 +3103,18 @@
         if (titleEl) titleEl.style.display = visibleCount ? '' : 'none';
       });
     }
+
+    // Multi-level subpage stack helpers
+    const subpageStack = [];
+    window.__NM_SUBPAGE_STACK__ = subpageStack;
+
+    function closeDropdowns() {
+      document.querySelectorAll('.nm-sub-dropdown').forEach(function (d) { d.classList.remove('open'); });
+    }
+
+    function openSubpage(subId) {
+      closeDropdowns();
+      const sub = document.getElementById(subId);
+      if (!sub) return;
+      const existingIdx = subpageStack.indexOf(subId);
+      if (existingIdx !== -1) {
