@@ -1376,3 +1376,18 @@
       gap: 12px;
       padding: 10px;
       border-radius: 14px;
+      background: var(--nm-card);
+      border: 1px solid var(--nm-border);
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+    .nm-hist-row:active {
+      transform: scale(0.98);
+      background: var(--nm-surface-2);
+    }
+    .nm-hist-thumb {
+      width: 132px;
+      height: 74px;
+      border-radius: 10px;
+      object-fit: cover;
