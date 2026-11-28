@@ -2044,3 +2044,17 @@
     /* Loading Overlay */
     #nm-seamless-loader {
       position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      background: radial-gradient(circle at center, var(--nm-surface) 0%, var(--nm-bg) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999999;
+      transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nm-logo-glow {
+      width: 72px;
+      height: 72px;
