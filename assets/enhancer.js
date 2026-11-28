@@ -56,3 +56,17 @@
       effectiveAmoled: effectiveAmoled
     };
   }
+
+  function applyThemeClasses(animate) {
+    var st = getThemeState();
+    var root = document.documentElement;
+    if (!root) return st;
+    var targetClass = !st.dark
+      ? 'nm-theme-light'
+      : (st.effectiveAmoled ? 'nm-theme-amoled' : 'nm-theme-dark');
+
+    if (animate === true && !root.classList.contains(targetClass)) {
+      root.classList.add('nm-theme-animating');
+      clearTimeout(window.__NM_THEME_ANIM_TIMER__);
+      window.__NM_THEME_ANIM_TIMER__ = setTimeout(function () {
+        root.classList.remove('nm-theme-animating');
