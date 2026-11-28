@@ -2769,3 +2769,18 @@
       </div>
     `;
     document.body.appendChild(appHubSub);
+
+    // Subpage 1: History
+    const histSub = document.createElement('div');
+    histSub.id = 'nm-sub-history';
+    histSub.className = 'nm-subpage';
+    histSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">History</div>
+        </div>
+        <div class="nm-sub-menu-wrap">
+          <button type="button" class="nm-top-icon-btn" id="nm-hist-menu-btn">${ICONS.dots}</button>
+          <div class="nm-sub-dropdown" id="nm-hist-dropdown">
+            <div class="nm-sub-dropdown-item" id="nm-hist-clear-btn">Clear watch history</div>
