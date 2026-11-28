@@ -70,3 +70,17 @@
       clearTimeout(window.__NM_THEME_ANIM_TIMER__);
       window.__NM_THEME_ANIM_TIMER__ = setTimeout(function () {
         root.classList.remove('nm-theme-animating');
+      }, 420);
+    }
+
+    root.classList.remove('nm-theme-dark', 'nm-theme-amoled', 'nm-theme-light');
+    root.classList.add(targetClass);
+    return st;
+  }
+
+  applyThemeClasses(false);
+
+  // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
+  if (typeof window.__NM_REASSERT__ === 'function') {
+    window.__NM_REASSERT__();
+  }
