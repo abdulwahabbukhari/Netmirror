@@ -4018,3 +4018,17 @@
       e.stopPropagation();
 
       if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
+        window.__NM_CLOSE_SETTINGS__();
+      }
+      const sec = targetUrl.toLowerCase().includes('series') ? 1 : (targetUrl.toLowerCase().includes('movie') ? 2 : 0);
+      updateDockIndicator(sec);
+      navigateSectionSpa(targetUrl, sec);
+    }, true);
+  }
+
+  function setupPlayerNavSync() {
+    if (window.__NM_PLAYERN_HOOKED__) return;
+    window.__NM_PLAYERN_HOOKED__ = true;
+
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
