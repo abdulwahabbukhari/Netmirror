@@ -2799,3 +2799,17 @@
     likesSub.className = 'nm-subpage';
     likesSub.innerHTML = `
       <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Likes</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-capsule-bar" id="nm-likes-tabs">
+          <div class="nm-capsule-opt active" data-cat="series">Series</div>
+          <div class="nm-capsule-opt" data-cat="movie">Movies</div>
+        </div>
+        <div id="nm-likes-grid"></div>
+      </div>
+    `;
+    document.body.appendChild(likesSub);
