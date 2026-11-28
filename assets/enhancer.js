@@ -491,3 +491,17 @@
         inset 0 -1px 1px rgba(255, 255, 255, 0.04);
       transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1), opacity 260ms ease;
     }
+
+    html.nm-theme-amoled #nm-floating-dock {
+      background: linear-gradient(180deg, rgba(16, 18, 22, 0.94) 0%, rgba(6, 7, 10, 0.98) 100%);
+    }
+
+    html.nm-theme-light #nm-floating-dock {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.90) 0%, rgba(244, 245, 248, 0.95) 100%);
+      border: 1.5px solid rgba(15, 23, 42, 0.10);
+      box-shadow:
+        0 14px 36px rgba(15, 23, 42, 0.16),
+        inset 0 1px 1px rgba(255, 255, 255, 0.95);
+    }
+
+    body.overflow3 #nm-floating-dock,
