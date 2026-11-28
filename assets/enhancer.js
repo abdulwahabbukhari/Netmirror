@@ -1913,3 +1913,18 @@
       box-shadow: -12px 0 36px rgba(0, 0, 0, 0.55) !important;
       width: 50% !important;
       max-width: 50% !important;
+      height: calc(100% - 56px) !important;
+      max-height: calc(100% - 56px) !important;
+      top: 0 !important;
+      right: 0 !important;
+      bottom: auto !important;
+      border-radius: 0 !important;
+      padding: 0 !important;
+    }
+    #player .jw-settings-topbar {
+      background: rgba(14, 14, 18, 0.42) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+      height: 54px !important;
+      padding: 0 12px !important;
+      display: flex !important;
+      align-items: center !important;
