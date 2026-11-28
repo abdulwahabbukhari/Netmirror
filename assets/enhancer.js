@@ -3902,3 +3902,17 @@
               </linearGradient>
               <linearGradient id="nmDockDiagGrad" x1="25" y1="12" x2="78" y2="98" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#FF381C" />
+                <stop offset="45%" stop-color="#FF1E1E" />
+                <stop offset="85%" stop-color="#E60B19" />
+                <stop offset="100%" stop-color="#FF3B1F" />
+              </linearGradient>
+              <filter id="nmDockDiagShadow" x="10%" y="0%" width="80%" height="100%">
+                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.65" />
+              </filter>
+            </defs>
+            <circle cx="50" cy="55" r="39" fill="url(#nmDockLeftGrad)" opacity="0.16" />
+            <path d="M18 32 C18 16, 26 12, 39 12 L39 98 C27 98, 18 93, 18 82 Z" fill="url(#nmDockLeftGrad)" />
+            <path d="M23 22 V92 M27 16 V95 M31 14 V96 M35 13 V97" stroke="#FF735C" stroke-width="0.9" stroke-opacity="0.35" />
+            <path d="M61 12 L82 12 C82 12, 82 68, 82 82 C82 93, 75 98, 61 98 Z" fill="url(#nmDockRightGrad)" />
+            <path d="M65 13 V96 M69 13 V96 M73 13 V94 M77 13 V89" stroke="#FF85D0" stroke-width="0.9" stroke-opacity="0.35" />
+            <path d="M61 12.8 L82 12.8" stroke="#C86BFF" stroke-width="1.6" stroke-linecap="round" />
