@@ -912,3 +912,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease;
+      flex-shrink: 0;
+    }
+    .nm-top-icon-btn:active {
+      transform: scale(0.9);
+      background: var(--nm-surface-2);
+    }
+
+    .nm-search-bar-wrap {
+      padding: 0 20px 10px 20px;
+      position: relative;
+      z-index: 10;
+      display: none;
