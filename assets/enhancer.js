@@ -3249,3 +3249,17 @@
       const nextDark = !darkCb.checked;
       setThemePreferences({ dark: nextDark, amoled: nextDark ? amoledCb.checked : false });
     });
+    darkCb.addEventListener('change', function (e) {
+      e.stopPropagation();
+      if (darkCb.disabled) return;
+      setThemePreferences({ dark: darkCb.checked, amoled: darkCb.checked ? amoledCb.checked : false });
+    });
+
+    document.getElementById('nm-follow-sys-row').addEventListener('click', function (e) {
+      if (e.target.closest('.nm-switch')) return;
+      setThemePreferences({ followSystem: !followCb.checked });
+    });
+    followCb.addEventListener('change', function (e) {
+      e.stopPropagation();
+      setThemePreferences({ followSystem: followCb.checked });
+    });
