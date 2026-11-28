@@ -578,3 +578,18 @@
       width: 100%;
       padding: 2px 0 0 0;
       margin: 0;
+      background: transparent;
+      border: none;
+      outline: none;
+      cursor: pointer;
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .nm-dock-item:active {
+      transform: scale(0.92);
+    }
+
+    .nm-dock-icon {
+      color: #8c9bae;
+      margin-bottom: 4px;
+      display: flex;
