@@ -1101,3 +1101,17 @@
     }
 
     .nm-chevron {
+      color: var(--nm-muted);
+      display: flex;
+      align-items: center;
+      margin-left: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Blue iOS/OneUI style Capsule Switch */
+    .nm-switch {
+      position: relative;
+      display: inline-block;
+      width: 54px;
+      height: 32px;
+      flex-shrink: 0;
