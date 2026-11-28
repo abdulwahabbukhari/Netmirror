@@ -3205,3 +3205,17 @@
       e.stopPropagation();
       document.getElementById('nm-hist-dropdown').classList.toggle('open');
     });
+    document.getElementById('nm-hist-clear-btn').addEventListener('click', function () {
+      closeDropdowns();
+      NMLibrary.clearHistory();
+      renderHistoryList();
+      showToast('Watch history cleared');
+    });
+
+    // Likes & Saved capsule tabs
+    document.querySelectorAll('#nm-likes-tabs .nm-capsule-opt').forEach(function (el) {
+      el.addEventListener('click', function () { renderLikesGrid(el.getAttribute('data-cat')); });
+    });
+    document.querySelectorAll('#nm-saved-tabs .nm-capsule-opt').forEach(function (el) {
+      el.addEventListener('click', function () { renderSavedGrid(el.getAttribute('data-cat')); });
+    });
