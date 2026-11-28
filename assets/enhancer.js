@@ -99,3 +99,18 @@
       if (!raw) return fallback;
       const parsed = JSON.parse(raw);
       return Array.isArray(parsed) ? parsed : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  function safeSaveJson(key, arr) {
+    try {
+      localStorage.setItem(key, JSON.stringify(arr));
+      return true;
+    } catch (e) {
+      if (key === 'nm_history' && Array.isArray(arr) && arr.length > 50) {
+        try {
+          localStorage.setItem(key, JSON.stringify(arr.slice(0, 50)));
+          return true;
+        } catch (e2) {}
