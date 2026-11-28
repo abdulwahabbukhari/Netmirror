@@ -2828,3 +2828,17 @@
       <div class="nm-content">
         <div class="nm-capsule-bar" id="nm-saved-tabs">
           <div class="nm-capsule-opt active" data-cat="series">Series</div>
+          <div class="nm-capsule-opt" data-cat="movie">Movies</div>
+        </div>
+        <div id="nm-saved-grid"></div>
+      </div>
+    `;
+    document.body.appendChild(savedSub);
+
+    // Subpage 4: Appearance
+    const appSub = document.createElement('div');
+    appSub.id = 'nm-sub-appearance';
+    appSub.className = 'nm-subpage';
+    appSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
