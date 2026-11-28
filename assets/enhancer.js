@@ -2900,3 +2900,18 @@
         <div class="nm-sub-left">
           <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
           <div class="nm-sub-title">Video Quality</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Playback Preference</div>
+        <div class="nm-card-group" style="padding:18px 16px;">
+          <div class="nm-item-title" style="margin-bottom:4px;">Select Video Quality</div>
+          <div class="nm-item-subtitle" style="margin-bottom:14px;">Automatically selects preferred stream quality when available</div>
+          <div class="nm-capsule-bar" id="nm-vq-tabs" style="margin-bottom:0;">
+            <div class="nm-capsule-opt" data-q="low">Low</div>
+            <div class="nm-capsule-opt" data-q="medium">Medium</div>
+            <div class="nm-capsule-opt" data-q="high">High</div>
+          </div>
+        </div>
+      </div>
+    `;
