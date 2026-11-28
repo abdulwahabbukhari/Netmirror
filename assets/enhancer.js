@@ -1536,3 +1536,17 @@
       font-size: 19px;
       font-weight: 800;
       color: var(--nm-text);
+      line-height: 1.3;
+      margin-top: 4px;
+    }
+    #nm-profile-sub {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #34d399;
+      font-size: 12.5px;
