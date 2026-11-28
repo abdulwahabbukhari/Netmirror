@@ -3611,3 +3611,18 @@
       }
 
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
+        const origPlay = window.playerstart;
+        const wrappedPlay = function (videoId) {
+          recordWatchHistory(videoId);
+          const res = origPlay.apply(this, arguments);
+          attachPlayerQualityHook();
+          return res;
+        };
+        wrappedPlay._nmWrapped = true;
+        window.playerstart = wrappedPlay;
+      }
+    }
+
+    wrapSiteFns();
+    setTimeout(wrapSiteFns, 800);
+    setTimeout(wrapSiteFns, 2500);
