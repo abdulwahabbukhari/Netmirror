@@ -520,3 +520,18 @@
       left: 0;
       pointer-events: none;
       transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    #nm-dock-ambient {
+      top: 0;
+      bottom: 0;
+      height: 100%;
+      width: 80px;
+      z-index: 0;
+      background: radial-gradient(
+        circle at 50% 60%,
+        rgba(255, 38, 24, 0.28) 0%,
+        rgba(255, 38, 24, 0.12) 40%,
+        rgba(255, 38, 24, 0) 72%
+      );
