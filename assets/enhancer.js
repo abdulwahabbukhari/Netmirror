@@ -3466,3 +3466,18 @@
       document.querySelectorAll('#nm-refresh-options .nm-radio-item').forEach(function (el) {
         el.classList.toggle('selected', el.getAttribute('data-rate') === String(rate));
       });
+    }
+
+    // Close open dropdowns when tapping outside
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.nm-sub-menu-wrap')) {
+        closeDropdowns();
+      }
+    });
+  }
+
+  // ==========================================
+  // 9. DETAILS MODAL REDESIGN & MY LIST / SHARE / HISTORY HOOKS
+  // ==========================================
+  function getModalCurrentItem() {
+    const modal = document.getElementById('exampleModalScrollable');
