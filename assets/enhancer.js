@@ -1681,3 +1681,18 @@
       color: #22c55e !important;
       font-weight: 700 !important;
       margin-right: 0 !important;
+    }
+    #exampleModalScrollable .model-year,
+    #exampleModalScrollable .model-runtime {
+      color: var(--nm-text) !important;
+      margin-right: 0 !important;
+    }
+    #exampleModalScrollable .model-ua {
+      background: var(--nm-pill-bg) !important;
+      border: 1px solid var(--nm-pill-border) !important;
+      color: var(--nm-subtext) !important;
+      padding: 2px 6px !important;
+      border-radius: 4px !important;
+      font-size: 10.5px !important;
+      margin-right: 0 !important;
+    }
