@@ -3321,3 +3321,18 @@
     // App Info Copy & Menu
     document.getElementById('nm-copy-pkg-row').addEventListener('click', function () {
       copyToClipboard('app.netmirror.nmv2', 'Package name copied');
+    });
+    document.getElementById('nm-info-menu-btn').addEventListener('click', function (e) {
+      e.stopPropagation();
+      document.getElementById('nm-info-dropdown').classList.toggle('open');
+    });
+    document.getElementById('nm-info-copy-all').addEventListener('click', function () {
+      closeDropdowns();
+      copyToClipboard(
+        'NetMirror v' + NM_VERSION + ' (Build ' + NM_BUILD + ' - ' + NM_CHANNEL + ')\nPackage: app.netmirror.nmv2\nTarget SDK: Android 15 (API 35)\nDeveloper: smartworldarafath',
+        'App details copied'
+      );
+    });
+
+    // App Updates Menu & GitHub Checker
+    document.getElementById('nm-upd-menu-btn').addEventListener('click', function (e) {
