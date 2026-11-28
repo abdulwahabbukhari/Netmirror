@@ -2276,3 +2276,18 @@
     requestAnimationFrame(function () {
       pop.classList.add('open');
       card.style.transition = 'transform 420ms cubic-bezier(0.16, 1, 0.3, 1), opacity 300ms ease';
+      card.style.transform = 'translate(0px, 0px) scale(1)';
+      card.style.opacity = '1';
+      setTimeout(function () { profileAnimLock = false; }, 430);
+    });
+  }
+
+  function closeProfilePopup() {
+    const pop = document.getElementById('nm-profile-pop');
+    const card = document.getElementById('nm-profile-card');
+    if (!pop || !pop.classList.contains('visible')) return;
+    if (profileAnimLock && !pop.classList.contains('open')) return;
+
+    profileAnimLock = true;
+    const d = getAccountOriginDelta(card);
+    pop.classList.remove('open');
