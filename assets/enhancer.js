@@ -1231,3 +1231,18 @@
     }
     .nm-pill-badge.green {
       background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #34d399;
+    }
+    html.nm-theme-light .nm-pill-badge.green {
+      color: #059669;
+    }
+
+    .nm-spec-icon {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 12px;
+      color: var(--nm-subtext);
