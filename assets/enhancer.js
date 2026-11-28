@@ -2305,3 +2305,18 @@
       card.style.transform = 'translate(0px, 0px) scale(1)';
       card.style.opacity = '0';
       profileAnimLock = false;
+    }
+    card.addEventListener('transitionend', cleanup, { once: true });
+    setTimeout(cleanup, 380);
+  }
+
+  function setupProfileClickHook() {
+    if (window.__NM_PROFILE_HOOKED__) return;
+    window.__NM_PROFILE_HOOKED__ = true;
+    document.addEventListener('click', function (e) {
+      const acc = e.target.closest('.account');
+      if (!acc) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
+      openProfilePopup();
