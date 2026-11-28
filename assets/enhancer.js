@@ -505,3 +505,18 @@
     }
 
     body.overflow3 #nm-floating-dock,
+    body.nm-player-active #nm-floating-dock,
+    body:has(#player:not(.hide)) #nm-floating-dock,
+    body:has(#jw.jwplayer) #nm-floating-dock {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+      transform: translateX(-50%) translateY(140%) !important;
+    }
+
+    .nm-dock-follower {
+      position: absolute;
+      left: 0;
+      pointer-events: none;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
