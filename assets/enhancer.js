@@ -607,3 +607,18 @@
     .nm-dock-label {
       color: #8c9bae;
       font-size: 11px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      transition: color 0.4s cubic-bezier(0.22, 1, 0.36, 1), text-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.nm-theme-light .nm-dock-icon,
+    html.nm-theme-light .nm-dock-label {
+      color: #64748b;
+    }
+
+    .nm-dock-item.active .nm-dock-icon {
+      color: #ff2a1f !important;
+      filter: drop-shadow(0 0 8px rgba(255, 42, 31, 0.65));
+      transform: translateY(-1px);
