@@ -3844,3 +3844,17 @@
       } else {
         window.location.href = targetUrl;
       }
+    })
+    .catch(function () {
+      window.location.href = targetUrl;
+    });
+  }
+
+  function createFloatingDock() {
+    if (!document.body || document.getElementById('nm-floating-dock')) return;
+    if (!document.querySelector('.bottom-navigation-container')) return;
+
+    const dock = document.createElement('nav');
+    dock.id = 'nm-floating-dock';
+    dock.setAttribute('aria-label', 'Primary Navigation');
+    dock.innerHTML = `
