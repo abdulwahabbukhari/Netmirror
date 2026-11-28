@@ -3307,3 +3307,17 @@
       })
       .catch(function () {
         showToast('Error toggling 1080p setting');
+      });
+    }
+    document.getElementById('nm-1080p-row').addEventListener('click', function (e) {
+      if (e.target.closest('.nm-switch')) return;
+      toggleHdQuality();
+    });
+    hdCheckbox.addEventListener('change', function (e) {
+      e.stopPropagation();
+      toggleHdQuality();
+    });
+
+    // App Info Copy & Menu
+    document.getElementById('nm-copy-pkg-row').addEventListener('click', function () {
+      copyToClipboard('app.netmirror.nmv2', 'Package name copied');
