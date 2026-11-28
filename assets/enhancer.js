@@ -2204,3 +2204,16 @@
       })
       .then(function (r) { return r.json(); })
       .then(function (res) {
+        if (res && res.statusup === 'All Done') {
+          clearInterval(poller);
+          location.reload();
+        }
+      })
+      .catch(function () {});
+
+      if (attempts >= 25) {
+        clearInterval(poller);
+        location.reload();
+      }
+    }, 2000);
+  }
