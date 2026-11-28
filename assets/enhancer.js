@@ -2479,3 +2479,17 @@
   }
 
   function renderSavedGrid(cat) {
+    window.__NM_SAVED_TAB__ = cat || 'series';
+    const tab = window.__NM_SAVED_TAB__;
+    document.querySelectorAll('#nm-saved-tabs .nm-capsule-opt').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-cat') === tab);
+    });
+    const list = NMLibrary.getSaved(tab);
+    renderCategoryGrid(
+      'nm-saved-grid',
+      list,
+      'No Saved ' + (tab === 'series' ? 'Series' : 'Movies') + ' Yet',
+      'Tap "My List" inside any movie or series to save it here.',
+      true
+    );
+  }
