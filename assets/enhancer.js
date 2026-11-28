@@ -984,3 +984,18 @@
       font-size: 26px;
       font-weight: 700;
       letter-spacing: -0.3px;
+      color: var(--nm-text);
+    }
+
+    .nm-sub-menu-wrap {
+      position: relative;
+    }
+    .nm-sub-dropdown {
+      position: absolute;
+      right: 0;
+      top: 46px;
+      min-width: 170px;
+      background: var(--nm-surface);
+      border: 1px solid var(--nm-border);
+      border-radius: 14px;
+      box-shadow: var(--nm-shadow);
