@@ -27,3 +27,17 @@
     } catch (e) {}
     try {
       return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    } catch (e2) {
+      return true;
+    }
+  }
+
+  function getThemeState() {
+    var dark = localStorage.getItem('nm_theme_dark');
+    if (dark === null) { dark = '1'; localStorage.setItem('nm_theme_dark', '1'); }
+    var follow = localStorage.getItem('nm_theme_follow_system');
+    if (follow === null) { follow = '0'; localStorage.setItem('nm_theme_follow_system', '0'); }
+    var amoled = localStorage.getItem('nm_theme_amoled');
+    if (amoled === null) { amoled = '0'; localStorage.setItem('nm_theme_amoled', '0'); }
+
+    var manualDark = dark === '1';
