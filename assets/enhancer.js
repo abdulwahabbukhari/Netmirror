@@ -680,3 +680,17 @@
     html.nm-theme-light .ott-list .ott-head {
       color: #111827 !important;
     }
+    html.nm-theme-light .header:not(.hhide) {
+      background: linear-gradient(#f4f5f7 5%, rgba(244,245,247,0.72) 55%, rgba(244,245,247,0) 98%) !important;
+    }
+    html.nm-theme-light .header.hhide .nav-container {
+      background: rgba(255, 255, 255, 0.88) !important;
+      backdrop-filter: blur(18px) !important;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+    }
+    html.nm-theme-light .search-container .searchIcon .search-icon {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light .cat-head {
+      text-shadow: none !important;
+    }
