@@ -2813,3 +2813,18 @@
       </div>
     `;
     document.body.appendChild(likesSub);
+
+    // Subpage 3: Saved
+    const savedSub = document.createElement('div');
+    savedSub.id = 'nm-sub-saved';
+    savedSub.className = 'nm-subpage';
+    savedSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Saved</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-capsule-bar" id="nm-saved-tabs">
+          <div class="nm-capsule-opt active" data-cat="series">Series</div>
