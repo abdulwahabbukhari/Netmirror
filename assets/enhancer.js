@@ -302,3 +302,18 @@
       --nm-accent: #e50914;
       --nm-switch-off: rgba(120, 120, 128, 0.42);
       --nm-switch-on: #2f7cf6;
+      --nm-nav-bg: rgba(18, 18, 22, 0.94);
+      --nm-blob-opacity: 1;
+      --nm-pill-bg: rgba(255, 255, 255, 0.08);
+      --nm-pill-border: rgba(255, 255, 255, 0.15);
+      --nm-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+    }
+
+    html.nm-theme-amoled {
+      --nm-bg: #000000;
+      --nm-bg-site: #000000;
+      --nm-surface: #09090b;
+      --nm-surface-2: #121216;
+      --nm-card: rgba(255, 255, 255, 0.045);
+      --nm-card-glass: rgba(14, 14, 18, 0.94);
+      --nm-card-solid: #0a0a0d;
