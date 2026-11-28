@@ -1013,3 +1013,18 @@
       font-weight: 600;
       color: var(--nm-text);
       cursor: pointer;
+    }
+    .nm-sub-dropdown-item:active {
+      background: var(--nm-pill-bg);
+    }
+
+    .nm-content {
+      position: relative;
+      z-index: 2;
+      padding: 6px 18px 90px 18px;
+      max-width: 720px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .nm-section-title {
