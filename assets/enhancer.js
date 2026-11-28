@@ -1928,3 +1928,17 @@
       padding: 0 12px !important;
       display: flex !important;
       align-items: center !important;
+    }
+    #player .jw-settings-topbar-buttons {
+      width: 100% !important;
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+    }
+    #player .jw-settings-topbar-buttons .jw-icon {
+      position: relative !important;
+      width: 40px !important;
+      height: 36px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
