@@ -89,4 +89,35 @@
   * **Dynamic / Variable (VRR):** Touch boost to maximum refresh rate while scrolling, dropping to 60Hz when idle.
   * *Capability Check:* Displays friendly notification if the device's hardware does not physically support 120Hz.
 
-### 2. 📱 Android Native Back Gesture Handling
+### 2. 📱 Android Native Back Gesture Handling
+* Seamless routing across all views:
+  * Closes video player if playing (`.btn-payer-back`).
+  * Dismisses details/trailer modals (`.btn-close2`).
+  * Collapses search overlay if active.
+  * Navigates back from Settings sub-pages to Settings main, and from Settings main to Home.
+  * Handles standard web view history before prompting application exit.
+
+### 3. 🖥️ Tablet & Large Screen Optimization
+* Full support for Android tablets, foldables, and multi-window environments via `<supports-screens>` manifest declarations and adaptive CSS breakpoints (`min-width: 600px` / `min-width: 900px`).
+
+### 4. 🛡️ Startup Ad Bypass & Zero Tracker Policy
+* Automated invisible handshake with CDN gateway; zero forced browser redirections.
+* 100% clean security audit: 0 media projection, 0 background audio recording, 0 location tracking.
+
+---
+
+## 📂 Repository Structure
+
+```
+NetMirror/
+├── AndroidManifest.xml          # Cleaned manifest (SDK 35, tablet support, minimum permissions)
+├── apktool.yml                  # Apktool v3.4.1 build configuration (versionCode: 341)
+├── art/
+│   └── icon.png                 # High-resolution application launcher logo
+├── assets/
+│   ├── enhancer.js              # Native JavaScript UI, Settings, 120Hz & SPA routing engine
+│   └── index.android.bundle     # React Native runtime bundle
+├── res/
+│   ├── anim/                    # 900ms smooth cubic-bezier window animations
+│   └── values/styles.xml        # Theme definitions linked to NetMirrorWindowAnimation
+└── smali/
