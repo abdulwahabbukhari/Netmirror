@@ -3742,3 +3742,17 @@
     if (p.indexOf('movie') !== -1) return 2;
     return 0;
   }
+
+  function updateDockIndicator(sectionIdx) {
+    const navBar = document.getElementById('nm-floating-dock');
+    if (!navBar) return;
+    const buttons = Array.from(navBar.querySelectorAll('.nm-dock-item'));
+    buttons.forEach(function (btn) {
+      btn.classList.toggle('active', Number(btn.getAttribute('data-section')) === sectionIdx);
+    });
+    const targetBtn = buttons.find(function (b) { return Number(b.getAttribute('data-section')) === sectionIdx; });
+    if (!targetBtn) return;
+
+    const navRect = navBar.getBoundingClientRect();
+    const btnRect = targetBtn.getBoundingClientRect();
+    if (!navRect.width || !btnRect.width) return;
