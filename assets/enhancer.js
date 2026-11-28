@@ -84,3 +84,18 @@
   if (typeof window.__NM_REASSERT__ === 'function') {
     window.__NM_REASSERT__();
   }
+
+  if (window.__NM_ENHANCED_V350__) return;
+  window.__NM_ENHANCED_V350__ = true;
+
+  // ==========================================
+  // 1. SAFE STORAGE & LIBRARY ENGINE (History, Likes, Saved, Video Quality)
+  // ==========================================
+  const DAY_MS = 86400000;
+
+  function safeParseJson(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : fallback;
