@@ -2029,3 +2029,18 @@
       box-shadow: var(--nm-shadow);
       z-index: 2000000;
       opacity: 0;
+      pointer-events: none;
+      transition: all 280ms cubic-bezier(0.16, 1, 0.3, 1);
+      white-space: nowrap;
+      max-width: 90vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    #nm-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Loading Overlay */
+    #nm-seamless-loader {
+      position: fixed;
