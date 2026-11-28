@@ -2450,3 +2450,18 @@
           NMLibrary.removeSaved(it.id);
           showToast('Removed from Saved');
           renderSavedGrid(window.__NM_SAVED_TAB__ || 'series');
+          syncModalMyListState();
+        });
+      }
+      card.addEventListener('click', function () {
+        openItemFromLibrary(it);
+      });
+      grid.appendChild(card);
+    });
+    container.innerHTML = '';
+    container.appendChild(grid);
+  }
+
+  function renderLikesGrid(cat) {
+    window.__NM_LIKES_TAB__ = cat || 'series';
+    const tab = window.__NM_LIKES_TAB__;
