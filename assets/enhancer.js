@@ -955,3 +955,18 @@
       align-items: center;
       justify-content: space-between;
       padding: 38px 16px 14px 14px;
+      background: var(--nm-nav-bg);
+      border-bottom: 1px solid var(--nm-divider);
+    }
+    .nm-sub-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nm-sub-back {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
