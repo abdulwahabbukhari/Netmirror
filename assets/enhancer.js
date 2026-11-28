@@ -4105,3 +4105,17 @@
         bottomNav.style.removeProperty('display');
       }
       const dock = document.getElementById('nm-floating-dock');
+      if (dock) {
+        dock.style.removeProperty('display');
+        requestAnimationFrame(function () {
+          updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+        });
+      }
+      return true;
+    }
+
+    // 5. Details modal open?
+    if ((window.$ && $('#exampleModalScrollable').hasClass('show')) || document.querySelector('#exampleModalScrollable.show')) {
+      const closeBtn = document.querySelector('.btn-close2');
+      if (closeBtn) closeBtn.click();
+      return true;
