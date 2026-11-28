@@ -201,3 +201,17 @@
         norm.ts = Date.now();
         list.unshift(norm);
         saved = true;
+      }
+      safeSaveJson('nm_saved', list);
+      return { saved: saved, item: norm };
+    },
+    removeSaved: function (id) {
+      const sid = String(id || '');
+      const list = safeParseJson('nm_saved', []).filter(function (x) { return x && String(x.id) !== sid; });
+      safeSaveJson('nm_saved', list);
+    },
+    getLikes: function (typeFilter) {
+      const list = safeParseJson('nm_likes', []).map(normalizeItem).filter(Boolean);
+      if (typeFilter === 'movie' || typeFilter === 'series') {
+        return list.filter(function (x) { return x.type === typeFilter; });
+      }
