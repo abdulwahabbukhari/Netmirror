@@ -3031,3 +3031,17 @@
         <div class="nm-card-group" id="nm-refresh-options">
           <div class="nm-radio-item" data-rate="60">
             <div class="nm-radio-circle"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">60Hz (Standard)</div>
+              <div class="nm-item-subtitle">Standard smooth 60 FPS, maximum battery efficiency</div>
+            </div>
+          </div>
+          <div class="nm-radio-item" data-rate="90">
+            <div class="nm-radio-circle"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">90Hz (Balanced)</div>
+              <div class="nm-item-subtitle">Enhanced fluid scrolling with balanced battery consumption</div>
+            </div>
+          </div>
+          <div class="nm-radio-item" data-rate="120">
+            <div class="nm-radio-circle"></div>
