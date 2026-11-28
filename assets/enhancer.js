@@ -273,3 +273,18 @@
       if (cb) cb();
     } catch (e) {
       showToast('Copy failed');
+    }
+  }
+
+  // ==========================================
+  // 2. INJECT HIGH-PRIORITY STYLES (THEMES, SETTINGS, MODALS, PLAYER)
+  // ==========================================
+  const oldStyle = document.getElementById('nm-v350-styles') || document.getElementById('nm-v341-styles');
+  if (oldStyle) oldStyle.remove();
+
+  const styleEl = document.createElement('style');
+  styleEl.id = 'nm-v350-styles';
+  styleEl.textContent = `
+    /* Theme CSS Variables (Default = Grey Dark) */
+    :root, html.nm-theme-dark {
+      --nm-bg: #121216;
