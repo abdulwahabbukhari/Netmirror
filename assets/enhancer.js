@@ -186,3 +186,18 @@
     },
     isSaved: function (id) {
       const sid = String(id || '');
+      return safeParseJson('nm_saved', []).some(function (x) { return x && String(x.id) === sid; });
+    },
+    toggleSaved: function (item) {
+      const norm = normalizeItem(item);
+      if (!norm) return { saved: false };
+      const list = safeParseJson('nm_saved', []).map(normalizeItem).filter(Boolean);
+      const idx = list.findIndex(function (x) { return x.id === norm.id; });
+      let saved = false;
+      if (idx !== -1) {
+        list.splice(idx, 1);
+        saved = false;
+      } else {
+        norm.ts = Date.now();
+        list.unshift(norm);
+        saved = true;
