@@ -1318,3 +1318,18 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
+      cursor: pointer;
+      box-shadow: 0 8px 26px rgba(155, 16, 48, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      transition: transform 180ms ease, filter 180ms ease;
+    }
+    .nm-upd-action-btn:active {
+      transform: scale(0.98);
+      filter: brightness(1.1);
+    }
+
+    /* Radio Items in Advanced */
+    .nm-radio-item {
+      display: flex;
+      align-items: center;
+      padding: 16px;
+      border-bottom: 1px solid var(--nm-divider);
