@@ -2291,3 +2291,17 @@
     profileAnimLock = true;
     const d = getAccountOriginDelta(card);
     pop.classList.remove('open');
+    card.style.transition = 'transform 340ms cubic-bezier(0.4, 0, 0.2, 1), opacity 260ms ease';
+    card.style.transform = 'translate(' + d.dx + 'px, ' + d.dy + 'px) scale(0.06)';
+    card.style.opacity = '0';
+
+    let finished = false;
+    function cleanup() {
+      if (finished) return;
+      finished = true;
+      pop.classList.remove('visible');
+      pop.classList.remove('open');
+      card.style.transition = 'none';
+      card.style.transform = 'translate(0px, 0px) scale(1)';
+      card.style.opacity = '0';
+      profileAnimLock = false;
