@@ -3524,3 +3524,17 @@
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
     modal._nmEnhanced = true;
+
+    const header = modal.querySelector('.modal-header');
+    if (header && !header.querySelector('.nm-modal-back')) {
+      const backBtn = document.createElement('button');
+      backBtn.type = 'button';
+      backBtn.className = 'nm-modal-back';
+      backBtn.setAttribute('aria-label', 'Back');
+      backBtn.innerHTML = ICONS.chevLeft;
+      backBtn.addEventListener('click', function () {
+        const closeBtn = modal.querySelector('.btn-close2');
+        if (closeBtn) closeBtn.click();
+      });
+      header.appendChild(backBtn);
+    }
