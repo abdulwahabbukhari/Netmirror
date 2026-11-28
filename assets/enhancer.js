@@ -3147,3 +3147,18 @@
       window.__NM_SETTINGS_OPEN__ = false;
       document.querySelectorAll('.bottom-navigation-container .link-container').forEach(function (li) {
         li.classList.remove('active');
+      });
+      const homeLi = document.querySelector('.bottom-navigation-container .link-container:first-child');
+      if (homeLi) homeLi.classList.add('active');
+      if (typeof window.__NM_SYNC_DOCK__ === 'function') {
+        window.__NM_SYNC_DOCK__(getRouteSectionIndex());
+      }
+    };
+
+    // Main settings & nested hub navigation bindings
+    document.getElementById('nm-btn-library-hub').addEventListener('click', function () {
+      openSubpage('nm-sub-library');
+    });
+    document.getElementById('nm-btn-appearance-hub').addEventListener('click', function () {
+      syncVideoQualityUI();
+      openSubpage('nm-sub-appearance-hub');
