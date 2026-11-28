@@ -4191,3 +4191,18 @@
     setupSiteIntegrations();
     setupSystemThemeWatcher();
   }
+
+  installBackHandler();
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  window.addEventListener('load', function () {
+    init();
+    setTimeout(installBackHandler, 400);
+    setTimeout(installBackHandler, 1500);
+  });
+})();
