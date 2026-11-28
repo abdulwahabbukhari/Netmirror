@@ -3074,3 +3074,18 @@
     const searchInput = document.getElementById('nm-settings-search-input');
     searchBtn.addEventListener('click', function () {
       const open = searchWrap.classList.toggle('open');
+      if (open) {
+        searchInput.focus();
+      } else {
+        searchInput.value = '';
+        filterSettingsRows('');
+      }
+    });
+    searchInput.addEventListener('input', function () {
+      filterSettingsRows(searchInput.value);
+    });
+
+    function filterSettingsRows(q) {
+      const term = String(q || '').trim().toLowerCase();
+      const content = document.getElementById('nm-settings-content');
+      if (!content) return;
