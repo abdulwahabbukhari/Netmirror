@@ -3626,3 +3626,17 @@
     wrapSiteFns();
     setTimeout(wrapSiteFns, 800);
     setTimeout(wrapSiteFns, 2500);
+
+    // Capture spotlight My List button as well
+    document.addEventListener('click', function (e) {
+      const spotMyList = e.target.closest('.spotlight .btn-mylist[data-post]');
+      if (spotMyList) {
+        const pid = spotMyList.getAttribute('data-post');
+        if (pid) {
+          const titleImg = document.querySelector('.spotlight .img-title');
+          const altTitle = (titleImg && titleImg.getAttribute('alt')) || document.querySelector('.spotlight .rating')?.textContent || 'Featured Title';
+          const res = NMLibrary.toggleSaved({
+            id: pid,
+            title: altTitle,
+            poster: 'https://imgcdn.kim/poster/h/' + pid + '.jpg',
+            vPoster: 'https://imgcdn.kim/nf/v/200/' + pid + '.jpg',
