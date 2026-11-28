@@ -4177,3 +4177,17 @@
 
   // ==========================================
   // 12. INITIALIZATION
+  // ==========================================
+  function init() {
+    applyThemeClasses(false);
+    installBackHandler();
+    ensureToast();
+    checkAndBypassAd();
+    createSettingsDOM();
+    createFloatingDock();
+    setupProfileClickHook();
+    setupBottomNav();
+    setupPlayerNavSync();
+    setupSiteIntegrations();
+    setupSystemThemeWatcher();
+  }
