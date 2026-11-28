@@ -3916,3 +3916,18 @@
             <path d="M61 12 L82 12 C82 12, 82 68, 82 82 C82 93, 75 98, 61 98 Z" fill="url(#nmDockRightGrad)" />
             <path d="M65 13 V96 M69 13 V96 M73 13 V94 M77 13 V89" stroke="#FF85D0" stroke-width="0.9" stroke-opacity="0.35" />
             <path d="M61 12.8 L82 12.8" stroke="#C86BFF" stroke-width="1.6" stroke-linecap="round" />
+            <g filter="url(#nmDockDiagShadow)">
+              <path d="M21 19 C25 12, 33 12, 39 12 L79 89 C82 95, 75 98, 61 98 L21 19 Z" fill="url(#nmDockDiagGrad)" />
+              <path d="M26 16 L66 95" stroke="#FF8D7A" stroke-width="1.2" stroke-opacity="0.5" />
+              <path d="M30 14 L70 95" stroke="#FF6B57" stroke-width="1.1" stroke-opacity="0.45" />
+              <path d="M34 13 L74 93" stroke="#FFB2A6" stroke-width="1.3" stroke-opacity="0.55" />
+              <path d="M37 13 L77 90" stroke="#7A0308" stroke-width="1" stroke-opacity="0.4" />
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <button type="button" data-section="2" class="nm-dock-item" aria-label="Movies">
+        <div class="nm-dock-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3.5" y="10.5" width="17" height="10" rx="2" />
