@@ -3669,3 +3669,18 @@
         title: title,
         poster: 'https://imgcdn.kim/poster/h/' + postId + '.jpg',
         vPoster: 'https://imgcdn.kim/nf/v/200/' + postId + '.jpg',
+        type: isSeries ? 'series' : 'movie',
+        ts: Date.now(),
+        extra: extra
+      });
+    } catch (e) {}
+  }
+
+  function attachPlayerQualityHook() {
+    setTimeout(function () {
+      try {
+        if (typeof window.jwplayer !== 'function') return;
+        const pl = window.jwplayer('jw');
+        if (!pl || typeof pl.on !== 'function') return;
+
+        let applied = false;
