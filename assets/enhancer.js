@@ -3292,3 +3292,18 @@
       fetch('/mobile/setting.php', {
         method: 'POST',
         headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+          'X-Requested-With': 'XMLHttpRequest'
+        },
+        body: 'hd=hd',
+        credentials: 'include'
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        const isHd = (data && data.hd === 'on');
+        hdCheckbox.checked = isHd;
+        hdStatus.textContent = isHd ? 'High-bitrate 1080p active' : 'Standard definition streaming';
+        showToast(isHd ? '1080p Full HD Enabled' : '1080p Standard Quality Enabled');
+      })
+      .catch(function () {
+        showToast('Error toggling 1080p setting');
