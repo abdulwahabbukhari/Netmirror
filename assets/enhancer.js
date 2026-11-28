@@ -2073,3 +2073,17 @@
       overflow: hidden;
       position: relative;
     }
+    .nm-progress-fill {
+      position: absolute;
+      top: 0; left: 0;
+      height: 100%;
+      width: 40%;
+      background: linear-gradient(90deg, #e50914, #ff5e62);
+      border-radius: 999px;
+      animation: nm-slide 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    @keyframes nm-slide {
+      0% { left: -40%; width: 30%; }
+      50% { left: 35%; width: 50%; }
+      100% { left: 100%; width: 30%; }
+    }
