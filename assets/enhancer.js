@@ -288,3 +288,17 @@
     /* Theme CSS Variables (Default = Grey Dark) */
     :root, html.nm-theme-dark {
       --nm-bg: #121216;
+      --nm-bg-site: #121214;
+      --nm-surface: #1b1b20;
+      --nm-surface-2: #24242a;
+      --nm-card: rgba(255, 255, 255, 0.065);
+      --nm-card-glass: rgba(30, 32, 40, 0.88);
+      --nm-card-solid: #1e1e24;
+      --nm-border: rgba(255, 255, 255, 0.11);
+      --nm-divider: rgba(255, 255, 255, 0.08);
+      --nm-text: #f5f5f7;
+      --nm-subtext: #94a3b8;
+      --nm-muted: #64748b;
+      --nm-accent: #e50914;
+      --nm-switch-off: rgba(120, 120, 128, 0.42);
+      --nm-switch-on: #2f7cf6;
