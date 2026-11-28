@@ -1899,3 +1899,17 @@
     #player .jw-title-primary,
     #player .jw-title-secondary,
     #player .jw-time-time {
+      color: #ffffff !important;
+    }
+    #player .player-bottom-title span {
+      color: #00b600 !important;
+    }
+
+    #player #jw-jw-settings-menu.jw-settings-menu {
+      background: rgba(24, 24, 28, 0.56) !important;
+      backdrop-filter: blur(26px) saturate(140%) !important;
+      -webkit-backdrop-filter: blur(26px) saturate(140%) !important;
+      border-left: 1px solid rgba(255, 255, 255, 0.12) !important;
+      box-shadow: -12px 0 36px rgba(0, 0, 0, 0.55) !important;
+      width: 50% !important;
+      max-width: 50% !important;
