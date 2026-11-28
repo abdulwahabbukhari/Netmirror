@@ -825,3 +825,17 @@
       .tray-item, .card, .poster {
         min-width: 180px !important;
       }
+    }
+
+    /* ==========================================
+       6. REDESIGNED SETTINGS SUITE (60/120 FPS GPU COMPOSITED)
+       ========================================== */
+    #nm-settings-screen, .nm-subpage {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background-color: var(--nm-bg);
+      color: var(--nm-text);
+      z-index: 1000000;
+      display: flex;
