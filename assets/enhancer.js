@@ -883,3 +883,17 @@
     }
 
     .nm-settings-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 22px 14px 22px;
+      background: var(--nm-nav-bg);
+      border-bottom: 1px solid var(--nm-divider);
+    }
+
+    .nm-settings-title-lg {
+      font-size: 34px;
+      font-weight: 800;
