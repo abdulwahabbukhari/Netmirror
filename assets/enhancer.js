@@ -897,3 +897,18 @@
     .nm-settings-title-lg {
       font-size: 34px;
       font-weight: 800;
+      letter-spacing: -0.4px;
+      color: var(--nm-text);
+      line-height: 1.1;
+    }
+
+    .nm-top-icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--nm-pill-bg);
+      border: 1px solid var(--nm-pill-border);
+      color: var(--nm-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
