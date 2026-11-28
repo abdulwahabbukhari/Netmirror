@@ -2683,3 +2683,17 @@
       </div>
     `;
     document.body.appendChild(settingsDiv);
+
+    // Hub Subpage A: History & Library
+    const libHubSub = document.createElement('div');
+    libHubSub.id = 'nm-sub-library';
+    libHubSub.className = 'nm-subpage';
+    libHubSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">History &amp; Library</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Your Activity</div>
