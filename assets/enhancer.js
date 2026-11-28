@@ -3684,3 +3684,18 @@
         if (!pl || typeof pl.on !== 'function') return;
 
         let applied = false;
+        let userManual = false;
+
+        // Detect manual quality selection
+        const menu = document.getElementById('jw-jw-settings-menu');
+        if (menu && !menu._nmQualBound) {
+          menu._nmQualBound = true;
+          menu.addEventListener('click', function (ev) {
+            if (ev.target.closest('#jw-jw-settings-submenu-quality .jw-settings-content-item')) {
+              userManual = true;
+            }
+          }, true);
+        }
+
+        function applyPreferredQuality() {
+          if (applied || userManual) return;
