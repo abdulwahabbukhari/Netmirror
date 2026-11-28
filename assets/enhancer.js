@@ -1347,3 +1347,18 @@
       justify-content: center;
       transition: all 220ms ease;
       flex-shrink: 0;
+    }
+    .nm-radio-item.selected .nm-radio-circle {
+      border-color: var(--nm-accent);
+      background: var(--nm-accent);
+      box-shadow: 0 0 10px rgba(229, 9, 20, 0.55);
+    }
+    .nm-radio-circle:after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fff;
+      display: none;
+    }
+    .nm-radio-item.selected .nm-radio-circle:after { display: block; }
