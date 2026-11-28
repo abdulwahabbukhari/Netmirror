@@ -752,3 +752,18 @@
     html.nm-theme-light .bottom-navigation-container .link-container .iconClass:not(.disneyplus) {
       filter: brightness(0.22) contrast(1.1) !important;
     }
+    html.nm-theme-light .bottom-navigation-container .link-container.active .iconClass:not(.disneyplus) {
+      filter: drop-shadow(0 0 6px rgba(229, 9, 20, 0.55)) brightness(0.22) !important;
+    }
+    html.nm-theme-light #search {
+      background-color: #f4f5f7 !important;
+      color: #111827 !important;
+    }
+    html.nm-theme-light #search .search-box input {
+      background: #ffffff !important;
+      color: #111827 !important;
+      border: 1px solid rgba(15, 23, 42, 0.12) !important;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06) !important;
+    }
+    html.nm-theme-light #search .search-icon {
+      filter: invert(1) !important;
