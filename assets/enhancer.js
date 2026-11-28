@@ -1289,3 +1289,18 @@
       border-color: rgba(52, 211, 153, 0.35);
       background: rgba(52, 211, 153, 0.12);
       color: #34d399;
+    }
+    .nm-retry-btn {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--nm-subtext);
+      padding: 8px 10px;
+      cursor: pointer;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .nm-retry-btn:active {
+      background: var(--nm-pill-bg);
+      color: var(--nm-text);
+    }
