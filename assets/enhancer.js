@@ -418,3 +418,18 @@
       overscroll-behavior-y: contain !important;
       background-color: var(--nm-bg-site) !important;
       color: var(--nm-text) !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    }
+
+    /* Dark / AMOLED site surfaces */
+    html.nm-theme-dark body, html.nm-theme-dark .app,
+    html.nm-theme-dark #exampleModalScrollable .modal-content,
+    html.nm-theme-dark #search {
+      background-color: #121214 !important;
+    }
+    html.nm-theme-dark .spotlight .gradient {
+      background: linear-gradient(rgba(18,18,20,0) 40%, rgba(18,18,20,0.45), #121214 99%) !important;
+    }
+    html.nm-theme-amoled body, html.nm-theme-amoled .app,
+    html.nm-theme-amoled #exampleModalScrollable .modal-content,
+    html.nm-theme-amoled #search {
