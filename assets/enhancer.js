@@ -3655,3 +3655,17 @@
       if (!postId) return;
       const isSeries = modal && modal.getAttribute('data-type') === 't';
       const title = (modal && modal.querySelector('.model-title')?.textContent?.trim()) || 'Title #' + postId;
+      let extra = '';
+      if (isSeries && videoId) {
+        const epRow = document.querySelector('[data-ep_id="' + videoId + '"]');
+        if (epRow) {
+          const epNum = epRow.getAttribute('data-ep_num') || '';
+          const epTitle = epRow.querySelector('.ep-title')?.textContent?.trim() || '';
+          extra = [epNum, epTitle].filter(Boolean).join(' • ');
+        }
+      }
+      NMLibrary.addHistory({
+        id: postId,
+        title: title,
+        poster: 'https://imgcdn.kim/poster/h/' + postId + '.jpg',
+        vPoster: 'https://imgcdn.kim/nf/v/200/' + postId + '.jpg',
