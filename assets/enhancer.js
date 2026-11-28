@@ -2639,3 +2639,18 @@
             <div class="nm-item-vsep"></div>
             <div class="nm-item-text">
               <div class="nm-item-title">1080p Full HD Streaming</div>
+              <div class="nm-item-subtitle" id="nm-hd-status">${isHdOn ? 'High-bitrate 1080p active' : 'Standard definition streaming'}</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-hd-checkbox" ${isHdOn ? 'checked' : ''}>
+              <span class="nm-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="nm-section-title" data-sec="general">General &amp; Preferences</div>
+        <div class="nm-card-group" data-sec="general">
+          <div class="nm-item" id="nm-btn-app-info">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">${ICONS.info}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
