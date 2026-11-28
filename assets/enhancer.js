@@ -2320,3 +2320,17 @@
       e.stopPropagation();
       if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
       openProfilePopup();
+    }, true);
+  }
+
+  // ==========================================
+  // 7. SETTINGS SCREENS CREATION & LOGIC
+  // ==========================================
+  function parseSemver(tag) {
+    const m = String(tag || '').replace(/^v/i, '').match(/(\d+)\.(\d+)\.(\d+)/);
+    if (!m) return [0, 0, 0];
+    return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+  }
+
+  function compareSemver(a, b) {
+    const pa = parseSemver(a);
