@@ -3132,3 +3132,18 @@
         const topId = subpageStack.pop();
         const topEl = document.getElementById(topId);
         if (topEl) topEl.classList.remove('active');
+      } else {
+        document.querySelectorAll('.nm-subpage.active').forEach(function (el) { el.classList.remove('active'); });
+      }
+      window.__NM_SETTINGS_SUBPAGE_OPEN__ = subpageStack.length > 0;
+    };
+
+    window.__NM_CLOSE_SETTINGS__ = function () {
+      closeDropdowns();
+      subpageStack.length = 0;
+      document.querySelectorAll('.nm-subpage').forEach(function (el) { el.classList.remove('active'); });
+      window.__NM_SETTINGS_SUBPAGE_OPEN__ = false;
+      settingsDiv.classList.remove('active');
+      window.__NM_SETTINGS_OPEN__ = false;
+      document.querySelectorAll('.bottom-navigation-container .link-container').forEach(function (li) {
+        li.classList.remove('active');
