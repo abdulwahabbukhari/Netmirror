@@ -1507,3 +1507,17 @@
       border-radius: 26px;
       background: var(--nm-surface);
       border: 1px solid var(--nm-border);
+      box-shadow: var(--nm-shadow), 0 0 40px rgba(229, 9, 20, 0.16);
+      text-align: center;
+      will-change: transform, opacity;
+    }
+    html.nm-theme-dark #nm-profile-card,
+    html.nm-theme-amoled #nm-profile-card {
+      background: rgba(24, 24, 30, 0.92);
+      backdrop-filter: blur(22px);
+    }
+    #nm-profile-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 30px;
