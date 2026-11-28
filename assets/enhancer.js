@@ -2537,3 +2537,18 @@
         amoledSub.textContent = 'Switch on for pure black OLED theme';
       }
     }
+  }
+
+  function setupSystemThemeWatcher() {
+    if (window.__NM_SYS_THEME_WATCHED__) return;
+    window.__NM_SYS_THEME_WATCHED__ = true;
+
+    let lastSys = getSystemIsDark();
+    function checkSysChange() {
+      const follow = localStorage.getItem('nm_theme_follow_system') === '1';
+      if (!follow) {
+        lastSys = getSystemIsDark();
+        return;
+      }
+      const curSys = getSystemIsDark();
+      if (curSys !== lastSys) {
