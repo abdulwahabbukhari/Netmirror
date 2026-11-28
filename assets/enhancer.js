@@ -651,3 +651,17 @@
     .nm-dock-n-wrap {
       position: relative;
       display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 4px 14px rgba(229, 9, 20, 0.45));
+    }
+
+    .nm-dock-n-wrap svg {
+      width: 42px;
+      height: 45px;
+      display: block;
+    }
+
+    /* ==========================================
+       LIGHT MODE COMPLETE SITE RESTYLING (EXCLUDES VIDEO PLAYER)
+       ========================================== */
