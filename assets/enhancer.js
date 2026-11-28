@@ -1768,3 +1768,18 @@
     #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on {
       color: #34d399 !important;
     }
+
+    /* Capsule Tab Bar in Modal */
+    #exampleModalScrollable .model-morethis .model-row {
+      display: flex !important;
+      align-items: center !important;
+      padding: 4px !important;
+      background: var(--nm-card) !important;
+      border: 1px solid var(--nm-border) !important;
+      border-radius: 999px !important;
+      backdrop-filter: blur(14px) !important;
+      margin-bottom: 16px !important;
+      gap: 4px !important;
+    }
+    #exampleModalScrollable .model-morethis .model-col {
+      border: none !important;
