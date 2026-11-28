@@ -1942,3 +1942,18 @@
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
+      border-radius: 6px !important;
+      color: #ffffff !important;
+      transition: all 180ms ease !important;
+    }
+    #player .jw-settings-topbar-buttons .jw-icon.jw-settings-close {
+      margin-left: auto !important;
+    }
+    #player .jw-settings-topbar-buttons .jw-icon[aria-expanded="true"] {
+      border: 1.5px solid #e0525c !important;
+      background: rgba(224, 82, 92, 0.12) !important;
+      color: #f48181 !important;
+    }
+    #player .jw-settings-topbar-buttons .jw-icon[aria-expanded="true"]::after {
+      content: "";
+      position: absolute;
