@@ -868,3 +868,18 @@
     }
 
     /* Soft radial gradient blobs without expensive runtime blur() pass */
+    #nm-settings-screen::before, .nm-subpage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: var(--nm-blob-opacity);
+      z-index: 0;
+      background:
+        radial-gradient(circle at 80% 18%, rgba(30, 90, 120, 0.30) 0%, transparent 58%),
+        radial-gradient(circle at 22% 48%, rgba(34, 110, 75, 0.22) 0%, transparent 58%),
+        radial-gradient(circle at 68% 72%, rgba(96, 48, 130, 0.22) 0%, transparent 58%),
+        radial-gradient(circle at 50% 8%, rgba(160, 20, 35, 0.15) 0%, transparent 50%);
+    }
+
+    .nm-settings-topbar {
