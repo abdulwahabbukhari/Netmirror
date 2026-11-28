@@ -3118,3 +3118,17 @@
       if (!sub) return;
       const existingIdx = subpageStack.indexOf(subId);
       if (existingIdx !== -1) {
+        subpageStack.splice(existingIdx, 1);
+      }
+      subpageStack.push(subId);
+      sub.style.zIndex = String(1000002 + subpageStack.length);
+      sub.classList.add('active');
+      window.__NM_SETTINGS_SUBPAGE_OPEN__ = subpageStack.length > 0;
+    }
+
+    window.__NM_CLOSE_SUBPAGE__ = function () {
+      closeDropdowns();
+      if (subpageStack.length > 0) {
+        const topId = subpageStack.pop();
+        const topEl = document.getElementById(topId);
+        if (topEl) topEl.classList.remove('active');
