@@ -1333,3 +1333,17 @@
       align-items: center;
       padding: 16px;
       border-bottom: 1px solid var(--nm-divider);
+      cursor: pointer;
+    }
+    .nm-radio-item:last-child { border-bottom: none; }
+    .nm-radio-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--nm-muted);
+      margin-right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 220ms ease;
+      flex-shrink: 0;
