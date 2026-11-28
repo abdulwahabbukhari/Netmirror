@@ -3756,3 +3756,18 @@
     const navRect = navBar.getBoundingClientRect();
     const btnRect = targetBtn.getBoundingClientRect();
     if (!navRect.width || !btnRect.width) return;
+
+    const centerX = (btnRect.left - navRect.left) + (btnRect.width / 2);
+    const barFollower = document.getElementById('nm-dock-bar');
+    const ambientFollower = document.getElementById('nm-dock-ambient');
+    const topReflectionFollower = document.getElementById('nm-dock-top-ref');
+
+    if (barFollower) {
+      const barWidth = Math.min(34, btnRect.width * 0.46);
+      barFollower.style.width = barWidth + 'px';
+      barFollower.style.transform = 'translate3d(' + (centerX - (barWidth / 2)) + 'px, 0, 0)';
+    }
+    if (ambientFollower) {
+      const glowWidth = btnRect.width * 1.15;
+      ambientFollower.style.width = glowWidth + 'px';
+      ambientFollower.style.transform = 'translate3d(' + (centerX - (glowWidth / 2)) + 'px, 0, 0)';
