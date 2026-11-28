@@ -462,3 +462,17 @@
       background: transparent !important;
       height: 104px !important;
       pointer-events: none !important;
+    }
+
+    #nm-floating-dock {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 410px;
+      height: 72px;
+      border-radius: 9999px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
