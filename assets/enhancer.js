@@ -535,3 +535,17 @@
         rgba(255, 38, 24, 0.12) 40%,
         rgba(255, 38, 24, 0) 72%
       );
+    }
+    html.nm-theme-light #nm-dock-ambient {
+      background: radial-gradient(
+        circle at 50% 60%,
+        rgba(255, 38, 24, 0.18) 0%,
+        rgba(255, 38, 24, 0.08) 42%,
+        rgba(255, 38, 24, 0) 72%
+      );
+    }
+
+    #nm-dock-top-ref {
+      top: 0;
+      height: 1.5px;
+      width: 48px;
