@@ -4119,3 +4119,18 @@
       const closeBtn = document.querySelector('.btn-close2');
       if (closeBtn) closeBtn.click();
       return true;
+    }
+
+    // 6. Search overlay open?
+    const searchEl = document.getElementById('search');
+    if (searchEl && getComputedStyle(searchEl).display !== 'none' && getComputedStyle(searchEl).left === '0px') {
+      const sClose = document.querySelector('.btn-search-close');
+      if (sClose) sClose.click();
+      return true;
+    }
+
+    // 7. Normal browser history back?
+    const isHome = window.location.pathname.includes('/mobile/home') || window.location.pathname === '/';
+    if (window.history.length > 1 && !isHome) {
+      window.history.back();
+      return true;
