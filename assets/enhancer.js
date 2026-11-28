@@ -2944,3 +2944,17 @@
             <span class="nm-info-ver-text">Version ${NM_VERSION} (Build ${NM_BUILD})</span>
             <span class="nm-pill-badge">✓ ${NM_CHANNEL}</span>
           </div>
+        </div>
+
+        <div class="nm-section-title">Application Specifications</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-copy-pkg-row">
+            <div class="nm-spec-icon">${ICONS.pkg}</div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Package Name</div>
+              <div class="nm-item-subtitle">app.netmirror.nmv2</div>
+            </div>
+            <div class="nm-item-vsep" style="margin-right:10px;margin-left:10px;"></div>
+            <div class="nm-copy-btn" aria-label="Copy package name">${ICONS.copy}</div>
+          </div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.android}</div><div class="nm-item-text"><div class="nm-item-title">Target SDK</div><div class="nm-item-subtitle">Android 15 (API 35)</div></div></div>
