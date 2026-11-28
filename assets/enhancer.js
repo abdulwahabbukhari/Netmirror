@@ -2870,3 +2870,19 @@
             </label>
           </div>
         </div>
+
+        <div class="nm-section-title">OLED Display</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-amoled-row">
+            <div class="nm-item-text">
+              <div class="nm-item-title">Amoled Dark</div>
+              <div class="nm-item-subtitle" id="nm-amoled-status">Switch on for pure black OLED theme</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-amoled-checkbox">
+              <span class="nm-slider"></span>
+            </label>
+          </div>
+        </div>
+        <div style="font-size:12.5px; color:var(--nm-subtext); margin:12px 10px 0 10px; line-height:1.45;">
+          Turning Dark Mode off switches the entire app interface to optimized Light Mode while keeping the video player dark. Enable Follow system to match your device theme automatically.
