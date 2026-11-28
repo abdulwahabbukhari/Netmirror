@@ -4134,3 +4134,17 @@
     if (window.history.length > 1 && !isHome) {
       window.history.back();
       return true;
+    }
+
+    // 8. Root Home -> Exit cleanly
+    if (window.NetMirrorNative && window.NetMirrorNative.exitApp) {
+      window.NetMirrorNative.exitApp();
+      return true;
+    }
+    return false;
+  }
+
+  function installBackHandler() {
+    try {
+      if (typeof window.pressfromAPP === 'function' && window.pressfromAPP !== nmPress) {
+        window.__NM_SITE_PRESS__ = window.pressfromAPP;
