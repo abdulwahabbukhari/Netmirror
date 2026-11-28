@@ -58,4 +58,35 @@
 
 ### 4. 🐛 Bug Fixes
 * **Android Native Back Gesture:** Authoritative `pressfromAPP` hook ensures reliable back navigation across Settings, all subpages, Details modal, Search, Video Player, and Profile popup.
-* **Profile Popup:** Icon-origin animated popup displaying the current app icon and `"Netmirror Activated Successfully"`.
+* **Profile Popup:** Icon-origin animated popup displaying the current app icon and `"Netmirror Activated Successfully"`.
+
+---
+
+## 🌟 Previous: v3.4.1 (Critical Hotfix)
+
+### 1. ⚡ Resolved App Freeze & Image Loading Regression
+* **Eliminated Event-Loop Starvation:** Removed recursive DOM MutationObserver that caused main-thread lockups and froze the user interface after 1-3 seconds.
+* **Instant LazyLoad Processing:** Completely freed the JavaScript event loop, allowing `lazyload.min.js` to process image trays at maximum speed — zero blank placeholder boxes, all movie and series posters load instantly.
+* **Zero-Overhead Player Stacking:** Retained pure CSS viewport stacking (`#player` z-index `99999`, bottom bar `5`), cleanly hiding the bottom navigation bar during video and pre-roll playback without any JavaScript observation overhead.
+
+### 2. 🎨 Edge-to-Edge Glowing Glass App Icon (v3.4.0)
+* High-resolution glowing glass "N" artwork across all mipmap densities (`mdpi`, `hdpi`, `xhdpi`, `xxhdpi`, `xxxhdpi`).
+* Edge-to-edge scaling for adaptive circular, squircle, and round-rect launcher masks.
+* Restored standard platform system colors in `colors.xml`.
+
+---
+
+## 🌟 Previous Features in v3.3.0
+
+### 1. ⚙️ Dedicated Full-Screen Settings Suite
+* **Modernized 1080p Control:** Removed the intrusive legacy floating dialog; integrated a sleek, smooth animated switch toggle with live backend cookie synchronization (`/mobile/setting.php`).
+* **App Info Sub-Screen:** Detailed system and mod specifications (Version 3.3.0, Target SDK 35, Universal ABIs, sandbox audits).
+* **Live In-App Updates:** Integrated directly with the [GitHub Releases API](https://api.github.com/repos/smartworldarafath/Netmirror/releases/latest) to fetch changelogs and download new APK updates from within the application.
+* **Advanced Refresh Rate Engine:** User-selectable display modes:
+  * **60Hz (Standard - Battery Saver)**
+  * **90Hz (Balanced)**
+  * **120Hz (Ultra Smooth 120 FPS)**
+  * **Dynamic / Variable (VRR):** Touch boost to maximum refresh rate while scrolling, dropping to 60Hz when idle.
+  * *Capability Check:* Displays friendly notification if the device's hardware does not physically support 120Hz.
+
+### 2. 📱 Android Native Back Gesture Handling
