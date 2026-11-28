@@ -3423,3 +3423,17 @@
           document.getElementById('nm-download-update-btn').addEventListener('click', function () {
             if (window.NetMirrorNative && window.NetMirrorNative.downloadUpdate) {
               window.NetMirrorNative.downloadUpdate(downloadUrl);
+            } else {
+              window.open(downloadUrl, '_blank');
+            }
+          });
+        })
+        .catch(function () {
+          renderUpdateError('Unable to check updates (Offline or rate limit).');
+        });
+    }
+
+    document.getElementById('nm-check-update-btn').addEventListener('click', fetchLatestGitHubRelease);
+
+    // Advanced Refresh Rate UI
+    function initRefreshRateUI() {
