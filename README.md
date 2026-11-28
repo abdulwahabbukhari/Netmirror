@@ -120,4 +120,34 @@ NetMirror/
 ├── res/
 │   ├── anim/                    # 900ms smooth cubic-bezier window animations
 │   └── values/styles.xml        # Theme definitions linked to NetMirrorWindowAnimation
-└── smali/
+└── smali/
+    ├── app/netmirror/nmv2/MainActivity.smali           # Pre-seeds CookieManager & applies display Hz
+    └── com/reactnativecommunity/webview/
+        ├── NetMirrorBridge.smali                       # Native JavaScriptInterface for 120Hz & updates
+        ├── UIEnhancer.smali                            # Asset loader & VRR touch-boost engine
+        └── i.smali                                     # WebViewClient lifecycle integration
+```
+
+---
+
+## 🛠️ How to Build from Source
+
+```bash
+# 1. Build APK
+apktool b . -o NetMirror_unaligned.apk
+
+# 2. Zipalign (4-byte alignment)
+zipalign -v -p 4 NetMirror_unaligned.apk NetMirror_aligned.apk
+
+# 3. Sign with Android debug keystore
+apksigner sign --ks ~/.android/debug.keystore --ks-pass pass:android --key-pass pass:android --out NetMirror_signed.apk NetMirror_aligned.apk
+
+# 4. Install via ADB
+adb install -r NetMirror_signed.apk
+```
+
+---
+
+## ⚖️ Disclaimer
+
+This project is intended strictly for educational, performance analysis, and accessibility enhancement purposes. All trademarks, logos, and media streaming endpoints belong to their respective owners.
