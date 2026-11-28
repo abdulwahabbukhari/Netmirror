@@ -4090,3 +4090,18 @@
     const isPlayerVisible = playerEl && !playerEl.classList.contains('hide');
     const hasJw = window.$ && $('#jw').hasClass('jwplayer');
     if (isPlayerVisible || hasJw || (document.body && document.body.classList.contains('overflow3'))) {
+      const backBtn = document.querySelector('.btn-payer-back');
+      if (backBtn) {
+        backBtn.click();
+      } else if (window.$) {
+        $('#player').addClass('hide');
+        $('.body').removeClass('overflow3');
+        if (typeof window.jwplayer === 'function') {
+          try { window.jwplayer().stop().remove(); } catch (err) {}
+        }
+      }
+      const bottomNav = document.querySelector('.bottom-navigation-container');
+      if (bottomNav) {
+        bottomNav.style.removeProperty('display');
+      }
+      const dock = document.getElementById('nm-floating-dock');
