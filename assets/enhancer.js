@@ -854,3 +854,17 @@
     }
 
     #nm-settings-screen.active, .nm-subpage.active {
+      transform: translate3d(0, 0, 0);
+      transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0s;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    #nm-settings-screen::-webkit-scrollbar,
+    .nm-subpage::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+
+    /* Soft radial gradient blobs without expensive runtime blur() pass */
