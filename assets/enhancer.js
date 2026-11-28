@@ -157,3 +157,18 @@
         kept.push(it);
         if (kept.length >= 500) break;
       }
+      safeSaveJson('nm_history', kept);
+      return kept;
+    },
+    addHistory: function (item) {
+      const norm = normalizeItem(item);
+      if (!norm) return [];
+      norm.ts = typeof item.ts === 'number' ? item.ts : Date.now();
+      const current = safeParseJson('nm_history', []).filter(function (x) {
+        return x && String(x.id) !== norm.id;
+      });
+      current.unshift(norm);
+      safeSaveJson('nm_history', current);
+      return this.prune();
+    },
+    getHistory: function () {
