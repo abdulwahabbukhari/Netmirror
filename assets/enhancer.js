@@ -1478,3 +1478,17 @@
       position: fixed;
       inset: 0;
       z-index: 1000050;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    #nm-profile-pop.visible {
+      display: flex;
+    }
+    #nm-profile-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.58);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
