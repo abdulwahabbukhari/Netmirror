@@ -3379,3 +3379,18 @@
       fetch('https://api.github.com/repos/smartworldarafath/Netmirror/releases/latest')
         .then(function (r) { return r.json(); })
         .then(function (release) {
+          if (!release || !release.tag_name) {
+            renderUpdateError('Unable to check updates (Offline or rate limit).');
+            return;
+          }
+          const latestTag = release.tag_name;
+          const cmp = compareSemver(latestTag, NM_VERSION);
+          if (cmp <= 0) {
+            resultGroup.innerHTML = `
+              <div class="nm-item" style="cursor:default;">
+                <div class="nm-upd-circle ok">${ICONS.check}</div>
+                <div class="nm-item-text">
+                  <div class="nm-item-title" style="font-size:15.5px;">You're on the latest version</div>
+                  <div class="nm-item-subtitle" style="margin-top:4px;">Latest GitHub release: ${escapeHtml(latestTag)} • Checked ${escapeHtml(formatLastChecked(nowTs))}</div>
+                </div>
+              </div>
