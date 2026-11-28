@@ -1739,3 +1739,18 @@
       backdrop-filter: blur(12px) !important;
       color: #ffffff !important;
       border-radius: 999px !important;
+      height: 48px !important;
+      font-size: 15.5px !important;
+      font-weight: 600 !important;
+      margin-bottom: 0 !important;
+    }
+    #exampleModalScrollable .model-description {
+      color: var(--nm-text) !important;
+      font-size: 13.5px !important;
+      line-height: 1.48 !important;
+      font-weight: 400 !important;
+      margin-bottom: 8px !important;
+    }
+    #exampleModalScrollable .casting {
+      color: var(--nm-subtext) !important;
+      font-size: 12.5px !important;
