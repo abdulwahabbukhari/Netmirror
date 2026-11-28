@@ -375,3 +375,17 @@
     html.nm-theme-animating .nm-top-icon-btn,
     html.nm-theme-animating .nm-sub-back,
     html.nm-theme-animating #nm-floating-dock,
+    html.nm-theme-animating .nm-capsule-bar,
+    html.nm-theme-animating .nm-hist-row {
+      transition:
+        background-color 360ms cubic-bezier(0.22, 1, 0.36, 1),
+        color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 360ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+
+    .nm-item.nm-disabled {
+      opacity: 0.44;
+      pointer-events: none;
+      filter: grayscale(0.2);
+      transition: opacity 260ms ease;
