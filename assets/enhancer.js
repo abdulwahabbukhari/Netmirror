@@ -2581,3 +2581,17 @@
     const q = getPreferredQuality();
     document.querySelectorAll('#nm-vq-tabs .nm-capsule-opt').forEach(function (el) {
       el.classList.toggle('active', el.getAttribute('data-q') === q);
+    });
+    const sub = document.getElementById('nm-vq-main-sub');
+    if (sub) {
+      sub.textContent = 'Default playback: ' + q.charAt(0).toUpperCase() + q.slice(1);
+    }
+  }
+
+  function createSettingsDOM() {
+    if (!document.body || document.getElementById('nm-settings-screen')) return;
+
+    const isHdOn = document.cookie.indexOf('hd=on') !== -1;
+    const apkSize = (window.NetMirrorNative && window.NetMirrorNative.getApkSizeMb)
+      ? window.NetMirrorNative.getApkSizeMb()
+      : '';
