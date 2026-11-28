@@ -2987,3 +2987,18 @@
       </div>
       <div class="nm-content">
         <div class="nm-section-title">Installed Version</div>
+        <div class="nm-card-group">
+          <div class="nm-item" style="cursor:default;">
+            <div class="nm-upd-circle ok">${ICONS.check}</div>
+            <div class="nm-item-text">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="nm-item-title" style="margin-bottom:0;">NetMirror v${NM_VERSION}</span>
+                <span class="nm-pill-badge green">✓ Installed</span>
+              </div>
+              <div class="nm-item-subtitle" id="nm-installed-sub" style="margin-top:4px;">Currently active build on this device${sizeText}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nm-section-title">Latest Release Status</div>
+        <div class="nm-card-group" id="nm-update-result">
