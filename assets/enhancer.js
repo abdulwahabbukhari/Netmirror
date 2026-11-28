@@ -999,3 +999,17 @@
       border: 1px solid var(--nm-border);
       border-radius: 14px;
       box-shadow: var(--nm-shadow);
+      padding: 6px;
+      display: none;
+      z-index: 50;
+    }
+    .nm-sub-dropdown.open {
+      display: block;
+    }
+    .nm-sub-dropdown-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--nm-text);
+      cursor: pointer;
