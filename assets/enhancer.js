@@ -549,3 +549,18 @@
       top: 0;
       height: 1.5px;
       width: 48px;
+      z-index: 20;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(255, 50, 35, 0.55) 0%,
+        rgba(255, 50, 35, 0) 75%
+      );
+    }
+
+    #nm-dock-bar {
+      bottom: 1px;
+      height: 2.5px;
+      width: 36px;
+      z-index: 20;
+      background: #ff2a1f;
+      border-radius: 999px;
