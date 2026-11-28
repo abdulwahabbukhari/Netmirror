@@ -244,3 +244,18 @@
 
   function escapeHtml(str) {
     return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function copyToClipboard(text, msg) {
+    const str = String(text || '');
+    const done = function () { showToast(msg || 'Copied to clipboard'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(str).then(done).catch(function () { fallbackCopy(str, done); });
+    } else {
+      fallbackCopy(str, done);
+    }
