@@ -3060,3 +3060,17 @@
         </div>
         <div style="font-size:12px; color:var(--nm-subtext); margin: 12px 12px 0 12px; line-height:1.4;">
           Note: If your device does not physically support 90Hz or 120Hz display modes, standard 60Hz mode will be enforced automatically.
+        </div>
+      </div>
+    `;
+    document.body.appendChild(advSub);
+
+    // ==========================================
+    // 8. SETTINGS EVENT HANDLERS
+    // ==========================================
+    // Search toggle & live filter
+    const searchBtn = document.getElementById('nm-settings-search-btn');
+    const searchWrap = document.getElementById('nm-settings-search-wrap');
+    const searchInput = document.getElementById('nm-settings-search-input');
+    searchBtn.addEventListener('click', function () {
+      const open = searchWrap.classList.toggle('open');
