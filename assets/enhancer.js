@@ -810,3 +810,18 @@
       }
       .tray-item, .card, .poster {
         min-width: 160px !important;
+      }
+      .bottom-navigation-container {
+        padding-left: 20% !important;
+        padding-right: 20% !important;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .bottom-navigation-container {
+        padding-left: 32% !important;
+        padding-right: 32% !important;
+      }
+      .tray-item, .card, .poster {
+        min-width: 180px !important;
+      }
