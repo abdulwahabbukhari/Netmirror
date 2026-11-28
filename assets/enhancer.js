@@ -2523,3 +2523,17 @@
         darkSub.textContent = 'Light mode active';
       }
     }
+    if (followSub) {
+      followSub.textContent = st.followSystem
+        ? 'Matching device theme (' + (st.systemDark ? 'Dark' : 'Light') + ')'
+        : 'Follow your device Dark/Light theme';
+    }
+    if (amoledSub) {
+      if (st.effectiveAmoled) {
+        amoledSub.textContent = 'Pure #000000 OLED black active';
+      } else if (st.amoled && !st.dark) {
+        amoledSub.textContent = 'Enabled (applies when Dark Mode is active)';
+      } else {
+        amoledSub.textContent = 'Switch on for pure black OLED theme';
+      }
+    }
