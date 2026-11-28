@@ -1275,3 +1275,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      margin-right: 14px;
+      flex-shrink: 0;
+    }
+    .nm-upd-circle.err {
+      width: 44px;
+      height: 44px;
+      border: 1.8px solid #d97757;
+      background: rgba(217, 119, 87, 0.08);
+      color: #d97757;
+    }
+    .nm-upd-circle.ok {
+      border-color: rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.12);
+      color: #34d399;
