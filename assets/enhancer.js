@@ -1159,3 +1159,17 @@
       border-radius: 999px;
       gap: 4px;
       margin-bottom: 16px;
+    }
+    .nm-capsule-opt {
+      flex: 1;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--nm-subtext);
+      cursor: pointer;
+      transition: all 240ms cubic-bezier(0.16, 1, 0.3, 1);
+      user-select: none;
+    }
+    .nm-capsule-opt.active {
