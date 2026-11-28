@@ -2784,3 +2784,18 @@
           <button type="button" class="nm-top-icon-btn" id="nm-hist-menu-btn">${ICONS.dots}</button>
           <div class="nm-sub-dropdown" id="nm-hist-dropdown">
             <div class="nm-sub-dropdown-item" id="nm-hist-clear-btn">Clear watch history</div>
+          </div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div id="nm-history-list"></div>
+      </div>
+    `;
+    document.body.appendChild(histSub);
+
+    // Subpage 2: Likes
+    const likesSub = document.createElement('div');
+    likesSub.id = 'nm-sub-likes';
+    likesSub.className = 'nm-subpage';
+    likesSub.innerHTML = `
+      <div class="nm-sub-header">
