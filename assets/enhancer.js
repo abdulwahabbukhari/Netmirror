@@ -2712,3 +2712,17 @@
             <div class="nm-item-icon" style="background: linear-gradient(135deg, #ec4899, #e11d48);">${ICONS.likes}</div>
             <div class="nm-item-vsep"></div>
             <div class="nm-item-text">
+              <div class="nm-item-title">Likes</div>
+              <div class="nm-item-subtitle">Liked movies &amp; series (Coming soon)</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+
+          <div class="nm-item" id="nm-btn-saved">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">${ICONS.saved}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Saved</div>
+              <div class="nm-item-subtitle">Movies &amp; series saved to My List</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
