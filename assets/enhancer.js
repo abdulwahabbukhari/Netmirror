@@ -2929,3 +2929,18 @@
         </div>
         <div class="nm-sub-menu-wrap">
           <button type="button" class="nm-top-icon-btn" id="nm-info-menu-btn">${ICONS.dots}</button>
+          <div class="nm-sub-dropdown" id="nm-info-dropdown">
+            <div class="nm-sub-dropdown-item" id="nm-info-copy-all">Copy details</div>
+          </div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-info-hero">
+          <div class="nm-app-icon-box">
+            <img src="${NM_APP_ICON_URI}" alt="NetMirror Icon" />
+          </div>
+          <div class="nm-info-name">NetMirror</div>
+          <div class="nm-info-ver-row">
+            <span class="nm-info-ver-text">Version ${NM_VERSION} (Build ${NM_BUILD})</span>
+            <span class="nm-pill-badge">✓ ${NM_CHANNEL}</span>
+          </div>
