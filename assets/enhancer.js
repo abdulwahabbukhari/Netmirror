@@ -2857,3 +2857,16 @@
             <label class="nm-switch">
               <input type="checkbox" id="nm-dark-checkbox">
               <span class="nm-slider"></span>
+            </label>
+          </div>
+          <div class="nm-item" id="nm-follow-sys-row">
+            <div class="nm-item-text">
+              <div class="nm-item-title">Follow system</div>
+              <div class="nm-item-subtitle" id="nm-follow-sys-status">Follow your device Dark/Light theme</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-follow-sys-checkbox">
+              <span class="nm-slider"></span>
+            </label>
+          </div>
+        </div>
