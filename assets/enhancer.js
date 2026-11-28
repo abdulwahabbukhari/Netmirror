@@ -636,3 +636,18 @@
       align-items: center;
       justify-content: center;
       height: 100%;
+      width: 100%;
+      pointer-events: none;
+    }
+
+    .nm-dock-center-halo {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(229, 9, 20, 0.22) 0%, rgba(154, 5, 10, 0.08) 55%, transparent 75%);
+    }
+
+    .nm-dock-n-wrap {
+      position: relative;
+      display: flex;
