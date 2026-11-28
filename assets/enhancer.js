@@ -2420,3 +2420,19 @@
       container.appendChild(row);
     });
   }
+
+  function renderCategoryGrid(containerId, list, emptyTitle, emptyDesc, isSaved) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    if (!list.length) {
+      container.innerHTML = `
+        <div class="nm-empty-state">
+          <div class="nm-empty-icon">${isSaved ? ICONS.saved : ICONS.likes}</div>
+          <div style="font-size:16px;font-weight:700;color:var(--nm-text);margin-bottom:6px;">${emptyTitle}</div>
+          <div style="font-size:13px;">${emptyDesc}</div>
+        </div>
+      `;
+      return;
+    }
+
+    const grid = document.createElement('div');
