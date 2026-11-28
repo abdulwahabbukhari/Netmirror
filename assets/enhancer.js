@@ -1362,3 +1362,17 @@
       display: none;
     }
     .nm-radio-item.selected .nm-radio-circle:after { display: block; }
+
+    /* History YouTube-style List & Poster Grid (Likes/Saved) */
+    .nm-hist-day {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--nm-subtext);
+      margin: 18px 0 10px 4px;
+    }
+    .nm-hist-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+      border-radius: 14px;
