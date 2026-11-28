@@ -1130,3 +1130,17 @@
       transition: 300ms cubic-bezier(0.16, 1, 0.3, 1);
       border-radius: 999px;
     }
+    .nm-slider:before {
+      position: absolute;
+      content: "";
+      height: 24px;
+      width: 24px;
+      left: 4px;
+      bottom: 4px;
+      background-color: #ffffff;
+      transition: 300ms cubic-bezier(0.16, 1, 0.3, 1);
+      border-radius: 50%;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+    .nm-switch input:checked + .nm-slider {
+      background-color: var(--nm-switch-on);
