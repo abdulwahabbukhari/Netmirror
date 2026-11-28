@@ -3597,3 +3597,17 @@
     // Wrap set_model_post & clear_model_post once available
     function wrapSiteFns() {
       if (typeof window.set_model_post === 'function' && !window.set_model_post._nmWrapped) {
+        const origSet = window.set_model_post;
+        const wrappedSet = function () {
+          enhanceModalUI();
+          const res = origSet.apply(this, arguments);
+          setTimeout(syncModalMyListState, 250);
+          setTimeout(syncModalMyListState, 1200);
+          setTimeout(syncModalMyListState, 2400);
+          return res;
+        };
+        wrappedSet._nmWrapped = true;
+        window.set_model_post = wrappedSet;
+      }
+
+      if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
