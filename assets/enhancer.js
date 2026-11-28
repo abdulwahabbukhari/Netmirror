@@ -3858,3 +3858,18 @@
     dock.id = 'nm-floating-dock';
     dock.setAttribute('aria-label', 'Primary Navigation');
     dock.innerHTML = `
+      <div id="nm-dock-ambient" class="nm-dock-follower"></div>
+      <div id="nm-dock-top-ref" class="nm-dock-follower"></div>
+      <div id="nm-dock-bar" class="nm-dock-follower"></div>
+
+      <button type="button" data-section="0" class="nm-dock-item" aria-label="Home">
+        <div class="nm-dock-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 10.2L12 3.5l7.5 6.7v8.8a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4.5 19v-8.8z" />
+            <path d="M9.8 20.5v-5.3a1.2 1.2 0 0 1 1.2-1.2h2a1.2 1.2 0 0 1 1.2 1.2v5.3" />
+          </svg>
+        </div>
+        <span class="nm-dock-label">Home</span>
+      </button>
+
+      <button type="button" data-section="1" class="nm-dock-item" aria-label="Series">
