@@ -2552,3 +2552,17 @@
       }
       const curSys = getSystemIsDark();
       if (curSys !== lastSys) {
+        lastSys = curSys;
+        syncAppearanceUI(true);
+      } else {
+        applyThemeClasses(false);
+      }
+    }
+
+    try {
+      if (window.matchMedia) {
+        const mq = window.matchMedia('(prefers-color-scheme: dark)');
+        if (mq && typeof mq.addEventListener === 'function') {
+          mq.addEventListener('change', checkSysChange);
+        } else if (mq && typeof mq.addListener === 'function') {
+          mq.addListener(checkSysChange);
