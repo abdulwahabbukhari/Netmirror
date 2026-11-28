@@ -3394,3 +3394,17 @@
                   <div class="nm-item-subtitle" style="margin-top:4px;">Latest GitHub release: ${escapeHtml(latestTag)} • Checked ${escapeHtml(formatLastChecked(nowTs))}</div>
                 </div>
               </div>
+            `;
+            return;
+          }
+
+          const releaseName = release.name || latestTag;
+          let apkAsset = null;
+          if (release.assets && release.assets.length > 0) {
+            apkAsset = release.assets.find(function (a) { return a.name && a.name.endsWith('.apk'); }) || release.assets[0];
+          }
+          const downloadUrl = apkAsset ? apkAsset.browser_download_url : release.html_url;
+
+          resultGroup.innerHTML = `
+            <div class="nm-item" style="flex-direction:column; align-items:flex-start; cursor:default;">
+              <div style="display:flex; justify-content:space-between; width:100%; align-items:center; gap:8px;">
