@@ -3712,3 +3712,19 @@
             candidates.push({ idx: i, score: h * 100000 + br });
           }
           if (!candidates.length) return;
+
+          candidates.sort(function (a, b) { return a.score - b.score; });
+          const pref = getPreferredQuality();
+          let pick = candidates[candidates.length - 1]; // high
+          if (pref === 'low') {
+            pick = candidates[0];
+          } else if (pref === 'medium') {
+            pick = candidates[Math.floor((candidates.length - 1) / 2)];
+          }
+
+          applied = true;
+          pl.setCurrentQuality(pick.idx);
+        }
+
+        pl.on('levels', applyPreferredQuality);
+        pl.on('firstFrame', applyPreferredQuality);
