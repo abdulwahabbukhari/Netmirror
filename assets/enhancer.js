@@ -4003,3 +4003,18 @@
         if (settingsScreen) {
           settingsScreen.classList.add('active');
           window.__NM_SETTINGS_OPEN__ = true;
+        }
+        updateDockIndicator(3);
+        return;
+      }
+
+      const onclickAttr = link.getAttribute('onclick') || '';
+      let targetUrl = '';
+      const m = onclickAttr.match(/location\.href\s*=\s*['"]([^'"]+)['"]/);
+      if (m) targetUrl = m[1];
+      if (!targetUrl || onclickAttr.includes('reload')) return;
+
+      e.preventDefault();
+      e.stopPropagation();
+
+      if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
