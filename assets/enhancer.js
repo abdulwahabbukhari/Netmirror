@@ -1405,3 +1405,18 @@
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+    .nm-hist-sub {
+      font-size: 12.5px;
+      color: var(--nm-subtext);
+    }
+
+    .nm-poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 600px) {
+      .nm-poster-grid { grid-template-columns: repeat(4, 1fr); }
