@@ -709,3 +709,17 @@
     html.nm-theme-light .spotlight .info .rating {
       color: #0284c7 !important;
     }
+    html.nm-theme-light .spotlight .info .genre {
+      color: #4b5563 !important;
+    }
+    html.nm-theme-light .spotlight .info .btn-play {
+      background: #111827 !important;
+      color: #ffffff !important;
+    }
+    html.nm-theme-light .spotlight .info .btn-play .svg-icon {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light .spotlight .info .btn-play.btn-mylist {
+      background: rgba(255, 255, 255, 0.92) !important;
+      color: #111827 !important;
+      border: 1px solid rgba(15, 23, 42, 0.14) !important;
