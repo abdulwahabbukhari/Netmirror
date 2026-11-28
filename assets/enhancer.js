@@ -476,3 +476,18 @@
       overflow: hidden;
       display: grid;
       grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 0 10px;
+      z-index: 20;
+      user-select: none;
+      -webkit-user-select: none;
+      background: linear-gradient(180deg, rgba(22, 26, 30, 0.92) 0%, rgba(13, 16, 20, 0.96) 100%);
+      backdrop-filter: blur(22px) saturate(140%);
+      -webkit-backdrop-filter: blur(22px) saturate(140%);
+      border: 1.5px solid rgba(255, 255, 255, 0.10);
+      box-shadow:
+        0 20px 44px rgba(0, 0, 0, 0.85),
+        inset 0 1px 1px rgba(255, 255, 255, 0.12),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.04);
+      transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1), opacity 260ms ease;
+    }
