@@ -3364,3 +3364,18 @@
       `;
       document.getElementById('nm-upd-retry-inline').addEventListener('click', fetchLatestGitHubRelease);
     }
+
+    function fetchLatestGitHubRelease() {
+      const resultGroup = document.getElementById('nm-update-result');
+      resultGroup.innerHTML = `
+        <div class="nm-item" style="justify-content:center; padding: 24px;">
+          <div style="color: var(--nm-subtext); font-size:14px;">Checking for updates from GitHub...</div>
+        </div>
+      `;
+
+      const nowTs = Date.now();
+      localStorage.setItem('nm_last_update_check', String(nowTs));
+
+      fetch('https://api.github.com/repos/smartworldarafath/Netmirror/releases/latest')
+        .then(function (r) { return r.json(); })
+        .then(function (release) {
