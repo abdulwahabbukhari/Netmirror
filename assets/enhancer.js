@@ -2915,3 +2915,17 @@
         </div>
       </div>
     `;
+    document.body.appendChild(vqSub);
+
+    // Subpage 6: App Info (Matches photo_1_2026-11-28_22-13-15.jpg)
+    const infoSub = document.createElement('div');
+    infoSub.id = 'nm-sub-info';
+    infoSub.className = 'nm-subpage';
+    infoSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">App Info</div>
+        </div>
+        <div class="nm-sub-menu-wrap">
+          <button type="button" class="nm-top-icon-btn" id="nm-info-menu-btn">${ICONS.dots}</button>
