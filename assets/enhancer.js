@@ -4061,3 +4061,17 @@
   // 11. AUTHORITATIVE ANDROID NATIVE BACK GESTURE (BUG 1)
   // ==========================================
   function nmPress() {
+    // 1. Profile popup open?
+    const profilePop = document.getElementById('nm-profile-pop');
+    if (profilePop && profilePop.classList.contains('visible')) {
+      closeProfilePopup();
+      return true;
+    }
+
+    // 2. Settings sub-screen open? (History, Likes, Saved, Appearance, Quality, Info, Updates, Advanced)
+    if (window.__NM_SETTINGS_SUBPAGE_OPEN__ || document.querySelector('.nm-subpage.active')) {
+      if (typeof window.__NM_CLOSE_SUBPAGE__ === 'function') {
+        window.__NM_CLOSE_SUBPAGE__();
+      }
+      return true;
+    }
