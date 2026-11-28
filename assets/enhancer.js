@@ -2654,3 +2654,17 @@
             <div class="nm-item-icon" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">${ICONS.info}</div>
             <div class="nm-item-vsep"></div>
             <div class="nm-item-text">
+              <div class="nm-item-title">App Info</div>
+              <div class="nm-item-subtitle">Version v${NM_VERSION} (${NM_CHANNEL}), architecture &amp; details</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+
+          <div class="nm-item" id="nm-btn-app-updates">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #22c55e, #15803d);">${ICONS.updates}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">App Updates</div>
+              <div class="nm-item-subtitle">Check for new releases &amp; auto-update</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
