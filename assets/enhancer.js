@@ -3988,3 +3988,18 @@
       const idx = window.__NM_SETTINGS_OPEN__ ? 3 : (typeof window.__NM_DOCK_SECTION__ === 'number' ? window.__NM_DOCK_SECTION__ : getRouteSectionIndex());
       updateDockIndicator(idx);
     });
+
+    document.addEventListener('click', function (e) {
+      const link = e.target.closest('.bottom-navigation-container a.nav-link');
+      if (!link) return;
+
+      if (link.classList.contains('setting-btn') || link.textContent.trim().toLowerCase().includes('setting')) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
+
+        createSettingsDOM();
+        const settingsScreen = document.getElementById('nm-settings-screen');
+        if (settingsScreen) {
+          settingsScreen.classList.add('active');
+          window.__NM_SETTINGS_OPEN__ = true;
