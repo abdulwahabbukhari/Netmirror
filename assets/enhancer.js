@@ -3162,3 +3162,17 @@
     document.getElementById('nm-btn-appearance-hub').addEventListener('click', function () {
       syncVideoQualityUI();
       openSubpage('nm-sub-appearance-hub');
+    });
+    document.getElementById('nm-btn-history').addEventListener('click', function () {
+      renderHistoryList();
+      openSubpage('nm-sub-history');
+    });
+    document.getElementById('nm-btn-likes').addEventListener('click', function () {
+      renderLikesGrid(window.__NM_LIKES_TAB__ || 'series');
+      openSubpage('nm-sub-likes');
+    });
+    document.getElementById('nm-btn-saved').addEventListener('click', function () {
+      renderSavedGrid(window.__NM_SAVED_TAB__ || 'series');
+      openSubpage('nm-sub-saved');
+    });
+    document.getElementById('nm-btn-appearance').addEventListener('click', function () {
