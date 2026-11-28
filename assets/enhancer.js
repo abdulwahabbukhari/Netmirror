@@ -3582,3 +3582,18 @@
     if (btns[3]) {
       btns[3].addEventListener('click', function (e) {
         e.preventDefault();
+        e.stopPropagation();
+        showToast('Report submitted');
+      }, true);
+    }
+  }
+
+  function setupSiteIntegrations() {
+    if (window.__NM_SITE_HOOKED__) return;
+    window.__NM_SITE_HOOKED__ = true;
+
+    enhanceModalUI();
+
+    // Wrap set_model_post & clear_model_post once available
+    function wrapSiteFns() {
+      if (typeof window.set_model_post === 'function' && !window.set_model_post._nmWrapped) {
