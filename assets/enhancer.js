@@ -3408,3 +3408,18 @@
           resultGroup.innerHTML = `
             <div class="nm-item" style="flex-direction:column; align-items:flex-start; cursor:default;">
               <div style="display:flex; justify-content:space-between; width:100%; align-items:center; gap:8px;">
+                <div class="nm-item-title" style="color:#e50914;">${escapeHtml(releaseName)}</div>
+                <span class="nm-pill-badge">${escapeHtml(latestTag)}</span>
+              </div>
+              <div id="nm-upd-notes" class="nm-item-subtitle" style="margin-top:8px; max-height:130px; overflow-y:auto; white-space:pre-line; width:100%;"></div>
+              <div style="margin-top:14px; width:100%;">
+                <button type="button" id="nm-download-update-btn" style="width:100%; padding:12px; background:#10b981; color:#fff; border:none; border-radius:999px; font-weight:700; cursor:pointer;">
+                  Download &amp; Install Update
+                </button>
+              </div>
+            </div>
+          `;
+          document.getElementById('nm-upd-notes').textContent = release.body || 'No release notes provided.';
+          document.getElementById('nm-download-update-btn').addEventListener('click', function () {
+            if (window.NetMirrorNative && window.NetMirrorNative.downloadUpdate) {
+              window.NetMirrorNative.downloadUpdate(downloadUrl);
