@@ -2726,3 +2726,18 @@
               <div class="nm-item-subtitle">Movies &amp; series saved to My List</div>
             </div>
             <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(libHubSub);
+
+    // Hub Subpage B: Appearance & Playback
+    const appHubSub = document.createElement('div');
+    appHubSub.id = 'nm-sub-appearance-hub';
+    appHubSub.className = 'nm-subpage';
+    appHubSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Appearance &amp; Playback</div>
