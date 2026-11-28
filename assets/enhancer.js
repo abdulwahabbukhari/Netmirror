@@ -767,3 +767,17 @@
     }
     html.nm-theme-light #search .search-icon {
       filter: invert(1) !important;
+    }
+    html.nm-theme-light #search .hd-onoff-1 {
+      background: #e5e7eb !important;
+    }
+    html.nm-theme-light #search .hd-onoff-1 p {
+      color: #111827 !important;
+    }
+    html.nm-theme-light #search .search-p,
+    html.nm-theme-light #search .ott-error {
+      background: #e5e7eb !important;
+    }
+    html.nm-theme-light #search .top-search-solo {
+      color: #111827 !important;
+    }
