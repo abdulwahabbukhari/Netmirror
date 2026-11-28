@@ -2493,3 +2493,18 @@
       true
     );
   }
+
+  function syncAppearanceUI(animate) {
+    const st = applyThemeClasses(animate === true);
+    const darkRow = document.getElementById('nm-dark-row');
+    const darkCb = document.getElementById('nm-dark-checkbox');
+    const followCb = document.getElementById('nm-follow-sys-checkbox');
+    const amoledCb = document.getElementById('nm-amoled-checkbox');
+    const darkSub = document.getElementById('nm-dark-status');
+    const followSub = document.getElementById('nm-follow-sys-status');
+    const amoledSub = document.getElementById('nm-amoled-status');
+
+    if (darkCb) {
+      darkCb.checked = st.dark;
+      darkCb.disabled = st.followSystem;
+    }
