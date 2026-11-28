@@ -2958,3 +2958,18 @@
             <div class="nm-copy-btn" aria-label="Copy package name">${ICONS.copy}</div>
           </div>
           <div class="nm-item"><div class="nm-spec-icon">${ICONS.android}</div><div class="nm-item-text"><div class="nm-item-title">Target SDK</div><div class="nm-item-subtitle">Android 15 (API 35)</div></div></div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.cpu}</div><div class="nm-item-text"><div class="nm-item-title">Architecture</div><div class="nm-item-subtitle">Universal (arm64-v8a, armeabi-v7a, x86, x86_64)</div></div></div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.speed}</div><div class="nm-item-text"><div class="nm-item-title">Motion Engine</div><div class="nm-item-subtitle">60/120 FPS Hardware-Accelerated Compositor</div></div></div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.shield}</div><div class="nm-item-text"><div class="nm-item-title">Ad Policy</div><div class="nm-item-subtitle">Automated Background Handshake (Zero Intrusive Popups)</div></div></div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.lock}</div><div class="nm-item-text"><div class="nm-item-title">Security &amp; Sandbox</div><div class="nm-item-subtitle">Audited (No screen capture, no mic, zero trackers)</div></div></div>
+          <div class="nm-item"><div class="nm-spec-icon">${ICONS.user}</div><div class="nm-item-text"><div class="nm-item-title">Developer &amp; Maintainer</div><div class="nm-item-subtitle">smartworldarafath</div></div></div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(infoSub);
+
+    // Subpage 7: App Updates (Matches 1795877180756.jpg)
+    const updatesSub = document.createElement('div');
+    updatesSub.id = 'nm-sub-updates';
+    updatesSub.className = 'nm-subpage';
+    updatesSub.innerHTML = `
