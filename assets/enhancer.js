@@ -230,3 +230,17 @@
       const sid = String(id || '');
       const list = safeParseJson('nm_likes', []).filter(function (x) { return x && String(x.id) !== sid; });
       safeSaveJson('nm_likes', list);
+    }
+  };
+  window.NMLibrary = NMLibrary;
+  NMLibrary.prune();
+
+  function getPreferredQuality() {
+    const q = localStorage.getItem('nm_video_quality');
+    if (q === 'low' || q === 'medium' || q === 'high') return q;
+    localStorage.setItem('nm_video_quality', 'high');
+    return 'high';
+  }
+
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
