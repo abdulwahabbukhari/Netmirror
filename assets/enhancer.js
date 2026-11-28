@@ -114,3 +114,17 @@
           localStorage.setItem(key, JSON.stringify(arr.slice(0, 50)));
           return true;
         } catch (e2) {}
+      }
+      return false;
+    }
+  }
+
+  function getHistoryCutoffTs(nowMs) {
+    const d = new Date(nowMs || Date.now());
+    const startOfToday = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    return startOfToday - 14 * DAY_MS; // Max 15 calendar days (today + 14 prior days)
+  }
+
+  function normalizeItem(item) {
+    if (!item || !item.id) return null;
+    const id = String(item.id).trim();
