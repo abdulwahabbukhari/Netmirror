@@ -1754,3 +1754,17 @@
     #exampleModalScrollable .casting {
       color: var(--nm-subtext) !important;
       font-size: 12.5px !important;
+      margin-bottom: 4px !important;
+    }
+    #exampleModalScrollable .model-rating-box {
+      margin: 16px 0 18px 0 !important;
+    }
+    #exampleModalScrollable .model-rating-box .btn-main {
+      background: transparent !important;
+      color: var(--nm-subtext) !important;
+      font-weight: 500 !important;
+      cursor: pointer !important;
+    }
+    #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on {
+      color: #34d399 !important;
+    }
