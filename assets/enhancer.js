@@ -3887,3 +3887,18 @@
       <div class="nm-dock-center">
         <div class="nm-dock-center-halo"></div>
         <div class="nm-dock-n-wrap">
+          <svg viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="nmDockLeftGrad" x1="18" y1="12" x2="38" y2="98" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF3B1F" />
+                <stop offset="50%" stop-color="#E61414" />
+                <stop offset="100%" stop-color="#9A050A" />
+              </linearGradient>
+              <linearGradient id="nmDockRightGrad" x1="72" y1="10" x2="76" y2="96" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9319E8" />
+                <stop offset="28%" stop-color="#D91686" />
+                <stop offset="65%" stop-color="#FF1E38" />
+                <stop offset="100%" stop-color="#FF2E1F" />
+              </linearGradient>
+              <linearGradient id="nmDockDiagGrad" x1="25" y1="12" x2="78" y2="98" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF381C" />
