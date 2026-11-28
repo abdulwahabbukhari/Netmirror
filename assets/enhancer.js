@@ -2610,3 +2610,17 @@
       </div>
       <div class="nm-content" id="nm-settings-content">
         <div class="nm-section-title" data-sec="library">Library &amp; Personalization</div>
+        <div class="nm-card-group" data-sec="library">
+          <div class="nm-item" id="nm-btn-library-hub" data-keywords="history likes saved library watch my list">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #f97316, #ef4444);">${ICONS.libraryHub}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">History &amp; Library</div>
+              <div class="nm-item-subtitle">History, Likes &amp; Saved</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+
+          <div class="nm-item" id="nm-btn-appearance-hub" data-keywords="appearance playback theme dark mode light amoled follow system video quality">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #6366f1, #4f46e5);">${ICONS.appearanceHub}</div>
+            <div class="nm-item-vsep"></div>
