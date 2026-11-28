@@ -3815,3 +3815,17 @@
 
     mainContainer.style.transition = 'opacity 180ms cubic-bezier(0.22, 1, 0.36, 1), transform 180ms cubic-bezier(0.22, 1, 0.36, 1)';
     mainContainer.style.opacity = '0';
+    mainContainer.style.transform = 'translate3d(0, 8px, 0)';
+
+    fetch(targetUrl, {
+      headers: { 'X-Requested-With': 'https://net52.cc/streamtape.php' }
+    })
+    .then(function (r) { return r.text(); })
+    .then(function (html) {
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(html, 'text/html');
+      const newTray = doc.querySelector('.tray-container') || doc.querySelector('#main') || doc.querySelector('.content');
+
+      if (newTray && mainContainer) {
+        mainContainer.innerHTML = newTray.innerHTML;
+        window.history.pushState(null, '', targetUrl);
