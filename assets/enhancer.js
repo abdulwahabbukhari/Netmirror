@@ -3263,3 +3263,18 @@
       e.stopPropagation();
       setThemePreferences({ followSystem: followCb.checked });
     });
+
+    document.getElementById('nm-amoled-row').addEventListener('click', function (e) {
+      if (e.target.closest('.nm-switch')) return;
+      setThemePreferences({ amoled: !amoledCb.checked });
+    });
+    amoledCb.addEventListener('change', function (e) {
+      e.stopPropagation();
+      setThemePreferences({ amoled: amoledCb.checked });
+    });
+    syncAppearanceUI(false);
+
+    // Video Quality capsule
+    document.querySelectorAll('#nm-vq-tabs .nm-capsule-opt').forEach(function (el) {
+      el.addEventListener('click', function () {
+        const q = el.getAttribute('data-q');
