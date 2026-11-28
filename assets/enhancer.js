@@ -3219,3 +3219,18 @@
     document.querySelectorAll('#nm-saved-tabs .nm-capsule-opt').forEach(function (el) {
       el.addEventListener('click', function () { renderSavedGrid(el.getAttribute('data-cat')); });
     });
+
+    // Appearance switches (fixed: no double-toggle when tapping .nm-switch capsule slider)
+    const darkCb = document.getElementById('nm-dark-checkbox');
+    const followCb = document.getElementById('nm-follow-sys-checkbox');
+    const amoledCb = document.getElementById('nm-amoled-checkbox');
+
+    function setThemePreferences(opts) {
+      if (typeof opts.followSystem === 'boolean') {
+        localStorage.setItem('nm_theme_follow_system', opts.followSystem ? '1' : '0');
+      }
+      if (typeof opts.dark === 'boolean') {
+        localStorage.setItem('nm_theme_dark', opts.dark ? '1' : '0');
+        if (!opts.dark && typeof opts.amoled !== 'boolean') {
+          localStorage.setItem('nm_theme_amoled', '0');
+        }
