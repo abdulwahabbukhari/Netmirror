@@ -622,3 +622,17 @@
       color: #ff2a1f !important;
       filter: drop-shadow(0 0 8px rgba(255, 42, 31, 0.65));
       transform: translateY(-1px);
+    }
+
+    .nm-dock-item.active .nm-dock-label {
+      color: #ff2a1f !important;
+      text-shadow: 0 0 12px rgba(255, 42, 31, 0.5);
+    }
+
+    .nm-dock-center {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
