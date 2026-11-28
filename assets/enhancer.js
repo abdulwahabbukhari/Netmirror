@@ -1434,3 +1434,18 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
+    }
+    .nm-grid-remove {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
