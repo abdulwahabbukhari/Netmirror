@@ -2217,3 +2217,19 @@
       }
     }, 2000);
   }
+
+  // ==========================================
+  // 6. PROFILE POPUP (BUG 2 - ICON-ORIGIN ANIMATED)
+  // ==========================================
+  let profileAnimLock = false;
+
+  function createProfilePopupDOM() {
+    if (!document.body || document.getElementById('nm-profile-pop')) return;
+    const pop = document.createElement('div');
+    pop.id = 'nm-profile-pop';
+    pop.innerHTML = `
+      <div id="nm-profile-backdrop"></div>
+      <div id="nm-profile-card">
+        <button type="button" id="nm-profile-close" aria-label="Close">✕</button>
+        <div class="nm-app-icon-box" style="width:82px;height:82px;border-radius:20px;margin-bottom:16px;">
+          <img src="${NM_APP_ICON_URI}" alt="NetMirror" />
