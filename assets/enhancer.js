@@ -796,3 +796,17 @@
     }
     html.nm-theme-light ::-webkit-scrollbar {
       background: #f4f5f7 !important;
+    }
+    html.nm-theme-light ::-webkit-scrollbar-thumb {
+      background: #cbd5e1 !important;
+    }
+
+    /* 5. Tablet & Large Screen Optimization */
+    @media (min-width: 600px) {
+      .tray-container, .main-container {
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        padding: 0 24px !important;
+      }
+      .tray-item, .card, .poster {
+        min-width: 160px !important;
