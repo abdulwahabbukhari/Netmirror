@@ -3640,3 +3640,18 @@
             title: altTitle,
             poster: 'https://imgcdn.kim/poster/h/' + pid + '.jpg',
             vPoster: 'https://imgcdn.kim/nf/v/200/' + pid + '.jpg',
+            type: 'movie'
+          });
+          showToast(res.saved ? 'Saved to My List' : 'Removed from My List');
+        }
+      }
+    }, true);
+  }
+
+  function recordWatchHistory(videoId) {
+    try {
+      const modal = document.getElementById('exampleModalScrollable');
+      const postId = (modal && modal.getAttribute('data-post')) || String(videoId || '');
+      if (!postId) return;
+      const isSeries = modal && modal.getAttribute('data-type') === 't';
+      const title = (modal && modal.querySelector('.model-title')?.textContent?.trim()) || 'Title #' + postId;
