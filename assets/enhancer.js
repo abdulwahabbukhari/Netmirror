@@ -433,3 +433,16 @@
     html.nm-theme-amoled body, html.nm-theme-amoled .app,
     html.nm-theme-amoled #exampleModalScrollable .modal-content,
     html.nm-theme-amoled #search {
+      background-color: #000000 !important;
+    }
+
+    /* 3. 60/120 FPS Snappy GPU Poster Cards */
+    .tray-item, .card, .poster, .video-card, .modal-img-poster, .m-c-l, .slider-item, .post-data {
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+      border-radius: 10px !important;
+    }
+
+    .tray-item:active, .card:active, .video-card:active, .slider-item:active, .post-data:active {
+      transform: scale(0.96) !important;
+      transition: transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+    }
