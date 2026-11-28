@@ -3495,3 +3495,18 @@
       type: type
     };
   }
+
+  function syncModalMyListState() {
+    const modal = document.getElementById('exampleModalScrollable');
+    if (!modal) return;
+    const id = modal.getAttribute('data-post') || '';
+    const btn = modal.querySelector('.btn-mylist2');
+    if (!btn) return;
+    const saved = id ? NMLibrary.isSaved(id) : false;
+    btn.classList.toggle('nm-saved-on', saved);
+    const iconSpan = btn.querySelector('span.btn:first-child');
+    if (iconSpan) {
+      iconSpan.innerHTML = saved
+        ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
+        : '<img class="svg-icon" src="/mobile/img/plus2222.svg">';
+    }
