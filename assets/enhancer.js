@@ -143,3 +143,17 @@
 
   const NMLibrary = {
     prune: function (nowMs) {
+      const cutoff = getHistoryCutoffTs(nowMs);
+      const list = safeParseJson('nm_history', []);
+      const seen = new Set();
+      const kept = [];
+      list.sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+      for (let i = 0; i < list.length; i++) {
+        const it = normalizeItem(list[i]);
+        if (!it) continue;
+        if (it.ts < cutoff) continue;
+        if (seen.has(it.id)) continue;
+        seen.add(it.id);
+        kept.push(it);
+        if (kept.length >= 500) break;
+      }
