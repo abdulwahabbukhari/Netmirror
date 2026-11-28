@@ -2407,3 +2407,16 @@
       const extraPart = it.extra ? ' • ' + escapeHtml(it.extra) : '';
       const timeStr = new Date(it.ts).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
       row.innerHTML = `
+        <img class="nm-hist-thumb" src="${escapeHtml(it.poster)}" loading="lazy" alt="" onerror="this.src='${escapeHtml(it.vPoster)}'">
+        <div class="nm-hist-meta">
+          <div class="nm-hist-title">${escapeHtml(it.title)}</div>
+          <div class="nm-hist-sub">${typeLabel}${extraPart} • ${timeStr}</div>
+        </div>
+        <div class="nm-chevron">${ICONS.chevRight}</div>
+      `;
+      row.addEventListener('click', function () {
+        openItemFromLibrary(it);
+      });
+      container.appendChild(row);
+    });
+  }
