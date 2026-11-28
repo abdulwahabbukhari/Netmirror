@@ -564,3 +564,17 @@
       z-index: 20;
       background: #ff2a1f;
       border-radius: 999px;
+      box-shadow: 0 0 10px #ff2a1f, 0 -2px 12px rgba(255, 42, 31, 0.9);
+    }
+
+    .nm-dock-item {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      padding: 2px 0 0 0;
+      margin: 0;
