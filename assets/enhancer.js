@@ -2058,3 +2058,18 @@
     .nm-logo-glow {
       width: 72px;
       height: 72px;
+      margin-bottom: 24px;
+      animation: nm-breathe 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    @keyframes nm-breathe {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 16px rgba(229, 9, 20, 0.5)); }
+      50% { transform: scale(1.08); filter: drop-shadow(0 0 32px rgba(229, 9, 20, 0.9)); }
+    }
+    .nm-progress-bar {
+      width: 180px;
+      height: 4px;
+      background: var(--nm-pill-bg);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
