@@ -2755,3 +2755,17 @@
             </div>
             <div class="nm-chevron">${ICONS.chevRight}</div>
           </div>
+
+          <div class="nm-item" id="nm-btn-video-quality">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #14b8a6, #0d9488);">${ICONS.quality}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Video Quality</div>
+              <div class="nm-item-subtitle" id="nm-vq-main-sub">Default playback: High</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(appHubSub);
