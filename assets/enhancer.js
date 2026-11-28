@@ -1580,3 +1580,17 @@
       height: 45%;
       background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
       pointer-events: none;
+    }
+    #exampleModalScrollable .modal-img-poster {
+      object-fit: cover !important;
+      border-radius: 18px !important;
+    }
+    #exampleModalScrollable .play-btn-s {
+      z-index: 3 !important;
+      bottom: 12px !important;
+      left: 12px !important;
+      background: rgba(15, 15, 18, 0.72) !important;
+      backdrop-filter: blur(10px) !important;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+      border-radius: 8px !important;
+      padding: 4px 10px !important;
