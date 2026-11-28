@@ -1492,3 +1492,18 @@
       background: rgba(0, 0, 0, 0.58);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
+      opacity: 0;
+      transition: opacity 320ms ease;
+    }
+    #nm-profile-pop.open #nm-profile-backdrop {
+      opacity: 1;
+    }
+    #nm-profile-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 310px;
+      padding: 30px 24px 26px 24px;
+      border-radius: 26px;
+      background: var(--nm-surface);
+      border: 1px solid var(--nm-border);
