@@ -3234,3 +3234,18 @@
         if (!opts.dark && typeof opts.amoled !== 'boolean') {
           localStorage.setItem('nm_theme_amoled', '0');
         }
+      }
+      if (typeof opts.amoled === 'boolean') {
+        localStorage.setItem('nm_theme_amoled', opts.amoled ? '1' : '0');
+        if (opts.amoled && localStorage.getItem('nm_theme_follow_system') !== '1') {
+          localStorage.setItem('nm_theme_dark', '1');
+        }
+      }
+      syncAppearanceUI(true);
+    }
+
+    document.getElementById('nm-dark-row').addEventListener('click', function (e) {
+      if (e.target.closest('.nm-switch') || darkCb.disabled) return;
+      const nextDark = !darkCb.checked;
+      setThemePreferences({ dark: nextDark, amoled: nextDark ? amoledCb.checked : false });
+    });
