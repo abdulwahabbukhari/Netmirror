@@ -4032,3 +4032,18 @@
 
     document.addEventListener('click', function (e) {
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
+        const bottomNav = document.querySelector('.bottom-navigation-container');
+        if (bottomNav) {
+          bottomNav.style.setProperty('display', 'none', 'important');
+        }
+        const dock = document.getElementById('nm-floating-dock');
+        if (dock) {
+          dock.style.setProperty('display', 'none', 'important');
+        }
+      }
+      if (e.target.closest('.btn-payer-back')) {
+        const bottomNav = document.querySelector('.bottom-navigation-container');
+        if (bottomNav) {
+          bottomNav.style.removeProperty('display');
+        }
+        const dock = document.getElementById('nm-floating-dock');
