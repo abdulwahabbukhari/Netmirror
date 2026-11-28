@@ -2102,3 +2102,18 @@
   // ==========================================
   function ensureToast() {
     let el = document.getElementById('nm-toast');
+    if (!el && document.body) {
+      el = document.createElement('div');
+      el.id = 'nm-toast';
+      document.body.appendChild(el);
+    }
+    return el;
+  }
+
+  function showToast(msg) {
+    if (window.NetMirrorNative && window.NetMirrorNative.showToast) {
+      window.NetMirrorNative.showToast(msg);
+      return;
+    }
+    const el = ensureToast();
+    if (!el) return;
