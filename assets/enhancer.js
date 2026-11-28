@@ -738,3 +738,17 @@
     html.nm-theme-light .top10-img {
       background: #e5e7eb !important;
     }
+    html.nm-theme-light .recentwatch .recent-row {
+      background: #ffffff !important;
+      border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    }
+    html.nm-theme-light .bottom-navigation-container .link-container .nav-link {
+      color: #4b5563 !important;
+    }
+    html.nm-theme-light .bottom-navigation-container .link-container.active .nav-link {
+      color: #111827 !important;
+      font-weight: 700 !important;
+    }
+    html.nm-theme-light .bottom-navigation-container .link-container .iconClass:not(.disneyplus) {
+      filter: brightness(0.22) contrast(1.1) !important;
+    }
