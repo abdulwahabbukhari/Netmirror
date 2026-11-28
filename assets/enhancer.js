@@ -1550,3 +1550,18 @@
       border: 1px solid rgba(16, 185, 129, 0.35);
       color: #34d399;
       font-size: 12.5px;
+      font-weight: 700;
+    }
+    html.nm-theme-light #nm-profile-sub {
+      color: #059669;
+    }
+
+    /* ==========================================
+       8. DETAILS MODAL REDESIGN (photo_1_2026-11-28_22-11-32.jpg)
+       ========================================== */
+    #exampleModalScrollable .modal-header {
+      position: relative !important;
+      margin-top: 0 !important;
+      padding: 10px 10px 0 10px !important;
+      height: calc((100vw - 20px) / 1.72) !important;
+      max-height: 410px !important;
