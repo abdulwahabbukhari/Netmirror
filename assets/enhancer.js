@@ -2363,3 +2363,18 @@
   }
 
   function openItemFromLibrary(item) {
+    if (!item || !item.id) return;
+    if (typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
+      window.__NM_CLOSE_SETTINGS__();
+    }
+    if (typeof window.set_model_post === 'function') {
+      window.set_model_post(item.id);
+    } else {
+      const el = document.querySelector('.post-data[data-post="' + item.id + '"]');
+      if (el) el.click();
+    }
+  }
+
+  function renderHistoryList() {
+    const container = document.getElementById('nm-history-list');
+    if (!container) return;
