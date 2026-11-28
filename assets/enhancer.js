@@ -1826,3 +1826,17 @@
     #exampleModalScrollable .model-ep-box .ep-img .ep-poster {
       border: none !important;
       border-radius: 10px !important;
+      width: 136px !important;
+      max-width: 136px !important;
+      height: 78px !important;
+      object-fit: cover !important;
+    }
+    #exampleModalScrollable .ep-title {
+      color: var(--nm-text) !important;
+      font-size: 14.5px !important;
+      font-weight: 600 !important;
+    }
+    #exampleModalScrollable .ep-duration {
+      color: var(--nm-subtext) !important;
+      font-size: 12.5px !important;
+    }
