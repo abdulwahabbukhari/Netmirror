@@ -1812,3 +1812,17 @@
 
     /* Episode Rows */
     #exampleModalScrollable .model-episodes-list .ep-solo {
+      border-bottom: none !important;
+      padding: 8px 4px !important;
+      min-height: auto !important;
+      border-radius: 12px !important;
+      margin-bottom: 6px !important;
+    }
+    #exampleModalScrollable .model-ep-box .ep-img {
+      margin-left: 0 !important;
+      border-radius: 10px !important;
+      flex-shrink: 0 !important;
+    }
+    #exampleModalScrollable .model-ep-box .ep-img .ep-poster {
+      border: none !important;
+      border-radius: 10px !important;
