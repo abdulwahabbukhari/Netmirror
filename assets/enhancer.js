@@ -1042,3 +1042,18 @@
       border-radius: 22px;
       overflow: hidden;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
+    }
+
+    .nm-item {
+      display: flex;
+      align-items: center;
+      padding: 15px 16px;
+      border-bottom: 1px solid var(--nm-divider);
+      cursor: pointer;
+      transition: background 180ms ease;
+    }
+    .nm-item:last-child {
+      border-bottom: none;
+    }
+    .nm-item:active {
+      background: var(--nm-pill-bg);
