@@ -1710,3 +1710,18 @@
     #exampleModalScrollable .audio_lang_list a {
       color: var(--nm-subtext) !important;
       font-size: 13px !important;
+      padding: 3px 6px !important;
+    }
+    #exampleModalScrollable .audio_lang_list a.active {
+      color: var(--nm-text) !important;
+      border-bottom: 1.5px solid #e50914 !important;
+    }
+
+    #exampleModalScrollable .model-btn {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+      margin-bottom: 18px !important;
+    }
+    #exampleModalScrollable .model-btn-play {
+      background: #ffffff !important;
