@@ -1144,3 +1144,18 @@
     }
     .nm-switch input:checked + .nm-slider {
       background-color: var(--nm-switch-on);
+      box-shadow: 0 0 14px rgba(47, 124, 246, 0.45);
+    }
+    .nm-switch input:checked + .nm-slider:before {
+      transform: translateX(22px);
+    }
+
+    /* Capsule Segmented Bar (Likes, Saved, Video Quality) */
+    .nm-capsule-bar {
+      display: flex;
+      padding: 4px;
+      background: var(--nm-card-glass);
+      border: 1px solid var(--nm-border);
+      border-radius: 999px;
+      gap: 4px;
+      margin-bottom: 16px;
