@@ -259,3 +259,17 @@
     } else {
       fallbackCopy(str, done);
     }
+  }
+
+  function fallbackCopy(str, cb) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = str;
+      ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      if (cb) cb();
+    } catch (e) {
+      showToast('Copy failed');
