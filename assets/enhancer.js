@@ -1986,3 +1986,17 @@
       width: 100% !important;
       padding: 15px 22px 15px 24px !important;
       font-size: 16px !important;
+      font-weight: 500 !important;
+      color: rgba(255, 255, 255, 0.90) !important;
+      background: transparent !important;
+      text-align: left !important;
+      min-height: 50px !important;
+      display: flex !important;
+      align-items: center !important;
+      border-left: 3px solid transparent !important;
+      transition: background 150ms ease !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item:hover {
+      background: rgba(255, 255, 255, 0.06) !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item.jw-settings-item-active {
