@@ -4047,3 +4047,17 @@
           bottomNav.style.removeProperty('display');
         }
         const dock = document.getElementById('nm-floating-dock');
+        if (dock) {
+          dock.style.removeProperty('display');
+          requestAnimationFrame(function () {
+            updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+          });
+        }
+      }
+    }, true);
+  }
+
+  // ==========================================
+  // 11. AUTHORITATIVE ANDROID NATIVE BACK GESTURE (BUG 1)
+  // ==========================================
+  function nmPress() {
