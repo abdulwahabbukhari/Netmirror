@@ -1565,3 +1565,18 @@
       padding: 10px 10px 0 10px !important;
       height: calc((100vw - 20px) / 1.72) !important;
       max-height: 410px !important;
+      border-bottom: none !important;
+    }
+    #exampleModalScrollable .modal-img {
+      border-radius: 18px !important;
+      overflow: hidden !important;
+      background: #1a1a1e !important;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    }
+    #exampleModalScrollable .modal-img::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 45%;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+      pointer-events: none;
