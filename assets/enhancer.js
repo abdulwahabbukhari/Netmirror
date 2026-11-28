@@ -593,3 +593,17 @@
       color: #8c9bae;
       margin-bottom: 4px;
       display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .nm-dock-icon svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+
+    .nm-dock-label {
+      color: #8c9bae;
+      font-size: 11px;
