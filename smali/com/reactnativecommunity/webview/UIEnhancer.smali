@@ -4,6 +4,8 @@
 
 
 # static fields
+.field private static sActivity:Landroid/app/Activity;
+
 .field private static sBridgeAttached:Z
 
 .field private static sCachedJs:Ljava/lang/String;
@@ -57,6 +59,8 @@
 
     .line 20
     const/4 v0, 0x0
+
+    sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
 
     sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sCachedJs:Ljava/lang/String;
 
@@ -112,6 +116,12 @@
 
     .line 47
     :cond_0
+    sput-object p0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
+
+    const/4 v0, 0x0
+
+    sput-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBridgeAttached:Z
+
     :try_start_0
     const-string v0, "NetMirrorSettings"
 
@@ -432,6 +442,59 @@
     return-void
 .end method
 
+.method public static attachBridge(Landroid/webkit/WebView;)V
+    .locals 3
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0}, Landroid/webkit/WebView;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/app/Activity;
+
+    if-eqz v1, :cond_1
+
+    check-cast v0, Landroid/app/Activity;
+
+    goto :goto_0
+
+    :cond_1
+    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
+
+    :goto_0
+    if-eqz v0, :cond_2
+
+    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge;
+
+    invoke-direct {v1, v0}, Lcom/reactnativecommunity/webview/NetMirrorBridge;-><init>(Landroid/app/Activity;)V
+
+    const-string v2, "NetMirrorNative"
+
+    invoke-virtual {p0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    sput-boolean v1, Lcom/reactnativecommunity/webview/UIEnhancer;->sBridgeAttached:Z
+
+    invoke-static {v0, p0}, Lcom/reactnativecommunity/webview/UIEnhancer;->setupVrr(Landroid/app/Activity;Landroid/webkit/WebView;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_2
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    :goto_1
+    return-void
+.end method
+
 .method public static inject(Landroid/webkit/WebView;Ljava/lang/String;)V
     .locals 4
 
@@ -467,7 +530,7 @@
 
     .line 127
     :cond_1
-    const/4 v0, 0x0
+    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
 
     .line 131
     :goto_0
