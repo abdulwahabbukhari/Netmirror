@@ -2378,3 +2378,17 @@
   function renderHistoryList() {
     const container = document.getElementById('nm-history-list');
     if (!container) return;
+    const items = NMLibrary.getHistory();
+    if (!items.length) {
+      container.innerHTML = `
+        <div class="nm-empty-state">
+          <div class="nm-empty-icon">${ICONS.history}</div>
+          <div style="font-size:16px;font-weight:700;color:var(--nm-text);margin-bottom:6px;">No Watch History Yet</div>
+          <div style="font-size:13px;">Movies and series you watch will appear here for up to 15 days.</div>
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = '';
+    let lastDay = '';
