@@ -1638,3 +1638,17 @@
       backdrop-filter: blur(8px) !important;
       border: 2px solid rgba(242, 208, 178, 0.72) !important;
       box-shadow: 0 0 22px rgba(0, 0, 0, 0.5) !important;
+      z-index: 4 !important;
+    }
+    #exampleModalScrollable .modal-body-d {
+      padding: 12px 14px 32px 14px !important;
+    }
+    .nm-type-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .nm-type-n {
+      color: #e50914;
+      font-weight: 900;
