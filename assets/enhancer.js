@@ -1115,3 +1115,18 @@
       width: 54px;
       height: 32px;
       flex-shrink: 0;
+      margin-left: 10px;
+    }
+    .nm-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .nm-slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: var(--nm-switch-off);
+      transition: 300ms cubic-bezier(0.16, 1, 0.3, 1);
+      border-radius: 999px;
+    }
