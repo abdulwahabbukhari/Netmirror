@@ -4075,3 +4075,18 @@
       }
       return true;
     }
+
+    // 3. Settings main screen open?
+    const settingsScreen = document.getElementById('nm-settings-screen');
+    if (window.__NM_SETTINGS_OPEN__ || (settingsScreen && settingsScreen.classList.contains('active'))) {
+      if (typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
+        window.__NM_CLOSE_SETTINGS__();
+      }
+      return true;
+    }
+
+    // 4. Video player active?
+    const playerEl = document.getElementById('player');
+    const isPlayerVisible = playerEl && !playerEl.classList.contains('hide');
+    const hasJw = window.$ && $('#jw').hasClass('jwplayer');
+    if (isPlayerVisible || hasJw || (document.body && document.body.classList.contains('overflow3'))) {
