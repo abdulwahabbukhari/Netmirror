@@ -3452,3 +3452,17 @@
               highlightRefreshRate(target);
             } else {
               showToast("Your Device Doesn't Support " + target + 'Hz');
+            }
+          } else {
+            localStorage.setItem('nm_pref_hz', target);
+            highlightRefreshRate(target);
+            showToast('Refresh rate set to ' + (intRate === 0 ? 'VRR (Dynamic)' : target + 'Hz'));
+          }
+        });
+      });
+    }
+
+    function highlightRefreshRate(rate) {
+      document.querySelectorAll('#nm-refresh-options .nm-radio-item').forEach(function (el) {
+        el.classList.toggle('selected', el.getAttribute('data-rate') === String(rate));
+      });
