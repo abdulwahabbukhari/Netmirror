@@ -4163,3 +4163,17 @@
         });
       } else {
         window.pressfromAPP = nmPress;
+      }
+    } catch (e) {
+      try { window.pressfromAPP = nmPress; } catch (e2) {}
+    }
+  }
+
+  window.__NM_REASSERT__ = function () {
+    applyThemeClasses(false);
+    installBackHandler();
+    setupSiteIntegrations();
+  };
+
+  // ==========================================
+  // 12. INITIALIZATION
