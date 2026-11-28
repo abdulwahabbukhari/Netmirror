@@ -1855,3 +1855,18 @@
     }
     html.nm-theme-light #exampleModalScrollable .model-btn-download {
       background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #111827 !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-btn-download img {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .svg-icon,
+    html.nm-theme-light #exampleModalScrollable .model-rating-box svg {
+      filter: brightness(0.25) !important;
+      color: #374151 !important;
+    }
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on svg,
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on .svg-icon {
+      filter: none !important;
+      color: #059669 !important;
