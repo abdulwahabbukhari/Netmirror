@@ -215,3 +215,18 @@
       if (typeFilter === 'movie' || typeFilter === 'series') {
         return list.filter(function (x) { return x.type === typeFilter; });
       }
+      return list;
+    },
+    like: function (item) {
+      const norm = normalizeItem(item);
+      if (!norm) return [];
+      const list = safeParseJson('nm_likes', []).filter(function (x) { return x && String(x.id) !== norm.id; });
+      norm.ts = Date.now();
+      list.unshift(norm);
+      safeSaveJson('nm_likes', list);
+      return list;
+    },
+    unlike: function (id) {
+      const sid = String(id || '');
+      const list = safeParseJson('nm_likes', []).filter(function (x) { return x && String(x.id) !== sid; });
+      safeSaveJson('nm_likes', list);
