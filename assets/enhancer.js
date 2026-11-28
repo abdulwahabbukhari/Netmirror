@@ -1463,3 +1463,18 @@
       height: 56px;
       margin: 0 auto 14px auto;
       border-radius: 50%;
+      background: var(--nm-card);
+      border: 1px solid var(--nm-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--nm-muted);
+    }
+
+    /* ==========================================
+       7. ANIMATED PROFILE POPUP (BUG 2)
+       ========================================== */
+    #nm-profile-pop {
+      position: fixed;
+      inset: 0;
+      z-index: 1000050;
