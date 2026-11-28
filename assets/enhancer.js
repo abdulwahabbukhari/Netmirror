@@ -1725,3 +1725,17 @@
     }
     #exampleModalScrollable .model-btn-play {
       background: #ffffff !important;
+      color: #000000 !important;
+      border-radius: 999px !important;
+      height: 48px !important;
+      font-size: 16px !important;
+      font-weight: 700 !important;
+      margin-bottom: 0 !important;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25) !important;
+    }
+    #exampleModalScrollable .model-btn-download {
+      background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06)) !important;
+      border: 1px solid rgba(255, 255, 255, 0.22) !important;
+      backdrop-filter: blur(12px) !important;
+      color: #ffffff !important;
+      border-radius: 999px !important;
