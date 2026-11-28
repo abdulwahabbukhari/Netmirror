@@ -1652,3 +1652,18 @@
     .nm-type-n {
       color: #e50914;
       font-weight: 900;
+      font-size: 18px;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+    .nm-type-lbl {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 2.6px;
+      color: var(--nm-subtext);
+      text-transform: uppercase;
+    }
+    #exampleModalScrollable .model-title {
+      font-size: 21px !important;
+      font-weight: 700 !important;
+      color: var(--nm-text) !important;
