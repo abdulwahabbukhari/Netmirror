@@ -1086,3 +1086,18 @@
       flex: 1;
       min-width: 0;
     }
+    .nm-item-title {
+      font-size: 16.5px;
+      font-weight: 600;
+      color: var(--nm-text);
+      margin-bottom: 2px;
+      line-height: 1.25;
+    }
+    .nm-item-subtitle {
+      font-size: 13px;
+      color: var(--nm-subtext);
+      line-height: 1.35;
+      word-break: break-word;
+    }
+
+    .nm-chevron {
