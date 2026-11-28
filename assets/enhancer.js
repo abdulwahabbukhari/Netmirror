@@ -346,3 +346,17 @@
       --nm-subtext: #4b5563;
       --nm-muted: #6b7280;
       --nm-accent: #e50914;
+      --nm-switch-off: rgba(120, 120, 128, 0.28);
+      --nm-switch-on: #2f7cf6;
+      --nm-nav-bg: rgba(244, 245, 247, 0.95);
+      --nm-blob-opacity: 0.45;
+      --nm-pill-bg: rgba(15, 23, 42, 0.06);
+      --nm-pill-border: rgba(15, 23, 42, 0.12);
+      --nm-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+    }
+
+    /* Smooth Theme Switching Cross-Fade (Active only for 420ms during theme change) */
+    html.nm-theme-animating,
+    html.nm-theme-animating body,
+    html.nm-theme-animating .app,
+    html.nm-theme-animating #nm-settings-screen,
