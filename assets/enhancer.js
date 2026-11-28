@@ -1188,3 +1188,17 @@
       height: 88px;
       margin: 0 auto 14px auto;
       border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 0 28px rgba(229, 9, 20, 0.32), 0 8px 20px rgba(0, 0, 0, 0.4);
+      border: 1px solid var(--nm-border);
+    }
+    .nm-app-icon-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .nm-info-name {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--nm-text);
