@@ -1971,3 +1971,18 @@
       padding: 4px 0 !important;
     }
     #player .jw-submenu-topbar button.jw-settings-content-item {
+      width: 100% !important;
+      text-align: center !important;
+      text-decoration: underline !important;
+      text-underline-offset: 4px !important;
+      color: rgba(255, 255, 255, 0.85) !important;
+      font-size: 14.5px !important;
+      font-weight: 500 !important;
+      padding: 12px 16px !important;
+      background: transparent !important;
+      border: none !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item {
+      width: 100% !important;
+      padding: 15px 22px 15px 24px !important;
+      font-size: 16px !important;
