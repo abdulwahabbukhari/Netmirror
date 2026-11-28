@@ -331,3 +331,18 @@
       --nm-pill-border: rgba(255, 255, 255, 0.13);
       --nm-shadow: 0 12px 32px rgba(0, 0, 0, 0.85);
     }
+
+    html.nm-theme-light {
+      --nm-bg: #f3f4f6;
+      --nm-bg-site: #f4f5f7;
+      --nm-surface: #ffffff;
+      --nm-surface-2: #e5e7eb;
+      --nm-card: rgba(255, 255, 255, 0.86);
+      --nm-card-glass: rgba(255, 255, 255, 0.92);
+      --nm-card-solid: #ffffff;
+      --nm-border: rgba(15, 23, 42, 0.09);
+      --nm-divider: rgba(15, 23, 42, 0.08);
+      --nm-text: #111827;
+      --nm-subtext: #4b5563;
+      --nm-muted: #6b7280;
+      --nm-accent: #e50914;
