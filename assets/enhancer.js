@@ -2262,3 +2262,17 @@
     const card = document.getElementById('nm-profile-card');
     if (!pop || !card) return;
     if (pop.classList.contains('open')) return;
+
+    profileAnimLock = true;
+    card.style.transition = 'none';
+    card.style.transform = 'translate(0px, 0px) scale(1)';
+    card.style.opacity = '0';
+    pop.classList.add('visible');
+
+    const d = getAccountOriginDelta(card);
+    card.style.transform = 'translate(' + d.dx + 'px, ' + d.dy + 'px) scale(0.06)';
+    void card.offsetHeight;
+
+    requestAnimationFrame(function () {
+      pop.classList.add('open');
+      card.style.transition = 'transform 420ms cubic-bezier(0.16, 1, 0.3, 1), opacity 300ms ease';
