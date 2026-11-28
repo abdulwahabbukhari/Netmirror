@@ -41,3 +41,18 @@
     if (amoled === null) { amoled = '0'; localStorage.setItem('nm_theme_amoled', '0'); }
 
     var manualDark = dark === '1';
+    var followSystem = follow === '1';
+    var amoledOn = amoled === '1';
+    var systemDark = getSystemIsDark();
+    var effectiveDark = followSystem ? systemDark : (amoledOn ? true : manualDark);
+    var effectiveAmoled = effectiveDark && amoledOn;
+
+    return {
+      dark: effectiveDark,
+      manualDark: manualDark,
+      followSystem: followSystem,
+      systemDark: systemDark,
+      amoled: amoledOn,
+      effectiveAmoled: effectiveAmoled
+    };
+  }
