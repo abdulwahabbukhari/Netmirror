@@ -3278,3 +3278,17 @@
     document.querySelectorAll('#nm-vq-tabs .nm-capsule-opt').forEach(function (el) {
       el.addEventListener('click', function () {
         const q = el.getAttribute('data-q');
+        localStorage.setItem('nm_video_quality', q);
+        syncVideoQualityUI();
+        showToast('Video Quality set to ' + q.charAt(0).toUpperCase() + q.slice(1));
+      });
+    });
+    syncVideoQualityUI();
+
+    // 1080p Toggle (keeps live cookie & backend integration, no double-toggle)
+    const hdCheckbox = document.getElementById('nm-hd-checkbox');
+    const hdStatus = document.getElementById('nm-hd-status');
+    function toggleHdQuality() {
+      fetch('/mobile/setting.php', {
+        method: 'POST',
+        headers: {
