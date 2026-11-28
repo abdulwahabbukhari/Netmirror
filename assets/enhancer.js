@@ -2334,3 +2334,18 @@
 
   function compareSemver(a, b) {
     const pa = parseSemver(a);
+    const pb = parseSemver(b);
+    for (let i = 0; i < 3; i++) {
+      if (pa[i] > pb[i]) return 1;
+      if (pa[i] < pb[i]) return -1;
+    }
+    return 0;
+  }
+
+  function formatLastChecked(ts) {
+    if (!ts) return 'Never checked';
+    const d = new Date(ts);
+    const now = new Date();
+    const isToday = d.toDateString() === now.toDateString();
+    const timeStr = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    return (isToday ? 'Today, ' : d.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ', ') + timeStr;
