@@ -3437,3 +3437,18 @@
 
     // Advanced Refresh Rate UI
     function initRefreshRateUI() {
+      const savedRate = localStorage.getItem('nm_pref_hz') || '120';
+      highlightRefreshRate(savedRate);
+      document.querySelectorAll('#nm-refresh-options .nm-radio-item').forEach(function (item) {
+        if (item._nmBound) return;
+        item._nmBound = true;
+        item.addEventListener('click', function () {
+          const target = item.getAttribute('data-rate');
+          const intRate = parseInt(target, 10);
+          if (window.NetMirrorNative && window.NetMirrorNative.setRefreshRate) {
+            const success = window.NetMirrorNative.setRefreshRate(intRate);
+            if (success) {
+              localStorage.setItem('nm_pref_hz', target);
+              highlightRefreshRate(target);
+            } else {
+              showToast("Your Device Doesn't Support " + target + 'Hz');
