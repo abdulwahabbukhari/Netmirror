@@ -3960,3 +3960,17 @@
         if (sec === 3) {
           createSettingsDOM();
           const settingsScreen = document.getElementById('nm-settings-screen');
+          if (settingsScreen) {
+            settingsScreen.classList.add('active');
+            window.__NM_SETTINGS_OPEN__ = true;
+          }
+          updateDockIndicator(3);
+          return;
+        }
+        if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
+          window.__NM_CLOSE_SETTINGS__();
+        }
+        updateDockIndicator(sec);
+        navigateSectionSpa(getLegacyNavUrl(sec), sec);
+      });
+    });
