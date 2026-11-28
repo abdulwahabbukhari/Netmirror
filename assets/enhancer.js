@@ -1202,3 +1202,18 @@
       font-size: 24px;
       font-weight: 800;
       color: var(--nm-text);
+      letter-spacing: -0.3px;
+    }
+    .nm-info-ver-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+    .nm-info-ver-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #e0676b;
+    }
