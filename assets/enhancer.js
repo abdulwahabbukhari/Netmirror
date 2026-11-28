@@ -1623,3 +1623,18 @@
     }
     #exampleModalScrollable .nm-modal-back {
       left: 22px !important;
+    }
+    #exampleModalScrollable .btn-play-trailer {
+      position: absolute !important;
+      top: 50% !important;
+      left: 50% !important;
+      right: unset !important;
+      transform: translate(-50%, -50%) !important;
+      width: 62px !important;
+      height: 62px !important;
+      padding: 0 !important;
+      border-radius: 50% !important;
+      background-color: rgba(18, 18, 22, 0.58) !important;
+      backdrop-filter: blur(8px) !important;
+      border: 2px solid rgba(242, 208, 178, 0.72) !important;
+      box-shadow: 0 0 22px rgba(0, 0, 0, 0.5) !important;
