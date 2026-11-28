@@ -1028,3 +1028,17 @@
     }
 
     .nm-section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.15px;
+      color: var(--nm-subtext);
+      margin: 22px 0 10px 10px;
+    }
+
+    .nm-card-group {
+      background: var(--nm-card-glass);
+      border: 1px solid var(--nm-border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
