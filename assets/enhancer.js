@@ -3538,3 +3538,18 @@
       });
       header.appendChild(backBtn);
     }
+
+    // Action buttons inside .model-rating-box
+    const btns = modal.querySelectorAll('.model-rating-box .btn-main');
+    // 0: My List
+    if (btns[0]) {
+      btns[0].addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const item = getModalCurrentItem();
+        if (item) {
+          const res = NMLibrary.toggleSaved(item);
+          syncModalMyListState();
+          showToast(res.saved ? 'Saved to My List' : 'Removed from My List');
+        }
+      }, true);
