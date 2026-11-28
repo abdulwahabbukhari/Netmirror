@@ -1217,3 +1217,17 @@
       font-weight: 600;
       color: #e0676b;
     }
+    .nm-pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--nm-pill-bg);
+      border: 1px solid var(--nm-pill-border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--nm-subtext);
+    }
+    .nm-pill-badge.green {
+      background: rgba(16, 185, 129, 0.14);
