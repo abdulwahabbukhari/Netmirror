@@ -2160,3 +2160,18 @@
   // ==========================================
   function checkAndBypassAd() {
     const isUnverified = document.body && (
+      document.body.hasAttribute('data-addhash') ||
+      document.querySelector('.open-support') ||
+      document.querySelector('.info2')
+    ) && !document.querySelector('.tray-container, .bottom-navigation-container');
+
+    if (!isUnverified) return;
+
+    if (!document.getElementById('nm-seamless-loader')) {
+      const loader = document.createElement('div');
+      loader.id = 'nm-seamless-loader';
+      loader.innerHTML = `
+        <svg class="nm-logo-glow" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M26 15V85L74 15V85" stroke="#E50914" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="nm-progress-bar"><div class="nm-progress-fill"></div></div>
