@@ -1883,3 +1883,19 @@
     html.nm-theme-light #exampleModalScrollable .model-table th {
       color: #6b7280 !important;
     }
+
+    /* ==========================================
+       9. VIDEO PLAYER SETTINGS PANEL (TRANSPARENT BLUR) & DARK LOCK
+       ========================================== */
+    #player, #player *, #jw, #jw *, .jwplayer, .jwplayer * {
+      color-scheme: dark !important;
+    }
+    #player {
+      z-index: 99999 !important;
+      background-color: #000000 !important;
+      color: #ffffff !important;
+    }
+    #player .player-bottom-title,
+    #player .jw-title-primary,
+    #player .jw-title-secondary,
+    #player .jw-time-time {
