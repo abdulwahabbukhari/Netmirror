@@ -2015,3 +2015,17 @@
 
     /* Branded Toast */
     #nm-toast {
+      position: fixed;
+      bottom: 92px;
+      left: 50%;
+      transform: translateX(-50%) translateY(28px);
+      background: var(--nm-surface);
+      color: var(--nm-text);
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--nm-border);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--nm-shadow);
+      z-index: 2000000;
+      opacity: 0;
