@@ -3191,3 +3191,17 @@
       if (sub && window.NetMirrorNative && window.NetMirrorNative.getApkSizeMb) {
         const mb = window.NetMirrorNative.getApkSizeMb();
         sub.textContent = 'Currently active build on this device' + (mb ? ' • ' + mb : '');
+      }
+      openSubpage('nm-sub-updates');
+      fetchLatestGitHubRelease();
+    });
+    document.getElementById('nm-btn-advanced').addEventListener('click', function () {
+      openSubpage('nm-sub-advanced');
+      initRefreshRateUI();
+    });
+
+    // History clear dropdown
+    document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
+      e.stopPropagation();
+      document.getElementById('nm-hist-dropdown').classList.toggle('open');
+    });
