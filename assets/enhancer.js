@@ -1391,3 +1391,17 @@
       height: 74px;
       border-radius: 10px;
       object-fit: cover;
+      background: var(--nm-surface-2);
+      flex-shrink: 0;
+    }
+    .nm-hist-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .nm-hist-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--nm-text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
