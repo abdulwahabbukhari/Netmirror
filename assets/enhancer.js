@@ -3045,3 +3045,18 @@
           </div>
           <div class="nm-radio-item" data-rate="120">
             <div class="nm-radio-circle"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">120Hz (Ultra Smooth 120 FPS)</div>
+              <div class="nm-item-subtitle">Peak fluid animations on high refresh rate displays</div>
+            </div>
+          </div>
+          <div class="nm-radio-item" data-rate="0">
+            <div class="nm-radio-circle"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Dynamic / Variable (VRR)</div>
+              <div class="nm-item-subtitle">Touch boost to maximum Hz while scrolling, drops to 60Hz when idle</div>
+            </div>
+          </div>
+        </div>
+        <div style="font-size:12px; color:var(--nm-subtext); margin: 12px 12px 0 12px; line-height:1.4;">
+          Note: If your device does not physically support 90Hz or 120Hz display modes, standard 60Hz mode will be enforced automatically.
