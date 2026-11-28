@@ -1797,3 +1797,18 @@
       border-bottom: none !important;
       box-shadow: 0 4px 14px rgba(185, 16, 26, 0.45) !important;
     }
+
+    /* Season Selector Pill */
+    #exampleModalScrollable .model-ep-box .season-box {
+      border-radius: 999px !important;
+      background-color: var(--nm-card) !important;
+      border: 1px solid var(--nm-border) !important;
+      color: var(--nm-text) !important;
+      padding: 9px 38px 9px 18px !important;
+      font-size: 14px !important;
+      font-weight: 600 !important;
+      margin-bottom: 16px !important;
+    }
+
+    /* Episode Rows */
+    #exampleModalScrollable .model-episodes-list .ep-solo {
