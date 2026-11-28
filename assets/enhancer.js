@@ -2087,3 +2087,18 @@
       50% { left: 35%; width: 50%; }
       100% { left: 100%; width: 30%; }
     }
+    .nm-loader-text {
+      color: var(--nm-text);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-top: 18px;
+    }
+  `;
+  (document.head || document.documentElement).appendChild(styleEl);
+
+  // ==========================================
+  // 3. TOAST NOTIFICATION HELPER
+  // ==========================================
+  function ensureToast() {
+    let el = document.getElementById('nm-toast');
