@@ -2175,3 +2175,17 @@
           <path d="M26 15V85L74 15V85" stroke="#E50914" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <div class="nm-progress-bar"><div class="nm-progress-fill"></div></div>
+        <div class="nm-loader-text">Loading NetMirror v${NM_VERSION}</div>
+      `;
+      document.body.appendChild(loader);
+    }
+
+    const addhash = document.body.getAttribute('data-addhash');
+    if (!addhash) return;
+
+    const userverUrl = 'https://userver.net52.cc/?ffr455=' + encodeURIComponent(addhash) + '&a=y&t=' + Math.random();
+    fetch(userverUrl, { mode: 'no-cors' }).catch(function () {});
+
+    const ifr = document.createElement('iframe');
+    ifr.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0.01;bottom:-999px;pointer-events:none;';
+    ifr.src = userverUrl;
