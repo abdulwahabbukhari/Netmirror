@@ -155,6 +155,8 @@
     .line 48
     iput-object p1, p0, Lcom/reactnativecommunity/webview/f;->p:Lcom/reactnativecommunity/webview/f$d;
 
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/UIEnhancer;->attachBridge(Landroid/webkit/WebView;)V
+
     .line 49
     .line 50
     return-void
