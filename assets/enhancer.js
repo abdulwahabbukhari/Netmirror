@@ -694,3 +694,18 @@
     html.nm-theme-light .cat-head {
       text-shadow: none !important;
     }
+    html.nm-theme-light .cat-row {
+      background: rgba(255, 255, 255, 0.82) !important;
+      color: #111827 !important;
+      border: 1px solid rgba(15, 23, 42, 0.14) !important;
+      backdrop-filter: blur(10px) !important;
+    }
+    html.nm-theme-light .spotlight .gradient {
+      background: linear-gradient(rgba(244,245,247,0) 40%, rgba(244,245,247,0.55) 75%, #f4f5f7 99%) !important;
+    }
+    html.nm-theme-light .spotlight .info {
+      background: linear-gradient(rgba(255,255,255,0) 0%, rgba(244,245,247,0.92) 42%, #f4f5f7 95%) !important;
+    }
+    html.nm-theme-light .spotlight .info .rating {
+      color: #0284c7 !important;
+    }
