@@ -1521,3 +1521,18 @@
       top: 12px;
       right: 12px;
       width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--nm-pill-bg);
+      border: 1px solid var(--nm-pill-border);
+      color: var(--nm-subtext);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    #nm-profile-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--nm-text);
