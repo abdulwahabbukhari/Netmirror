@@ -128,3 +128,18 @@
   function normalizeItem(item) {
     if (!item || !item.id) return null;
     const id = String(item.id).trim();
+    if (!id) return null;
+    const type = item.type === 'series' ? 'series' : 'movie';
+    return {
+      id: id,
+      title: String(item.title || 'Untitled').trim() || 'Untitled',
+      poster: item.poster || ('https://imgcdn.kim/poster/h/' + id + '.jpg'),
+      vPoster: item.vPoster || ('https://imgcdn.kim/nf/v/200/' + id + '.jpg'),
+      type: type,
+      ts: typeof item.ts === 'number' && item.ts > 0 ? item.ts : Date.now(),
+      extra: item.extra ? String(item.extra) : ''
+    };
+  }
+
+  const NMLibrary = {
+    prune: function (nowMs) {
