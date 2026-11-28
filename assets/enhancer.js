@@ -2392,3 +2392,18 @@
 
     container.innerHTML = '';
     let lastDay = '';
+    items.forEach(function (it) {
+      const dayLabel = formatDayHeading(it.ts);
+      if (dayLabel !== lastDay) {
+        lastDay = dayLabel;
+        const h = document.createElement('div');
+        h.className = 'nm-hist-day';
+        h.textContent = dayLabel;
+        container.appendChild(h);
+      }
+      const row = document.createElement('div');
+      row.className = 'nm-hist-row';
+      const typeLabel = it.type === 'series' ? 'Series' : 'Movie';
+      const extraPart = it.extra ? ' • ' + escapeHtml(it.extra) : '';
+      const timeStr = new Date(it.ts).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+      row.innerHTML = `
