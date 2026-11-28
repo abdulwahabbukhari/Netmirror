@@ -3553,3 +3553,18 @@
           showToast(res.saved ? 'Saved to My List' : 'Removed from My List');
         }
       }, true);
+    }
+    // 1: Rate (under development)
+    if (btns[1]) {
+      btns[1].addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        showToast('Likes & Rating coming in next update');
+      }, true);
+    }
+    // 2: Share
+    if (btns[2]) {
+      btns[2].addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const item = getModalCurrentItem();
