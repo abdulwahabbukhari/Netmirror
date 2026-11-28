@@ -941,3 +941,17 @@
       font-size: 15px;
       outline: none;
       -webkit-user-select: text !important;
+      user-select: text !important;
+    }
+    .nm-search-input::placeholder {
+      color: var(--nm-subtext);
+    }
+
+    .nm-sub-header {
+      position: sticky;
+      top: 0;
+      z-index: 15;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 38px 16px 14px 14px;
