@@ -781,3 +781,18 @@
     html.nm-theme-light #search .top-search-solo {
       color: #111827 !important;
     }
+    html.nm-theme-light #search .top-search-solo:hover {
+      background: #e5e7eb !important;
+    }
+    html.nm-theme-light #search .top-search-play {
+      border-color: #111827 !important;
+    }
+    html.nm-theme-light #search .top-search-play-btn {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light .btn-search-close {
+      background-color: rgba(15, 23, 42, 0.12) !important;
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light ::-webkit-scrollbar {
+      background: #f4f5f7 !important;
