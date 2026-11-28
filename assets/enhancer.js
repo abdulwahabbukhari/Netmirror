@@ -1449,3 +1449,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 2;
+    }
+    .nm-empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--nm-subtext);
+    }
+    .nm-empty-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 14px auto;
+      border-radius: 50%;
