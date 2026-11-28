@@ -1696,3 +1696,17 @@
       font-size: 10.5px !important;
       margin-right: 0 !important;
     }
+    #exampleModalScrollable .model-hdsd {
+      border: 1px solid var(--nm-pill-border) !important;
+      color: var(--nm-subtext) !important;
+      padding: 1px 6px !important;
+      border-radius: 4px !important;
+      font-size: 10.5px !important;
+      margin-right: 0 !important;
+    }
+    #exampleModalScrollable #audio_lang {
+      margin-bottom: 14px !important;
+    }
+    #exampleModalScrollable .audio_lang_list a {
+      color: var(--nm-subtext) !important;
+      font-size: 13px !important;
