@@ -723,3 +723,18 @@
       background: rgba(255, 255, 255, 0.92) !important;
       color: #111827 !important;
       border: 1px solid rgba(15, 23, 42, 0.14) !important;
+    }
+    html.nm-theme-light .spotlight .info .btn-play.btn-mylist .svg-icon {
+      filter: invert(1) !important;
+    }
+    html.nm-theme-light .spotlight .info .btn-play .btn {
+      color: inherit !important;
+    }
+    html.nm-theme-light .ott-list .ott-img {
+      background: #ffffff !important;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12) !important;
+      border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    }
+    html.nm-theme-light .top10-img {
+      background: #e5e7eb !important;
+    }
