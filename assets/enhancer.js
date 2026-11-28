@@ -1173,3 +1173,18 @@
       user-select: none;
     }
     .nm-capsule-opt.active {
+      background: #c81020;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(200, 16, 32, 0.45);
+    }
+
+    /* App Info Hero & Specs */
+    .nm-info-hero {
+      text-align: center;
+      padding: 14px 0 18px 0;
+    }
+    .nm-app-icon-box {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 14px auto;
+      border-radius: 22px;
