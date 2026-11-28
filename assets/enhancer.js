@@ -3829,3 +3829,18 @@
       if (newTray && mainContainer) {
         mainContainer.innerHTML = newTray.innerHTML;
         window.history.pushState(null, '', targetUrl);
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        if (window.lazyLazy && typeof window.lazyLazy.update === 'function') {
+          try { window.lazyLazy.update(); } catch (err) {}
+        }
+        requestAnimationFrame(function () {
+          mainContainer.style.transition = 'opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 280ms cubic-bezier(0.22, 1, 0.36, 1)';
+          mainContainer.style.opacity = '1';
+          mainContainer.style.transform = 'translate3d(0, 0, 0)';
+          setTimeout(function () {
+            mainContainer.style.transform = '';
+          }, 320);
+        });
+      } else {
+        window.location.href = targetUrl;
+      }
