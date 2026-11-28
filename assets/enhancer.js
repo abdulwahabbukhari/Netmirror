@@ -2508,3 +2508,18 @@
       darkCb.checked = st.dark;
       darkCb.disabled = st.followSystem;
     }
+    if (darkRow) {
+      darkRow.classList.toggle('nm-disabled', st.followSystem);
+    }
+    if (followCb) followCb.checked = st.followSystem;
+    if (amoledCb) amoledCb.checked = st.amoled;
+
+    if (darkSub) {
+      if (st.followSystem) {
+        darkSub.textContent = 'Managed by system (' + (st.dark ? 'Dark' : 'Light') + ')';
+      } else if (st.dark) {
+        darkSub.textContent = st.effectiveAmoled ? 'Enabled (AMOLED active)' : 'Grey dark mode enabled';
+      } else {
+        darkSub.textContent = 'Light mode active';
+      }
+    }
