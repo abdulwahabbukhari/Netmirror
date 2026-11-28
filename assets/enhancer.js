@@ -1420,3 +1420,17 @@
     }
     @media (min-width: 600px) {
       .nm-poster-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .nm-grid-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--nm-surface-2);
+      border: 1px solid var(--nm-border);
+      aspect-ratio: 2 / 3;
+      cursor: pointer;
+    }
+    .nm-grid-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
