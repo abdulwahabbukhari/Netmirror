@@ -1057,3 +1057,18 @@
     }
     .nm-item:active {
       background: var(--nm-pill-bg);
+    }
+
+    .nm-item-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 12px;
+      flex-shrink: 0;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+    .nm-item-icon.sq {
