@@ -446,3 +446,19 @@
       transform: scale(0.96) !important;
       transition: transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1) !important;
     }
+
+    /* 4. Legacy Bottom Nav Hidden + Floating Pill Dock */
+    .bottom-navigation-container {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+      height: 0 !important;
+      max-height: 0 !important;
+      overflow: hidden !important;
+    }
+
+    .footer {
+      background: transparent !important;
+      height: 104px !important;
+      pointer-events: none !important;
