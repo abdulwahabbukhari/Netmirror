@@ -3336,3 +3336,17 @@
 
     // App Updates Menu & GitHub Checker
     document.getElementById('nm-upd-menu-btn').addEventListener('click', function (e) {
+      e.stopPropagation();
+      document.getElementById('nm-upd-dropdown').classList.toggle('open');
+    });
+    document.getElementById('nm-upd-github-btn').addEventListener('click', function () {
+      closeDropdowns();
+      const url = 'https://github.com/smartworldarafath/Netmirror/releases';
+      if (window.NetMirrorNative && window.NetMirrorNative.downloadUpdate) {
+        window.NetMirrorNative.downloadUpdate(url);
+      } else {
+        window.open(url, '_blank');
+      }
+    });
+
+    function renderUpdateError(msg) {
