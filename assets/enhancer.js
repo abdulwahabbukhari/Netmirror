@@ -3002,3 +3002,17 @@
 
         <div class="nm-section-title">Latest Release Status</div>
         <div class="nm-card-group" id="nm-update-result">
+          <div class="nm-item" style="justify-content:center; padding: 24px;">
+            <div style="color: var(--nm-subtext); font-size:14px;" id="nm-update-status-text">Checking for updates from GitHub...</div>
+          </div>
+        </div>
+
+        <button type="button" id="nm-check-update-btn" class="nm-upd-action-btn">
+          <span>Check for Updates</span>
+          <span style="display:inline-flex;">${ICONS.updates}</span>
+        </button>
+      </div>
+    `;
+    document.body.appendChild(updatesSub);
+
+    // Subpage 8: Advanced (Refresh Rate)
