@@ -3089,3 +3089,17 @@
       const term = String(q || '').trim().toLowerCase();
       const content = document.getElementById('nm-settings-content');
       if (!content) return;
+      content.querySelectorAll('.nm-card-group').forEach(function (group) {
+        let visibleCount = 0;
+        group.querySelectorAll('.nm-item').forEach(function (row) {
+          const text = (row.textContent + ' ' + (row.getAttribute('data-keywords') || '')).toLowerCase();
+          const show = !term || text.indexOf(term) !== -1;
+          row.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
+        });
+        const sec = group.getAttribute('data-sec');
+        group.style.display = visibleCount ? '' : 'none';
+        const titleEl = content.querySelector('.nm-section-title[data-sec="' + sec + '"]');
+        if (titleEl) titleEl.style.display = visibleCount ? '' : 'none';
+      });
+    }
