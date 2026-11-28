@@ -172,3 +172,17 @@
       return this.prune();
     },
     getHistory: function () {
+      return this.prune();
+    },
+    clearHistory: function () {
+      safeSaveJson('nm_history', []);
+    },
+    getSaved: function (typeFilter) {
+      const list = safeParseJson('nm_saved', []).map(normalizeItem).filter(Boolean);
+      if (typeFilter === 'movie' || typeFilter === 'series') {
+        return list.filter(function (x) { return x.type === typeFilter; });
+      }
+      return list;
+    },
+    isSaved: function (id) {
+      const sid = String(id || '');
