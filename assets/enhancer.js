@@ -3800,3 +3800,18 @@
     if (sectionIdx === 2) return '/mobile/movies?app=1';
     return '/mobile/home?app=1';
   }
+
+  function navigateSectionSpa(targetUrl, sectionIdx) {
+    const currentIdx = getRouteSectionIndex();
+    if (sectionIdx === currentIdx && window.scrollY > 40) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    const mainContainer = document.querySelector('.tray-container') ||
+                          document.querySelector('#main') ||
+                          document.querySelector('.content') ||
+                          document.body;
+
+    mainContainer.style.transition = 'opacity 180ms cubic-bezier(0.22, 1, 0.36, 1), transform 180ms cubic-bezier(0.22, 1, 0.36, 1)';
+    mainContainer.style.opacity = '0';
