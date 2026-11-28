@@ -2973,3 +2973,17 @@
     updatesSub.id = 'nm-sub-updates';
     updatesSub.className = 'nm-subpage';
     updatesSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">App Updates</div>
+        </div>
+        <div class="nm-sub-menu-wrap">
+          <button type="button" class="nm-top-icon-btn" id="nm-upd-menu-btn">${ICONS.dots}</button>
+          <div class="nm-sub-dropdown" id="nm-upd-dropdown">
+            <div class="nm-sub-dropdown-item" id="nm-upd-github-btn">View on GitHub</div>
+          </div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Installed Version</div>
