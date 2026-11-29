@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Display-120Hz_%2F_VRR-purple?style=flat-square" alt="120Hz VRR" />
   <img src="https://img.shields.io/badge/Tablet-Optimized-indigo?style=flat-square" alt="Tablet Optimized" />
   <a href="https://github.com/smartworldarafath/Netmirror/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Netmirror/total?style=flat-square&logo=github&label=Downloads&color=e50914" alt="Total Downloads" /></a>
-  <img src="https://komarev.com/ghpvc/?username=smartworldarafath-Netmirror&label=Visitors&color=blueviolet&style=flat-square" alt="Repo Visitors" />
+  <img src="https://komarev.com/ghpvc/?username=smartworldarafath-Netmirror&label=Total%20Visitors&color=blueviolet&style=flat-square" alt="Total Visitors" />
 </p>
 
 ---
