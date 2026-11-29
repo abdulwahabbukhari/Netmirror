@@ -10,14 +10,49 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform Android" />
-  <img src="https://img.shields.io/badge/Version-v3.5.0_(Beta_1)-blue?style=flat-square" alt="Version v3.5.0 (Beta 1)" />
-  <img src="https://img.shields.io/badge/Target_SDK-35-blue?style=flat-square" alt="Target SDK 35" />
-  <img src="https://img.shields.io/badge/Ad--Free-Automated-success?style=flat-square" alt="Ad-Free" />
-  <img src="https://img.shields.io/badge/Display-120Hz_%2F_VRR-purple?style=flat-square" alt="120Hz VRR" />
-  <img src="https://img.shields.io/badge/Tablet-Optimized-indigo?style=flat-square" alt="Tablet Optimized" />
-  <a href="https://github.com/smartworldarafath/Netmirror/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Netmirror/total?style=flat-square&logo=github&label=Downloads&color=e50914" alt="Total Downloads" /></a>
-  <img src="https://komarev.com/ghpvc/?username=smartworldarafath-Netmirror&label=Total%20Visitors&color=blueviolet&style=flat-square" alt="Total Visitors" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-platform.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-platform.svg" />
+    <img src="art/badges/dark/pill-platform.svg" alt="Platform Android" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-version.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-version.svg" />
+    <img src="art/badges/dark/pill-version.svg" alt="Version v3.5.0 (Beta 1)" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-sdk.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-sdk.svg" />
+    <img src="art/badges/dark/pill-sdk.svg" alt="Target SDK 35" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-adfree.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-adfree.svg" />
+    <img src="art/badges/dark/pill-adfree.svg" alt="Ad-Free" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-display.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-display.svg" />
+    <img src="art/badges/dark/pill-display.svg" alt="120Hz / VRR" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-tablet.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-tablet.svg" />
+    <img src="art/badges/dark/pill-tablet.svg" alt="Tablet Optimized" />
+  </picture>
+  <a href="https://github.com/smartworldarafath/Netmirror/releases">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-downloads.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-downloads.svg" />
+      <img src="art/badges/dark/pill-downloads.svg" alt="Total Downloads" />
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-visitors.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-visitors.svg" />
+    <img src="art/badges/dark/pill-visitors.svg" alt="Total Visitors" />
+  </picture>
+  <img src="https://komarev.com/ghpvc/?username=smartworldarafath-Netmirror&abbreviated=false" width="1" height="1" alt="" />
 </p>
 
 ---

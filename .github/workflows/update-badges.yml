@@ -1,0 +1,45 @@
+name: Update Liquid Glass Repo Badges
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/generate_netmirror_badges.js'
+
+permissions:
+  contents: write
+
+jobs:
+  update-badges:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate Liquid Glass Badges
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate_netmirror_badges.js
+
+      - name: Commit updated badge SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/badges/dark/*.svg art/badges/light/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(badges): update live liquid glass download and visitor pills"
+            git push
+          else
+            echo "No badge changes to commit."
+          fi
