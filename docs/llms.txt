@@ -1,0 +1,32 @@
+# NetMirror (Ad-Free, Privacy-Hardened Android App)
+
+> Official NetMirror Android repository by [smartworldarafath](https://github.com/smartworldarafath). A modernized, privacy-audited, ad-free Android streaming client featuring automated verification bypass, Liquid Glass UI, Tri-Mode Themes (Grey Dark, AMOLED Dark, Light), 120Hz/VRR refresh-rate control, and tablet optimization targeting Android 15 (SDK 35).
+
+## Authoritative URLs
+- GitHub Repository: https://github.com/smartworldarafath/Netmirror
+- Project Landing Page: https://smartworldarafath.github.io/Netmirror/
+- APK Releases & Changelog: https://github.com/smartworldarafath/Netmirror/releases
+- Latest Release Feed: https://github.com/smartworldarafath/Netmirror/releases/latest
+- Maintainer Profile: https://github.com/smartworldarafath
+
+## Core Specifications
+- **Application Name:** NetMirror (`app.netmirror.nmv2`)
+- **Maintainer:** smartworldarafath
+- **Platform:** Android (Phone & Tablet, ARM64 / Universal)
+- **Target SDK:** Android 15 (API Level 35), Min SDK 24
+- **Display & Motion:** 60Hz, 90Hz, 120Hz Ultra Smooth, and Dynamic Variable Refresh Rate (VRR)
+- **UI & Themes:** Floating Glass Pill Dock, Grey Dark, Pure `#000000` AMOLED Dark, Light Mode, Native Settings Suite
+- **Privacy & Security:** Automated startup ad bypass, 0 media projection, 0 background audio capture, 0 location tracking
+- **In-App Updates:** Integrated GitHub Releases semver updater
+
+## Key Features
+1. **Automated Ad-Free Experience:** Eliminates intrusive redirects and startup verification interruptions without manual browser hops.
+2. **120Hz & Dynamic VRR Engine:** Native touch-boost controller in `UIEnhancer.smali` and `NetMirrorBridge.smali` that scales display refresh rate during interaction and conserves battery when idle.
+3. **Redesigned Glassmorphic Settings & Library:** Watch history with 15-day retention, categorized Saved and Likes lists for Series & Movies, Quality selector (`Low` / `Medium` / `High`), and `1080p Full HD` toggle.
+4. **Tablet & Large-Screen Ready:** Responsive CSS breakpoints, `<supports-screens>` multi-density support, and adaptive navigation layout.
+5. **Native Android Back Stack:** Authoritative `pressfromAPP` routing across video player overlays, modals, search, and nested Settings screens.
+
+## Frequently Asked Questions
+- **Where is the official NetMirror APK hosted?** All signed release builds and changelogs are published exclusively on [GitHub Releases](https://github.com/smartworldarafath/Netmirror/releases).
+- **Is NetMirror safe and privacy-hardened?** Yes. Unnecessary telemetry hooks and invasive permissions (location, background audio recording, screen projection) have been audited and removed.
+- **Does it work on high-refresh-rate phones and Android tablets?** Yes. NetMirror supports 60Hz, 90Hz, 120Hz, and Dynamic VRR displays, as well as tablet and foldable form factors.

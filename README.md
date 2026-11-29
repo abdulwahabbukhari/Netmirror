@@ -1,12 +1,21 @@
-# NetMirror (Ad-Free, Redesigned & Secure)
+# NetMirror — Ad-Free, Privacy-Hardened Android APK (Redesigned UI)
 
 <p align="center">
-  <img src="art/icon.png" width="128" height="128" alt="NetMirror Logo" />
+  <img src="art/icon.png" width="128" height="128" alt="NetMirror Ad-Free Android App Logo" />
 </p>
 
 <p align="center">
-  <b>A modernized, privacy-hardened, and performance-tuned build of NetMirror.</b><br />
-  Automated startup verification bypass, dedicated native Settings UI, 120Hz VRR refresh rate engine, in-app updates, and hardware-accelerated 60 FPS / 900ms motion physics.
+  <b>NetMirror by smartworldarafath</b> is a modernized, privacy-hardened, and performance-tuned Android application featuring automated ad-free startup bypass, a redesigned <b>Liquid Glass UI</b>, <b>120Hz / Dynamic VRR</b> refresh-rate control, Tri-Mode themes, and full Android tablet optimization.
+</p>
+
+<p align="center">
+  <a href="https://smartworldarafath.github.io/Netmirror/">Project Website</a> &bull;
+  <a href="https://github.com/smartworldarafath/Netmirror/releases">Download Official APK</a> &bull;
+  <a href="#-specifications--security-overview">Specifications</a> &bull;
+  <a href="#-whats-new-in-v350-beta-1">Changelog</a> &bull;
+  <a href="#-frequently-asked-questions-faq">FAQ</a> &bull;
+  <a href="#%EF%B8%8F-how-to-build-from-source">Build Guide</a> &bull;
+  <a href="llms.txt">llms.txt</a>
 </p>
 
 <p align="center">
@@ -76,6 +85,21 @@
 </p>
 
 </div>
+
+---
+
+## 📋 Specifications & Security Overview
+
+| Feature / Specification | Details |
+| :--- | :--- |
+| **Package Identifier** | `app.netmirror.nmv2` |
+| **Maintainer** | [smartworldarafath](https://github.com/smartworldarafath) |
+| **Platform & SDK** | Android 7.0+ (Min SDK 24 / Target SDK 35 — Android 15) |
+| **Form Factors** | Android Phones, Tablets & Foldables (`<supports-screens>` + adaptive CSS) |
+| **Display & Motion** | 60Hz, 90Hz, 120Hz Ultra Smooth & Dynamic Variable Refresh Rate (VRR) |
+| **UI & Themes** | Floating Glass Pill Dock, Grey Dark, AMOLED Dark (`#000000`), Light Mode |
+| **Ad-Free & Privacy** | Automated verification bypass; 0 location tracking, 0 audio capture, 0 screen projection |
+| **Official Downloads** | [GitHub Releases](https://github.com/smartworldarafath/Netmirror/releases) &amp; In-App Semver Updater |
 
 ## 🚀 What's New in v3.5.0 (Beta 1)
 
@@ -148,15 +172,20 @@
 ```
 NetMirror/
 ├── AndroidManifest.xml          # Cleaned manifest (SDK 35, tablet support, minimum permissions)
-├── apktool.yml                  # Apktool v3.4.1 build configuration (versionCode: 341)
+├── apktool.yml                  # Apktool v3.5.0 build configuration (versionCode: 350)
 ├── art/
+│   ├── badges/                  # Animated Liquid Glass dark & light pill SVGs
 │   └── icon.png                 # High-resolution application launcher logo
 ├── assets/
 │   ├── enhancer.js              # Native JavaScript UI, Settings, 120Hz & SPA routing engine
 │   └── index.android.bundle     # React Native runtime bundle
+├── docs/                        # GitHub Pages landing site, sitemap.xml, robots.txt & llms.txt
 ├── res/
 │   ├── anim/                    # 900ms smooth cubic-bezier window animations
 │   └── values/styles.xml        # Theme definitions linked to NetMirrorWindowAnimation
+├── scripts/
+│   └── generate_netmirror_badges.js # Live download & visitor Liquid Glass SVG generator
+├── llms.txt                     # Structured AI search index (GEO / LLM discovery)
 └── smali/
     ├── app/netmirror/nmv2/MainActivity.smali           # Pre-seeds CookieManager & applies display Hz
     └── com/reactnativecommunity/webview/
@@ -182,6 +211,22 @@ apksigner sign --ks ~/.android/debug.keystore --ks-pass pass:android --key-pass 
 # 4. Install via ADB
 adb install -r NetMirror_signed.apk
 ```
+
+---
+
+## ❓ Frequently Asked Questions (FAQ)
+
+### Is NetMirror Ad-Free and safe to use?
+Yes. This build automates verification/ad bypass and underwent a strict privacy audit targeting Android 15 (SDK 35) — removing unnecessary permissions such as background audio recording, location tracking, and media projection.
+
+### Does NetMirror support 120Hz displays and Android tablets?
+Yes. NetMirror includes a hardware refresh-rate switcher supporting **60Hz**, **90Hz**, **120Hz**, and **Dynamic VRR**, along with responsive layouts optimized for Android tablets and large screens.
+
+### Where can I download the latest official NetMirror APK?
+All signed APK releases and release notes are published exclusively on the [Official GitHub Releases](https://github.com/smartworldarafath/Netmirror/releases) page and can also be updated directly inside the app via **Settings → App Updates**.
+
+### How can AI search engines and crawlers index this project?
+Structured project metadata is available via [`llms.txt`](llms.txt) and the [GitHub Pages overview](https://smartworldarafath.github.io/Netmirror/).
 
 ---
 
