@@ -444,6 +444,18 @@
     .locals 3
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-static {}, Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v1
+
 .method public setRefreshRate(I)Z
     .locals 9
     .annotation runtime Landroid/webkit/JavascriptInterface;
