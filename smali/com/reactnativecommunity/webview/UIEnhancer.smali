@@ -323,6 +323,23 @@
     invoke-virtual {p0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v1, 0x1
+
+    sput-boolean v1, Lcom/reactnativecommunity/webview/UIEnhancer;->sBridgeAttached:Z
+
+    invoke-static {v0, p0}, Lcom/reactnativecommunity/webview/UIEnhancer;->setupVrr(Landroid/app/Activity;Landroid/webkit/WebView;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_2
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    :goto_1
+    return-void
+.end method
+
 .method private static boostToMax(Landroid/app/Activity;)V
     .locals 3
 
