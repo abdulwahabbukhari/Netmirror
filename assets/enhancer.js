@@ -5525,12 +5525,18 @@
     });
     window.addEventListener('orientationchange', function () {
       setTimeout(syncPlayerOrientationClasses, 80);
+      setTimeout(syncPlayerOrientationClasses, 280);
+      setTimeout(function () { syncJwSettingsTabIndicator(true); }, 300);
+      setTimeout(syncModalTabPill, 120);
+    });
   }
 
   // ==========================================
   // 11. AUTHORITATIVE ANDROID NATIVE BACK GESTURE (BUG 1)
   // ==========================================
   function nmPress() {
+    // 0. Seasons popup open?
+    const seasonPop = document.getElementById('nm-season-popup');
     // 1. Profile popup open?
     const profilePop = document.getElementById('nm-profile-pop');
     if (profilePop && profilePop.classList.contains('visible')) {
