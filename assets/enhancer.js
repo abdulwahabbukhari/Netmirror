@@ -2553,6 +2553,12 @@
       outline: none;
       margin: 6px 0 18px 0;
     }
+    .nm-range-input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+    }
 
     /* Branded Toast */
     #nm-toast {
