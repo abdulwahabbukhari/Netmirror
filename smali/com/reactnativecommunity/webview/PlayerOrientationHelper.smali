@@ -132,3 +132,22 @@
     :cond_1
     const/4 v1, 0x1
 
+    sput-boolean v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    new-instance v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;
+
+    invoke-direct {v1, p0, v2}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;-><init>(Landroid/app/Activity;I)V
+
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :catchall_0
+    move-exception p0
+
+    return v0
+.end method
