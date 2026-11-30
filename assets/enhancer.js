@@ -4782,6 +4782,12 @@
         const tab = e.target.closest('.model-ep, .model-mlt, .model-md');
         if (!tab) return;
         requestAnimationFrame(function () {
+          setTimeout(function () { syncModalTabPill(false); }, 16);
+        });
+      }, true);
+    }
+
+    // Intercept native <select class="season-box"> popup with Transparent Blur popup
     }
   }
 
