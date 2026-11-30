@@ -2601,6 +2601,14 @@
       background: rgba(255, 255, 255, 0.25);
       overflow: hidden;
     }
+    .nm-preview-bar-fill {
+      width: 62%;
+      height: 100%;
+      background: #e50914;
+    }
+    .nm-blur-preview-panel {
+      width: 54%;
+    }
 
     /* Branded Toast */
     #nm-toast {
