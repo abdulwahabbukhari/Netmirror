@@ -2145,6 +2145,12 @@
     }
     @media (orientation: portrait) {
       #player .btn-payer-back {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+      }
+      #player #jw-jw-settings-menu.jw-settings-menu {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
