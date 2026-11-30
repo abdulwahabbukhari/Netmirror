@@ -692,6 +692,18 @@
 
 .method public shareText(Ljava/lang/String;)V
     .locals 2
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    if-eqz v0, :cond_1
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
 .method public showToast(Ljava/lang/String;)V
     .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
