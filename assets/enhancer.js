@@ -4454,11 +4454,19 @@
   }
 
   function triggerPopAnim(el) {
-  function syncModalMyListState() {
+    if (!el) return;
+    el.classList.remove('nm-pop-anim');
+    void el.offsetWidth;
+    el.classList.add('nm-pop-anim');
+  }
+
+  function syncModalMyListState(animateTarget) {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal) return;
     const id = modal.getAttribute('data-post') || '';
-    const btn = modal.querySelector('.btn-mylist2');
+    const btns = modal.querySelectorAll('.model-rating-box .btn-main');
+
+    // 0: Save / Saved
     if (!btn) return;
     const saved = id ? NMLibrary.isSaved(id) : false;
     btn.classList.toggle('nm-saved-on', saved);
