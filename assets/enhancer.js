@@ -4598,6 +4598,12 @@
           _activeSeasonSelect.dispatchEvent(new Event('change', { bubbles: true }));
           setTimeout(function () { syncModalTabPill(true); }, 120);
         }
+        closeSeasonPopup();
+      });
+      list.appendChild(btn);
+    });
+
+    pop.classList.add('visible');
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
