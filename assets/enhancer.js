@@ -4806,6 +4806,12 @@
       modal.addEventListener('click', interceptSeasonSelect, true);
       modal.addEventListener('keydown', interceptSeasonSelect, true);
     }
+
+    syncModalMyListState();
+    setTimeout(function () { syncModalTabPill(true); }, 60);
+  }
+
+  function neutralizeLegacyRotation() {
     }
   }
 
