@@ -5438,6 +5438,14 @@
     document.addEventListener('click', function (e) {
       if (e.target.closest('#player .jw-settings-topbar-buttons .jw-icon:not(.jw-settings-close)')) {
         requestAnimationFrame(function () {
+          setTimeout(function () { syncJwSettingsTabIndicator(false); }, 16);
+        });
+      }
+      if (e.target.closest('#player .jw-icon-settings, #player .jw-icon-cc, #player [aria-label="Audio Menu"]')) {
+        requestAnimationFrame(function () {
+          setTimeout(function () { syncJwSettingsTabIndicator(true); }, 24);
+        });
+      }
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
