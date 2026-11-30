@@ -4058,6 +4058,12 @@
       setBetaEnabled(!betaCb.checked);
     });
     betaCb.addEventListener('change', function (e) {
+      e.stopPropagation();
+      setBetaEnabled(betaCb.checked);
+    });
+    syncBetaUI();
+
+    // System Intensity (Blur + Transparency Sliders + Reset + Shared Live Preview + Liquid Glass lock)
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
