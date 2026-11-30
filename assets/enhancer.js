@@ -3863,6 +3863,15 @@
       <div class="nm-content">
         <div class="nm-section-title">Beta Program</div>
         <div class="nm-card-group">
+          <div class="nm-item" id="nm-beta-toggle-row">
+            <div class="nm-item-text">
+              <div class="nm-item-title">Enable Beta Testing</div>
+              <div class="nm-item-subtitle" id="nm-beta-status">Off — Enable to access upcoming beta features</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-beta-checkbox">
+              <span class="nm-slider"></span>
+            </label>
     document.body.appendChild(advSub);
 
     // ==========================================
