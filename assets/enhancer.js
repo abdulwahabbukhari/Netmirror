@@ -1874,16 +1874,20 @@
 
     /* Capsule Tab Bar in Modal with Smooth Sliding Red Indicator */
     #exampleModalScrollable .model-morethis .model-row {
+      position: relative !important;
+      overflow: hidden !important;
       display: flex !important;
       align-items: center !important;
       padding: 4px !important;
       background: var(--nm-card) !important;
       border: 1px solid var(--nm-border) !important;
       border-radius: 999px !important;
-      backdrop-filter: blur(14px) !important;
+      backdrop-filter: blur(var(--nm-blur-soft-px, 12px)) !important;
       margin-bottom: 16px !important;
       gap: 4px !important;
     }
+    #exampleModalScrollable .nm-modal-tab-pill {
+      position: absolute !important;
     #exampleModalScrollable .model-morethis .model-col {
       border: none !important;
       padding: 10px 8px !important;
