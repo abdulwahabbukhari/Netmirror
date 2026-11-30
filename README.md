@@ -115,7 +115,11 @@
 
 ### 3. ⚙️ System Intensity, Screen Refresh Rate & Beta Testing
 * **System Intensity:** Full-screen Blur Intensity & Transparency Intensity sliders with live media window preview and one-tap **Reset**, plus `Liquid Glass` (under development) preview toggle.
-## 🚀 What's New in v3.5.0 (Beta 1)
+* **Screen Refresh Rate & Beta Testing:** Dedicated subpage under `Advanced` for `60Hz` / `90Hz` / `120Hz` / `Dynamic VRR`, plus a standalone `Beta Testing` section.
+
+---
+
+## 🌟 Previous: v3.5.0 (Beta 1)
 
 ### 1. 🎨 Complete Settings, App Info & App Updates Redesign
 * **Glassmorphic Settings UI:** Modernized full-screen Settings with ambient radial glow, inline search filter, colored gradient icon badges, and reorganized sections (`History`, `Likes`, `Saved`, `Appearance`, `Video Quality`, `1080p Full HD Streaming`, `App Info`, `App Updates`, `Advanced`).
@@ -186,7 +190,7 @@
 ```
 NetMirror/
 ├── AndroidManifest.xml          # Cleaned manifest (SDK 35, tablet support, minimum permissions)
-├── apktool.yml                  # Apktool v3.5.0 build configuration (versionCode: 350)
+├── apktool.yml                  # Apktool v3.5.5 build configuration (versionCode: 355)
 ├── art/
 │   ├── badges/                  # Animated Liquid Glass dark & light pill SVGs
 │   └── icon.png                 # High-resolution application launcher logo
