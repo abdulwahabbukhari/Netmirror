@@ -93,6 +93,12 @@
     const val = typeof px === 'number' && Number.isFinite(px)
       ? Math.max(0, Math.min(40, Math.round(px)))
       : getBlurIntensityPx();
+    const root = document.documentElement;
+    if (root) {
+      const soft = Math.round(val * 0.55);
+      root.style.setProperty('--nm-blur-px', val + 'px');
+      root.style.setProperty('--nm-blur-soft-px', soft + 'px');
+    }
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
