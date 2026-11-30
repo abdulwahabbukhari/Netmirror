@@ -54,3 +54,23 @@
     const/4 v2, 0x1
 
     if-nez v1, :cond_2
+
+    sget-object v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sListener:Landroid/view/OrientationEventListener;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/view/OrientationEventListener;->disable()V
+
+    :cond_1
+    invoke-virtual {v0, v2}, Landroid/app/Activity;->setRequestedOrientation(I)V
+
+    goto :goto_0
+
+    :cond_2
+    sget-object v3, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sListener:Landroid/view/OrientationEventListener;
+
+    if-nez v3, :cond_3
+
+    new-instance v3, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$1;
+
+    invoke-virtual {v0}, Landroid/app/Activity;->getApplicationContext()Landroid/content/Context;
