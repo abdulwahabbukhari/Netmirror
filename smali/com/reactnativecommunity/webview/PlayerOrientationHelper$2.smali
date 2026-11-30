@@ -92,3 +92,22 @@
 
     const/4 v1, 0x6
 
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->setRequestedOrientation(I)V
+
+    goto :goto_0
+
+    :cond_4
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->setRequestedOrientation(I)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    :goto_0
+    return-void
+.end method
