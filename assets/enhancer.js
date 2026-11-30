@@ -4584,6 +4584,12 @@
     const pop = ensureSeasonPopupDOM();
     const list = pop.querySelector('#nm-season-list');
     _activeSeasonSelect = selectEl;
+    list.innerHTML = '';
+
+    options.forEach(function (opt) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const isSelected = opt.value === selectEl.value || opt.selected;
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
