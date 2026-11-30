@@ -4812,6 +4812,12 @@
   }
 
   function neutralizeLegacyRotation() {
+    const noop = function () {};
+    noop._nmNoop = true;
+    ['myrotate', 'autoRotate', 'rotateToLandscape', 'rotateToPortrait'].forEach(function (fn) {
+      if (typeof window[fn] !== 'function' || !window[fn]._nmNoop) {
+        window[fn] = noop;
+      }
     }
   }
 
