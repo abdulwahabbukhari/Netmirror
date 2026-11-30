@@ -4694,6 +4694,12 @@
         try {
           const pl = window.jwplayer('jw');
           const st = (pl && typeof pl.getState === 'function') ? pl.getState() : '';
+          if (st === 'playing' || st === 'buffering') {
+            pl.pause(true);
+            syncModalPlayButtonState('paused');
+          } else {
+            pl.play(true);
+            syncModalPlayButtonState('playing');
 
     const header = modal.querySelector('.modal-header');
     if (header && !header.querySelector('.nm-modal-back')) {
