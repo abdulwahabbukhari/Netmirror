@@ -2039,6 +2039,14 @@
       overflow: hidden !important;
       z-index: 3050 !important;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+      transition: top 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                  left 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                  width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                  height 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-radius 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .jw-display-icon-container {
+      transform: scale(0.82) !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
