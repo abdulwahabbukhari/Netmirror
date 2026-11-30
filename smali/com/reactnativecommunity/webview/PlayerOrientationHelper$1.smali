@@ -134,3 +134,31 @@
 
     const/4 v1, 0x6
 
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->setRequestedOrientation(I)V
+
+    goto :goto_2
+
+    :cond_7
+    if-ne v1, v2, :cond_8
+
+    sget-boolean v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    if-eqz v1, :cond_8
+
+    const/4 v1, 0x0
+
+    sput-boolean v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    invoke-virtual {v0, v2}, Landroid/app/Activity;->setRequestedOrientation(I)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_2
+
+    :catchall_0
+    move-exception v0
+
+    :cond_8
+    :goto_2
+    return-void
+.end method
