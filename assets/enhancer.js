@@ -4064,6 +4064,12 @@
     syncBetaUI();
 
     // System Intensity (Blur + Transparency Sliders + Reset + Shared Live Preview + Liquid Glass lock)
+    const blurSlider = document.getElementById('nm-blur-slider');
+    const blurBadge = document.getElementById('nm-blur-val-badge');
+    const blurResetBtn = document.getElementById('nm-blur-reset-btn');
+    const transSlider = document.getElementById('nm-trans-slider');
+    const transBadge = document.getElementById('nm-trans-val-badge');
+    const transResetBtn = document.getElementById('nm-trans-reset-btn');
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
