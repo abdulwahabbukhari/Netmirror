@@ -5476,7 +5476,12 @@
             try { window.jwplayer().resize('100%', '100%'); } catch (err) {}
           }
         }, 280);
+        return;
+      }
+
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
+        const pEl = document.getElementById('player');
+        const alreadyActive = pEl && !pEl.classList.contains('hide');
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
           bottomNav.style.setProperty('display', 'none', 'important');
