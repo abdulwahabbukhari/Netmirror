@@ -2620,6 +2620,12 @@
       height: 36px;
       background: rgba(14, 14, 18, var(--nm-glass-top-alpha, 0.42));
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 10px;
+      font-size: 11px;
+      font-weight: 700;
     }
 
     /* Branded Toast */
