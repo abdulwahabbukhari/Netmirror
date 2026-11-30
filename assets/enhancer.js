@@ -4498,6 +4498,12 @@
     }
   }
 
+  function syncModalTabPill(instant) {
+    const modal = document.getElementById('exampleModalScrollable');
+    if (!modal) return;
+    const row = modal.querySelector('.model-morethis .model-row');
+    if (!row) return;
+    let pill = row.querySelector('.nm-modal-tab-pill');
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
