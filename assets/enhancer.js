@@ -284,6 +284,9 @@
         list.unshift(norm);
         liked = true;
       }
+      safeSaveJson('nm_likes', list);
+      return { liked: liked, item: norm };
+    },
     like: function (item) {
       const norm = normalizeItem(item);
       if (!norm) return [];
@@ -346,7 +349,7 @@
   // ==========================================
   // 2. INJECT HIGH-PRIORITY STYLES (THEMES, SETTINGS, MODALS, PLAYER)
   // ==========================================
-  const oldStyle = document.getElementById('nm-v350-styles') || document.getElementById('nm-v341-styles');
+  const oldStyle = document.getElementById('nm-v355-styles') || document.getElementById('nm-v350-styles') || document.getElementById('nm-v341-styles');
   if (oldStyle) oldStyle.remove();
 
   const styleEl = document.createElement('style');
