@@ -2460,6 +2460,12 @@
     .nm-season-top-title {
       font-size: 15px;
       font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.2px;
+    }
+    .nm-season-close {
+      width: 32px;
+      height: 32px;
     }
 
     /* Branded Toast */
