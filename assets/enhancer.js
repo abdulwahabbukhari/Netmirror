@@ -2332,6 +2332,12 @@
       transition:
         transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
         opacity 210ms cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 280ms !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player #jw-jw-settings-menu .jw-settings-submenu {
+      top: 38px !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu.jw-settings-submenu-active ~ .jw-settings-submenu,
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
