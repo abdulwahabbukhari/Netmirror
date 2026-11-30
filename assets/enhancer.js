@@ -87,6 +87,12 @@
       return DEFAULT_BLUR_PX;
     }
     return Math.max(0, Math.min(40, raw));
+  }
+
+  function applyBlurIntensity(px) {
+    const val = typeof px === 'number' && Number.isFinite(px)
+      ? Math.max(0, Math.min(40, Math.round(px)))
+      : getBlurIntensityPx();
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
