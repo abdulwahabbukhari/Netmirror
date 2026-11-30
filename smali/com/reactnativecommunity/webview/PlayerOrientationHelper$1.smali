@@ -80,3 +80,29 @@
 
     goto :goto_0
 
+    :cond_3
+    const/16 v1, 0x41
+
+    const/4 v3, 0x2
+
+    if-lt p1, v1, :cond_4
+
+    const/16 v1, 0x73
+
+    if-gt p1, v1, :cond_4
+
+    const/4 v1, 0x2
+
+    goto :goto_1
+
+    :cond_4
+    const/16 v1, 0xf5
+
+    if-lt p1, v1, :cond_8
+
+    const/16 v1, 0x127
+
+    if-gt p1, v1, :cond_8
+
+    const/4 v1, 0x2
+
