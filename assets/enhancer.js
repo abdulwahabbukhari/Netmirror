@@ -4957,6 +4957,10 @@
           const res = origPlay.apply(this, arguments);
           applyBlurIntensity(getBlurIntensityPx());
           applyTransparencyIntensity(getTransparencyPct());
+          syncModalPlayButtonState('playing');
+          setTimeout(syncPlayerOrientationClasses, 60);
+          setTimeout(syncPlayerOrientationClasses, 350);
+          setTimeout(syncPlayerOrientationClasses, 800);
           attachPlayerQualityHook();
           return res;
         };
@@ -4968,6 +4972,8 @@
     wrapSiteFns();
     setTimeout(wrapSiteFns, 800);
     setTimeout(wrapSiteFns, 2500);
+
+    // Bubble-phase delegated click handler so .post-data cards replaced via SPA navigation keep opening the Details Modal
 
     // Capture spotlight My List button as well
     document.addEventListener('click', function (e) {
