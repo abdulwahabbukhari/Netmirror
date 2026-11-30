@@ -5470,6 +5470,12 @@
           }
         }, 90);
         setTimeout(function () {
+          syncPlayerOrientationClasses();
+          syncJwSettingsTabIndicator(true);
+          if (typeof window.jwplayer === 'function') {
+            try { window.jwplayer().resize('100%', '100%'); } catch (err) {}
+          }
+        }, 280);
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
