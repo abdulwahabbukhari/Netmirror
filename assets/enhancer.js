@@ -3779,6 +3779,15 @@
           <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
           <div class="nm-sub-title">System Intensity</div>
         </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Transparent Blur</div>
+        <div class="nm-card-group" style="padding:18px 16px;">
+          <div class="nm-intensity-head">
+            <div>
+              <div class="nm-item-title" style="margin-bottom:2px;">Blur Intensity</div>
+              <div class="nm-item-subtitle">Adjust backdrop blur across player &amp; season menus</div>
+            </div>
     document.body.appendChild(advSub);
 
     // ==========================================
