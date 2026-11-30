@@ -2558,6 +2558,12 @@
       appearance: none;
       width: 24px;
       height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #2f7cf6;
+      box-shadow: 0 2px 10px rgba(47, 124, 246, 0.55);
+      cursor: pointer;
+    }
     }
 
     /* Branded Toast */
