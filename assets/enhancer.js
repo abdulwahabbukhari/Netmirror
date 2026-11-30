@@ -4788,6 +4788,12 @@
     }
 
     // Intercept native <select class="season-box"> popup with Transparent Blur popup
+    if (!modal._nmSeasonHooked) {
+      modal._nmSeasonHooked = true;
+      function interceptSeasonSelect(e) {
+        const sel = e.target.closest('.season-box');
+        if (!sel) return;
+        if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ' && e.key !== 'ArrowDown') return;
     }
   }
 
