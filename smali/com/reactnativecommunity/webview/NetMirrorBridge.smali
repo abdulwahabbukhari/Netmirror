@@ -704,6 +704,17 @@
     goto :goto_0
 
     :cond_0
+    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;
+
+    invoke-direct {v1, p0, p1}, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;-><init>(Lcom/reactnativecommunity/webview/NetMirrorBridge;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
 .method public showToast(Ljava/lang/String;)V
     .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
