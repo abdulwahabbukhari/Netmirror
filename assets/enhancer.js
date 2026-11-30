@@ -4835,6 +4835,12 @@
     }
   }
 
+  function syncPlayerInlineBounds() {
+    const modal = document.getElementById('exampleModalScrollable');
+    const modalImg = modal && modal.querySelector('.modal-img');
+    }
+  }
+
   function setupSiteIntegrations() {
     if (window.__NM_SITE_HOOKED__) return;
     window.__NM_SITE_HOOKED__ = true;
