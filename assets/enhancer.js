@@ -4670,6 +4670,12 @@
       if (labelSpan) labelSpan.textContent = 'Pause';
     } else {
       if (dynIcon) {
+        dynIcon.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>';
+      }
+      if (labelSpan) labelSpan.textContent = 'Resume';
+    }
+  }
+
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
