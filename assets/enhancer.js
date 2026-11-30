@@ -2540,6 +2540,12 @@
       font-weight: 700;
       cursor: pointer;
     }
+    .nm-reset-btn:active {
+      transform: scale(0.95);
+    }
+    .nm-range-input {
+      -webkit-appearance: none;
+      appearance: none;
     }
 
     /* Branded Toast */
