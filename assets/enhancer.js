@@ -2221,6 +2221,12 @@
     #player #jw-jw-settings-menu.jw-settings-menu[aria-expanded="true"] {
       opacity: 1 !important;
       visibility: visible !important;
+      pointer-events: auto !important;
+      transform: translate3d(0, 0, 0) scale(1) !important;
+      transition:
+        transform 340ms cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+        visibility 0s linear 0s !important;
     }
     #player .jw-settings-topbar {
       background: rgba(14, 14, 18, 0.42) !important;
