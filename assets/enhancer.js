@@ -123,15 +123,19 @@
       root.style.setProperty('--nm-glass-top-alpha', topAlpha);
     }
     return val;
+  }
+
   applyThemeClasses(false);
+  applyBlurIntensity();
+  applyTransparencyIntensity();
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
   if (typeof window.__NM_REASSERT__ === 'function') {
     window.__NM_REASSERT__();
   }
 
-  if (window.__NM_ENHANCED_V350__) return;
-  window.__NM_ENHANCED_V350__ = true;
+  if (window.__NM_ENHANCED_V355__) return;
+  window.__NM_ENHANCED_V355__ = true;
 
   // ==========================================
   // 1. SAFE STORAGE & LIBRARY ENGINE (History, Likes, Saved, Video Quality)
