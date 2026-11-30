@@ -2309,6 +2309,12 @@
       border-color: transparent !important;
       background: transparent !important;
     }
+    #player .jw-settings-topbar-buttons.nm-has-indicator .jw-icon[aria-expanded="true"]::after {
+      display: none !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu {
+      display: block !important;
+    }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
