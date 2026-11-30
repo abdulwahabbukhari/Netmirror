@@ -1900,13 +1900,17 @@
       transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1), width 340ms cubic-bezier(0.22, 1, 0.36, 1) !important;
     }
     #exampleModalScrollable .model-morethis .model-col {
+      position: relative !important;
+      z-index: 1 !important;
+      background: transparent !important;
+      box-shadow: none !important;
       border: none !important;
       padding: 10px 8px !important;
       border-radius: 999px !important;
       font-size: 13.5px !important;
       font-weight: 600 !important;
       color: var(--nm-subtext) !important;
-      transition: all 240ms ease !important;
+      transition: color 240ms ease !important;
       white-space: nowrap !important;
     }
     #exampleModalScrollable .model-morethis .model-col.active {
