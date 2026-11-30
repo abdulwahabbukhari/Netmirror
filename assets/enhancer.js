@@ -2314,6 +2314,12 @@
     }
     #player #jw-jw-settings-menu .jw-settings-submenu {
       display: block !important;
+      position: absolute !important;
+      top: 54px !important;
+      left: 0 !important;
+      right: 0 !important;
+      bottom: 0 !important;
+      width: 100% !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
