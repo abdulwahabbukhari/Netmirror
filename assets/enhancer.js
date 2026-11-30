@@ -5427,11 +5427,17 @@
       ind.style.width = width + 'px';
       ind.style.height = height + 'px';
       ind.style.transform = 'translate3d(' + left + 'px, -50%, 0)';
+      ind.style.opacity = '1';
+    }
+  }
+
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
 
     document.addEventListener('click', function (e) {
+      if (e.target.closest('#player .jw-settings-topbar-buttons .jw-icon:not(.jw-settings-close)')) {
+        requestAnimationFrame(function () {
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
