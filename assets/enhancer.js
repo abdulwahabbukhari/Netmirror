@@ -2496,6 +2496,12 @@
       transition: background 150ms ease;
     }
     .nm-season-opt:active {
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .nm-season-opt.active {
+      background: rgba(255, 255, 255, 0.11);
+      border-left: 3px solid #e50914;
+      color: #46d369;
     }
 
     /* Branded Toast */
