@@ -2442,6 +2442,12 @@
       overflow: hidden;
       transform: scale(0.92) translateY(10px);
       opacity: 0;
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+    }
+    #nm-season-popup.open #nm-season-sheet {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+    }
     }
 
     /* Branded Toast */
