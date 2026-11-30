@@ -3797,6 +3797,15 @@
           <input type="range" class="nm-range-input" id="nm-blur-slider" min="0" max="40" step="1" value="${getBlurIntensityPx()}">
 
           <div style="height:1px;background:var(--nm-divider);margin:2px 0 14px 0;"></div>
+
+          <div class="nm-intensity-head">
+            <div>
+              <div class="nm-item-title" style="margin-bottom:2px;">Transparency Intensity</div>
+              <div class="nm-item-subtitle">Adjust glass transparency across player &amp; season menus</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+              <span class="nm-blur-badge" id="nm-trans-val-badge">54%</span>
+              <button type="button" class="nm-reset-btn" id="nm-trans-reset-btn">Reset</button>
     document.body.appendChild(advSub);
 
     // ==========================================
