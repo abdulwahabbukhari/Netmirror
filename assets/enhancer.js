@@ -2570,6 +2570,12 @@
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--nm-border);
+      background:
+        radial-gradient(circle at 22% 38%, rgba(229, 9, 20, 0.85) 0%, rgba(160, 15, 25, 0.35) 36%, transparent 65%),
+        radial-gradient(circle at 72% 28%, rgba(56, 189, 248, 0.55) 0%, transparent 55%),
+        radial-gradient(circle at 60% 82%, rgba(168, 85, 247, 0.45) 0%, transparent 55%),
+        linear-gradient(135deg, #16181f 0%, #090a0f 100%);
+      display: flex;
     }
 
     /* Branded Toast */
