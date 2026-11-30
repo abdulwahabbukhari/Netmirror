@@ -27,7 +27,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-version.svg" />
     <source media="(prefers-color-scheme: light)" srcset="art/badges/light/pill-version.svg" />
-    <img src="art/badges/dark/pill-version.svg" alt="Version v3.5.0 (Beta 1)" />
+    <img src="art/badges/dark/pill-version.svg" alt="Version v3.5.5 (Beta 2)" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="art/badges/dark/pill-sdk.svg" />
