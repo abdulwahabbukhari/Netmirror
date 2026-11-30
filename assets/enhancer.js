@@ -2302,6 +2302,12 @@
       background: #e0525c;
       border-radius: 2px;
     }
+    body.nm-player-portrait.nm-player-inline #player .nm-jw-tab-indicator::after {
+      bottom: -6px;
+    }
+    #player .jw-settings-topbar-buttons.nm-has-indicator .jw-icon[aria-expanded="true"] {
+      border-color: transparent !important;
+      background: transparent !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
