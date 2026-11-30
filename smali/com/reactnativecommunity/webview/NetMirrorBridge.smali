@@ -91,6 +91,18 @@
     return-void
 .end method
 
+.method public enterVideoPlayer()V
+    .locals 1
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->enterPlayer(Landroid/app/Activity;)V
+
+    return-void
+.end method
+
 .method public exitApp()V
     .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
