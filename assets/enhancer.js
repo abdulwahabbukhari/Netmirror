@@ -4904,6 +4904,12 @@
               try { window.NetMirrorNative.exitVideoPlayer(); } catch (err) {}
             }
             p.classList.add('hide');
+            if (document.body) document.body.classList.remove('overflow3');
+            if (typeof window.jwplayer === 'function') {
+              try { window.jwplayer().stop().remove(); } catch (err) {}
+            }
+          }
+          syncModalPlayButtonState('closed');
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
