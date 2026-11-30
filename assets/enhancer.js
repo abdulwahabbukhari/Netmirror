@@ -4616,6 +4616,12 @@
     const playBtn = modal.querySelector('.model-btn-play');
     if (!playBtn) return;
     const labelSpan = playBtn.querySelector('.btn-main-play');
+    const origImg = playBtn.querySelector('img');
+    const playerEl = document.getElementById('player');
+    const isPlayerActive = !!(playerEl && !playerEl.classList.contains('hide')) && forceState !== 'closed';
+
+    if (!isPlayerActive) {
+      if (labelSpan) {
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
