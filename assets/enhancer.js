@@ -5458,6 +5458,12 @@
           void box.offsetWidth;
           box.classList.add('nm-rot-anim');
           setTimeout(function () { box.classList.remove('nm-rot-anim'); }, 450);
+        }
+        if (window.NetMirrorNative && typeof window.NetMirrorNative.toggleVideoOrientation === 'function') {
+          try { window.NetMirrorNative.toggleVideoOrientation(); } catch (err) {}
+        }
+        setTimeout(function () {
+          syncPlayerOrientationClasses();
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
