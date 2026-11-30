@@ -4046,6 +4046,12 @@
       if (betaStatus) {
         betaStatus.textContent = on
           ? 'On — Beta features section unlocked below'
+          : 'Off — Enable to access upcoming beta features';
+      }
+    }
+    function setBetaEnabled(on) {
+      localStorage.setItem('nm_beta_enabled', on ? '1' : '0');
+      syncBetaUI();
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
