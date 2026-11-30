@@ -31,7 +31,7 @@
     .line 2
     .line 3
     .line 4
-    const/16 p1, 0xa
+    const/4 p1, 0x1
 
     .line 5
     .line 6
