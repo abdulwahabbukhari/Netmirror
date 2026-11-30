@@ -2229,7 +2229,10 @@
         visibility 0s linear 0s !important;
     }
     #player .jw-settings-topbar {
-      background: rgba(14, 14, 18, 0.42) !important;
+      position: relative !important;
+      z-index: 3 !important;
+      flex-shrink: 0 !important;
+      background: rgba(14, 14, 18, var(--nm-glass-top-alpha, 0.42)) !important;
       border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
       height: 54px !important;
       padding: 0 12px !important;
@@ -2237,6 +2240,7 @@
       align-items: center !important;
     }
     #player .jw-settings-topbar-buttons {
+      position: relative !important;
       width: 100% !important;
       display: flex !important;
       align-items: center !important;
@@ -2244,6 +2248,7 @@
     }
     #player .jw-settings-topbar-buttons .jw-icon {
       position: relative !important;
+      z-index: 1 !important;
       width: 40px !important;
       height: 36px !important;
       display: inline-flex !important;
