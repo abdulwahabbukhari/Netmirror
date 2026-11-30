@@ -220,46 +220,6 @@
     const-string v0, "3.5.5"
 
     :cond_0
-    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;
-
-    invoke-direct {v1, p0, p1}, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;-><init>(Lcom/reactnativecommunity/webview/NetMirrorBridge;Ljava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public isSystemDarkMode()Z
-    .locals 3
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    const/4 v0, 0x0
-
-    :try_start_0
-    invoke-static {}, Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
-
-    move-result-object v1
-
-    iget v1, v1, Landroid/content/res/Configuration;->uiMode:I
-
-    and-int/lit8 v1, v1, 0x30
-
-    const/16 v2, 0x20
-
-    if-ne v1, v2, :cond_0
-
-    const/4 v0, 0x1
-
-    return v0
-
-    :cond_0
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
 
     if-eqz v1, :cond_1
