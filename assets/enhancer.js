@@ -3713,6 +3713,12 @@
               <div class="nm-item-subtitle">Blur intensity, transparency &amp; Liquid Glass</div>
             </div>
             <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(advSub);
+
         </div>
       </div>
       <div class="nm-content">
