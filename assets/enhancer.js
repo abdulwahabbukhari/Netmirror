@@ -2033,6 +2033,12 @@
       right: auto !important;
       bottom: auto !important;
       width: var(--nm-inline-width, calc(100vw - 20px)) !important;
+      height: var(--nm-inline-height, calc((100vw - 20px) / 1.72 - 10px)) !important;
+      margin: 0 !important;
+      border-radius: 18px !important;
+      overflow: hidden !important;
+      z-index: 3050 !important;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
