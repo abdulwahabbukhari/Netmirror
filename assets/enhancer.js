@@ -4435,6 +4435,16 @@
     if (secondSpan) {
       secondSpan.textContent = text;
       return;
+    }
+    const nodes = btn.childNodes;
+    for (let i = nodes.length - 1; i >= 0; i--) {
+      if (nodes[i].nodeType === 3 && nodes[i].nodeValue.trim().length > 0) {
+        nodes[i].nodeValue = text;
+        return;
+      }
+    }
+    const firstIcon = btn.querySelector('span.btn:first-child');
+    const candidates = btn.querySelectorAll('span, p, div');
   function syncModalMyListState() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal) return;
