@@ -2564,6 +2564,12 @@
       box-shadow: 0 2px 10px rgba(47, 124, 246, 0.55);
       cursor: pointer;
     }
+    .nm-blur-preview-box {
+      position: relative;
+      height: 176px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--nm-border);
     }
 
     /* Branded Toast */
