@@ -2053,6 +2053,12 @@
       min-height: 30px !important;
       min-width: auto !important;
       padding: 4px 10px !important;
+      font-size: 12px !important;
+      border-radius: 6px !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .small-pnb {
+      display: inline !important;
+    }
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
