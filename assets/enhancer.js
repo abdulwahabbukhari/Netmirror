@@ -4800,6 +4800,12 @@
         try { sel.blur(); } catch (err) {}
         if (e.type === 'click' || e.type === 'keydown') {
           openSeasonPopup(sel);
+        }
+      }
+      modal.addEventListener('mousedown', interceptSeasonSelect, true);
+      modal.addEventListener('click', interceptSeasonSelect, true);
+      modal.addEventListener('keydown', interceptSeasonSelect, true);
+    }
     }
   }
 
