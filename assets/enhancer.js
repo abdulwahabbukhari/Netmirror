@@ -2344,6 +2344,12 @@
     #player #jw-jw-settings-menu .jw-settings-submenu.jw-settings-submenu-active,
     #player #jw-jw-settings-menu .jw-settings-submenu[aria-expanded="true"] {
       opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+      transform: translate3d(0, 0, 0) !important;
+      z-index: 2 !important;
+      transition:
+        transform 300ms cubic-bezier(0.16, 1, 0.3, 1),
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
