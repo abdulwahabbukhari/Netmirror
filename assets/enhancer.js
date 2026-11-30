@@ -5421,6 +5421,12 @@
       ind.style.height = height + 'px';
       ind.style.transform = 'translate3d(' + left + 'px, -50%, 0)';
       ind.style.opacity = '1';
+      void ind.offsetWidth;
+      ind.style.transition = '';
+    } else {
+      ind.style.width = width + 'px';
+      ind.style.height = height + 'px';
+      ind.style.transform = 'translate3d(' + left + 'px, -50%, 0)';
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
