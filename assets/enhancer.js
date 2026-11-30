@@ -4838,6 +4838,12 @@
   function syncPlayerInlineBounds() {
     const modal = document.getElementById('exampleModalScrollable');
     const modalImg = modal && modal.querySelector('.modal-img');
+    const isModalOpen = !!(modal && modal.classList.contains('show'));
+    if (isModalOpen && modalImg && document.documentElement) {
+      const r = modalImg.getBoundingClientRect();
+      if (r.width > 80 && r.height > 60 && r.top >= -5 && r.top < 120) {
+        document.documentElement.style.setProperty('--nm-inline-top', Math.round(r.top) + 'px');
+        document.documentElement.style.setProperty('--nm-inline-left', Math.round(r.left) + 'px');
     }
   }
 
