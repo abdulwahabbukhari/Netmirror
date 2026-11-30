@@ -2588,6 +2588,12 @@
     }
     .nm-preview-n {
       font-size: 46px;
+      font-weight: 900;
+      color: #e50914;
+      font-family: Georgia, serif;
+      line-height: 1;
+      text-shadow: 0 4px 18px rgba(229, 9, 20, 0.65);
+    }
     }
 
     /* Branded Toast */
