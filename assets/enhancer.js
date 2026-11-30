@@ -3842,6 +3842,15 @@
             <label class="nm-switch">
               <input type="checkbox" id="nm-liquid-glass-checkbox">
               <span class="nm-slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(intensitySub);
+
+    // Subpage 9: Beta Testing
+    const betaSub = document.createElement('div');
     document.body.appendChild(advSub);
 
     // ==========================================
