@@ -1888,6 +1888,12 @@
     }
     #exampleModalScrollable .nm-modal-tab-pill {
       position: absolute !important;
+      top: 4px !important;
+      bottom: 4px !important;
+      left: 0 !important;
+      border-radius: 999px !important;
+      background: #b9101a !important;
+      box-shadow: 0 4px 14px rgba(185, 16, 26, 0.45) !important;
     #exampleModalScrollable .model-morethis .model-col {
       border: none !important;
       padding: 10px 8px !important;
