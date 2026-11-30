@@ -5501,6 +5501,9 @@
       if (e.target.closest('.btn-payer-back')) {
         document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
         syncModalPlayButtonState('closed');
+        if (window.NetMirrorNative && typeof window.NetMirrorNative.exitVideoPlayer === 'function') {
+          try { window.NetMirrorNative.exitVideoPlayer(); } catch (err) {}
+        }
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
           bottomNav.style.removeProperty('display');
@@ -5514,6 +5517,8 @@
         }
       }
     }, true);
+
+    window.addEventListener('resize', function () {
   }
 
   // ==========================================
