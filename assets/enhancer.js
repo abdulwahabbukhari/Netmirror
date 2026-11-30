@@ -2119,6 +2119,12 @@
       max-height: calc(100% - 56px) !important;
       margin: 0 !important;
     }
+
+    /* Expand / Compress button synced to actual viewport orientation */
+    body.nm-player-portrait #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-on {
+      display: inline-block !important;
+    }
+    body.nm-player-portrait #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-off {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
