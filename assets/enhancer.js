@@ -2404,6 +2404,12 @@
 
     /* Transparent Blur Seasons Popup */
     #nm-season-popup {
+      position: fixed;
+      inset: 0;
+      z-index: 1000060;
+      display: none;
+      align-items: center;
+      justify-content: center;
     }
 
     /* Branded Toast */
