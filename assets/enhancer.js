@@ -2326,6 +2326,12 @@
       -webkit-overflow-scrolling: touch !important;
       opacity: 0 !important;
       visibility: hidden !important;
+      pointer-events: none !important;
+      transform: translate3d(-26px, 0, 0) !important;
+      will-change: transform, opacity !important;
+      transition:
+        transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 210ms cubic-bezier(0.22, 1, 0.36, 1),
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
