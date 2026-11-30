@@ -2582,6 +2582,12 @@
       flex: 1;
       padding: 14px;
       display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .nm-preview-n {
+      font-size: 46px;
     }
 
     /* Branded Toast */
