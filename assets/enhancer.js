@@ -4536,6 +4536,12 @@
     }
   }
 
+  let _activeSeasonSelect = null;
+  function ensureSeasonPopupDOM() {
+    let pop = document.getElementById('nm-season-popup');
+    if (pop) return pop;
+    pop = document.createElement('div');
+    pop.id = 'nm-season-popup';
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
