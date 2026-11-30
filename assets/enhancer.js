@@ -105,6 +105,12 @@
   function getTransparencyPct() {
     const raw = parseInt(localStorage.getItem('nm_transparency_pct') || '', 10);
     if (!Number.isFinite(raw)) {
+      localStorage.setItem('nm_transparency_pct', String(DEFAULT_TRANSPARENCY_PCT));
+      return DEFAULT_TRANSPARENCY_PCT;
+    }
+    return Math.max(0, Math.min(100, raw));
+  }
+
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
