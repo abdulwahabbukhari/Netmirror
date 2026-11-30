@@ -74,3 +74,21 @@
     new-instance v3, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$1;
 
     invoke-virtual {v0}, Landroid/app/Activity;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v3, v2, v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$1;-><init>(Landroid/content/Context;Landroid/app/Activity;)V
+
+    sput-object v3, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sListener:Landroid/view/OrientationEventListener;
+
+    :cond_3
+    sget-object v2, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sListener:Landroid/view/OrientationEventListener;
+
+    invoke-virtual {v2}, Landroid/view/OrientationEventListener;->enable()V
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_4
+
+    const/4 v1, 0x6
+
