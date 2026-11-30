@@ -3096,9 +3096,13 @@
           NMLibrary.removeSaved(it.id);
           showToast('Removed from Saved');
           renderSavedGrid(window.__NM_SAVED_TAB__ || 'series');
-          syncModalMyListState();
-        });
-      }
+        } else {
+          NMLibrary.unlike(it.id);
+          showToast('Removed from Likes');
+          renderLikesGrid(window.__NM_LIKES_TAB__ || 'series');
+        }
+        syncModalMyListState();
+      });
       card.addEventListener('click', function () {
         openItemFromLibrary(it);
       });
@@ -3119,7 +3123,7 @@
       'nm-likes-grid',
       list,
       'No Liked ' + (tab === 'series' ? 'Series' : 'Movies') + ' Yet',
-      'Likes system is currently under development and will be connected in the next update.',
+      'Tap "Like" inside any movie or series to add it here.',
       false
     );
   }
