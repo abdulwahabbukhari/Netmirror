@@ -5446,6 +5446,12 @@
           setTimeout(function () { syncJwSettingsTabIndicator(true); }, 24);
         });
       }
+
+      // Intercept JW Player bottom-right Expand/Compress icon for smooth Portrait <-> Landscape toggle
+      if (e.target.closest('#player .jw-icon-fullscreen')) {
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
