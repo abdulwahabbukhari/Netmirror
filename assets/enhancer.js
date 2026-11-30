@@ -117,6 +117,12 @@
       : getTransparencyPct();
     const root = document.documentElement;
     if (root) {
+      const alpha = (0.96 - (val / 100) * 0.92).toFixed(3);
+      const topAlpha = (0.92 - (val / 100) * 0.86).toFixed(3);
+      root.style.setProperty('--nm-glass-alpha', alpha);
+      root.style.setProperty('--nm-glass-top-alpha', topAlpha);
+    }
+    return val;
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
