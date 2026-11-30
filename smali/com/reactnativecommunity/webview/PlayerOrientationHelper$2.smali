@@ -36,3 +36,21 @@
     return-void
 .end method
 
+
+# virtual methods
+.method public run()V
+    .locals 4
+
+    :try_start_0
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;->val$activity:Landroid/app/Activity;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget v1, p0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;->val$mode:I
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_2
