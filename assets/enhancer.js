@@ -4477,10 +4477,16 @@
       if (animateTarget === 'save') triggerPopAnim(saveBtn);
     }
 
-    if (iconSpan) {
-      iconSpan.innerHTML = saved
-        ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
-        : '<img class="svg-icon" src="/mobile/img/plus2222.svg">';
+    // 1: Like / Liked (heart)
+    const likeBtn = btns[1];
+    if (likeBtn) {
+      likeBtn.classList.add('nm-btn-like');
+      const liked = id ? NMLibrary.isLiked(id) : false;
+      likeBtn.classList.toggle('nm-liked-on', liked);
+      const likeIconSpan = likeBtn.querySelector('span.btn:first-child');
+      if (likeIconSpan) likeIconSpan.innerHTML = ICONS.heart;
+      setActionButtonLabel(likeBtn, liked ? 'Liked' : 'Like');
+      if (animateTarget === 'like') triggerPopAnim(likeBtn);
     }
 
     // Inject N SERIES / N MOVIE badge if empty
