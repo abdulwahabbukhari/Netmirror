@@ -2508,6 +2508,14 @@
       content: "\\25B6";
       margin-right: 11px;
       font-size: 11px;
+      color: #46d369;
+    }
+
+    /* System Intensity Slider & Live Media Preview Box */
+    .nm-intensity-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
     /* Branded Toast */
