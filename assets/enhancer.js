@@ -2169,6 +2169,12 @@
       }
       #player .jw-flag-user-inactive.jw-state-playing .btn-payer-back,
       #player .jw-flag-user-inactive.jw-state-buffering .btn-payer-back,
+      #player .jw-flag-controls-hidden .btn-payer-back,
+      #player:has(#jw-jw-settings-menu[aria-expanded="true"]) .btn-payer-back {
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+      }
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
