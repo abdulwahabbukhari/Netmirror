@@ -1846,6 +1846,15 @@
     #exampleModalScrollable .model-rating-box .btn-main .btn:first-child {
       display: inline-flex !important;
       align-items: center !important;
+      justify-content: center !important;
+      transition: transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    }
+    #exampleModalScrollable .model-rating-box .btn-main svg {
+      transition: fill 280ms cubic-bezier(0.22, 1, 0.36, 1), stroke 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    }
+    @keyframes nm-pop-fill {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.32); }
     #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on {
       color: #34d399 !important;
     }
