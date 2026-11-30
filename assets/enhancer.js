@@ -2632,6 +2632,12 @@
       padding: 2px 6px;
       border-radius: 4px;
       border: 1px solid #e0525c;
+      color: #f48181;
+      font-size: 10px;
+    }
+    .nm-preview-row {
+      padding: 9px 12px;
+      font-size: 12.5px;
     }
 
     /* Branded Toast */
