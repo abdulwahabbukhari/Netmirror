@@ -278,6 +278,12 @@
       let liked = false;
       if (idx !== -1) {
         list.splice(idx, 1);
+        liked = false;
+      } else {
+        norm.ts = Date.now();
+        list.unshift(norm);
+        liked = true;
+      }
     like: function (item) {
       const norm = normalizeItem(item);
       if (!norm) return [];
