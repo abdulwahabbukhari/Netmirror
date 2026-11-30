@@ -4875,9 +4875,11 @@
     window.__NM_SITE_HOOKED__ = true;
 
     enhanceModalUI();
+    neutralizeLegacyRotation();
 
-    // Wrap set_model_post & clear_model_post once available
+    // Wrap set_model_post & playerstart once available
     function wrapSiteFns() {
+      neutralizeLegacyRotation();
       if (typeof window.set_model_post === 'function' && !window.set_model_post._nmWrapped) {
         const origSet = window.set_model_post;
         const wrappedSet = function () {
