@@ -129,15 +129,16 @@
     return-void
 .end method
 
-.method public getAppVersion()Ljava/lang/String;
+.method public exitVideoPlayer()V
     .locals 1
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
-    .line 33
-    const-string v0, "3.5.0"
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
 
-    return-object v0
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->exitPlayer(Landroid/app/Activity;)V
+
+    return-void
 .end method
 
 .method public getApkSizeMb()Ljava/lang/String;
@@ -210,18 +211,13 @@
     return-object v0
 .end method
 
-.method public shareText(Ljava/lang/String;)V
-    .locals 2
+.method public getAppVersion()Ljava/lang/String;
+    .locals 1
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
-
-    if-eqz v0, :cond_1
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
+    .line 33
+    const-string v0, "3.5.5"
 
     :cond_0
     new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$5;
