@@ -2290,6 +2290,12 @@
       z-index: 0 !important;
       opacity: 0;
       will-change: transform, width !important;
+      transition: transform 290ms cubic-bezier(0.16, 1, 0.3, 1), width 290ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease !important;
+    }
+    #player .nm-jw-tab-indicator::after {
+      content: "";
+      position: absolute;
+      left: 3px;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
