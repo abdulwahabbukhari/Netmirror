@@ -3719,6 +3719,12 @@
     `;
     document.body.appendChild(advSub);
 
+    // Subpage 8A: Screen Refresh Rate
+    const hzSub = document.createElement('div');
+    hzSub.id = 'nm-sub-refresh-rate';
+    hzSub.className = 'nm-subpage';
+    hzSub.innerHTML = `
+      <div class="nm-sub-header">
         </div>
       </div>
       <div class="nm-content">
