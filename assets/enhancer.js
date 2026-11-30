@@ -4028,6 +4028,12 @@
     });
     document.getElementById('nm-btn-sys-intensity').addEventListener('click', function () {
       syncIntensityUI();
+      openSubpage('nm-sub-system-intensity');
+    });
+    document.getElementById('nm-btn-beta-testing').addEventListener('click', function () {
+      syncBetaUI();
+      openSubpage('nm-sub-beta');
+    });
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
