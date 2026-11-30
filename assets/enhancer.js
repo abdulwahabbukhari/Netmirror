@@ -266,6 +266,12 @@
       }
       return list;
     },
+    isLiked: function (id) {
+      const sid = String(id || '');
+      return safeParseJson('nm_likes', []).some(function (x) { return x && String(x.id) === sid; });
+    },
+    toggleLike: function (item) {
+      const norm = normalizeItem(item);
     like: function (item) {
       const norm = normalizeItem(item);
       if (!norm) return [];
