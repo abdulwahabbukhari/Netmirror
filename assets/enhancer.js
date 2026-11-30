@@ -4681,6 +4681,12 @@
     if (!modal || modal._nmEnhanced) return;
     modal._nmEnhanced = true;
 
+    const modalPlayBtn = modal.querySelector('.model-btn-play');
+    if (modalPlayBtn && !modalPlayBtn._nmPlayHooked) {
+      modalPlayBtn._nmPlayHooked = true;
+      modalPlayBtn.addEventListener('click', function (e) {
+        const playerEl = document.getElementById('player');
+
     const header = modal.querySelector('.modal-header');
     if (header && !header.querySelector('.nm-modal-back')) {
       const backBtn = document.createElement('button');
