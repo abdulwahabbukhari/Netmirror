@@ -4818,6 +4818,12 @@
       if (typeof window[fn] !== 'function' || !window[fn]._nmNoop) {
         window[fn] = noop;
       }
+    });
+    if (window.ReactNativeWebView && typeof window.ReactNativeWebView.postMessage === 'function' && !window.ReactNativeWebView.postMessage._nmWrapped) {
+      const origPost = window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView);
+      const wrappedPost = function (msg) {
+        if (msg === 'rotate_landscape' || msg === 'rotate_portrait') return;
+        return origPost(msg);
     }
   }
 
