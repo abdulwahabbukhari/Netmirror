@@ -2576,6 +2576,12 @@
         radial-gradient(circle at 60% 82%, rgba(168, 85, 247, 0.45) 0%, transparent 55%),
         linear-gradient(135deg, #16181f 0%, #090a0f 100%);
       display: flex;
+      align-items: stretch;
+    }
+    .nm-preview-scene {
+      flex: 1;
+      padding: 14px;
+      display: flex;
     }
 
     /* Branded Toast */
