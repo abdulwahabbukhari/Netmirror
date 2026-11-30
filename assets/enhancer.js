@@ -2282,6 +2282,14 @@
     #player .nm-jw-tab-indicator {
       position: absolute !important;
       left: 0 !important;
+      top: 50% !important;
+      border-radius: 6px !important;
+      border: 1.5px solid #e0525c !important;
+      background: rgba(224, 82, 92, 0.14) !important;
+      pointer-events: none !important;
+      z-index: 0 !important;
+      opacity: 0;
+      will-change: transform, width !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
