@@ -4102,6 +4102,12 @@
         localStorage.setItem('nm_transparency_pct', String(applied));
         if (transBadge) transBadge.textContent = applied + '%';
       });
+    }
+    if (transResetBtn) {
+      transResetBtn.addEventListener('click', function () {
+        localStorage.setItem('nm_transparency_pct', String(DEFAULT_TRANSPARENCY_PCT));
+        syncIntensityUI();
+        showToast('Transparency reset to default (' + DEFAULT_TRANSPARENCY_PCT + '%)');
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
