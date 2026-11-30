@@ -101,6 +101,15 @@
 | **Ad-Free & Privacy** | Automated verification bypass; 0 location tracking, 0 audio capture, 0 screen projection |
 | **Official Downloads** | [GitHub Releases](https://github.com/smartworldarafath/Netmirror/releases) &amp; In-App Semver Updater |
 
+## 🚀 What's New in v3.5.5 (Beta 2)
+
+### 1. 🎬 Details Modal, Seasons Popup & Animated Actions
+* **Smooth Sliding Tab Pill:** Animated crimson selection pill gliding seamlessly between `Episodes`, `More Like This`, and `More Details`.
+* **Animated Like & Save:** Renamed `Rate` to **Like** (heart icon) and `My List` to **Save** (bookmark icon); tapping smoothly animates crimson fills (`Liked` / `Saved`) and syncs directly with Settings Library.
+* **Transparent-Blur Seasons Popup:** Frosted transparent blur seasons switcher synced to System Intensity controls.
+
+### 2. 📱 Portrait-First Video Player & 120Hz Motion
+* **Portrait-Default Playback:** Videos now open inline inside the portrait thumbnail area without jarring forced landscape; play button dynamically reflects `Pause` / `Resume` while active.
 ## 🚀 What's New in v3.5.0 (Beta 1)
 
 ### 1. 🎨 Complete Settings, App Info & App Updates Redesign
