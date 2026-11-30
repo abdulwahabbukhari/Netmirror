@@ -2522,6 +2522,12 @@
     .nm-blur-badge {
       display: inline-flex;
       align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--nm-pill-bg);
+      border: 1px solid var(--nm-pill-border);
     }
 
     /* Branded Toast */
