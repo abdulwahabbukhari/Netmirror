@@ -2416,6 +2416,12 @@
       display: flex;
     }
     #nm-season-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.42);
+      opacity: 0;
+      transition: opacity 240ms ease;
+    }
     }
 
     /* Branded Toast */
