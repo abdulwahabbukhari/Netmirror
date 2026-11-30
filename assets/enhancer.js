@@ -4986,6 +4986,12 @@
       }
       if (!postEl) return;
       const postId = postEl.getAttribute('data-post');
+      if (!postId || typeof window.set_model_post !== 'function') return;
+      const modal = document.getElementById('exampleModalScrollable');
+      if (!modal || !modal.classList.contains('show') || modal.getAttribute('data-post') !== postId) {
+        window.set_model_post(postId);
+      }
+    });
 
     // Capture spotlight My List button as well
     document.addEventListener('click', function (e) {
