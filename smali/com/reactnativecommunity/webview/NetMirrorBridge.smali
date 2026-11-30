@@ -494,6 +494,16 @@
     if-ne v1, v2, :cond_1
 
     const/4 v0, 0x1
+
+    :cond_1
+    return v0
+
+    :catchall_0
+    move-exception v1
+
+    return v0
+.end method
+
 .method public setRefreshRate(I)Z
     .locals 9
     .annotation runtime Landroid/webkit/JavascriptInterface;
@@ -680,6 +690,8 @@
     return v1
 .end method
 
+.method public shareText(Ljava/lang/String;)V
+    .locals 2
 .method public showToast(Ljava/lang/String;)V
     .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
