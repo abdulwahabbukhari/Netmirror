@@ -2175,6 +2175,8 @@
         visibility: hidden !important;
         pointer-events: none !important;
       }
+    }
+
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
@@ -2185,6 +2187,9 @@
       color: #00b600 !important;
     }
 
+    #player, #player #jw, #player .jwplayer {
+      overflow: hidden !important;
+    }
     #player #jw-jw-settings-menu.jw-settings-menu {
       background: rgba(24, 24, 28, 0.56) !important;
       backdrop-filter: blur(26px) saturate(140%) !important;
