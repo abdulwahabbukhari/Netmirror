@@ -4922,6 +4922,12 @@
           const res = origSuggest.apply(this, arguments);
           requestAnimationFrame(function () {
             setTimeout(function () {
+              const p = document.getElementById('player');
+              if (!p || p.classList.contains('hide')) {
+                const playBtn = document.querySelector('#exampleModalScrollable .model-btn-play');
+                const lbl = playBtn && playBtn.querySelector('.btn-main-play');
+                if (playBtn && lbl && lbl.textContent.trim() !== 'Pause') {
+                  playBtn.dataset.origLabel = lbl.textContent.trim() || 'Play';
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
