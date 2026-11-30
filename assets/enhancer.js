@@ -4776,6 +4776,12 @@
 
     // Sliding selection pill on Episodes / More Like This / More Details
     const tabsRow = modal.querySelector('.model-morethis .model-row');
+    if (tabsRow && !tabsRow._nmTabHooked) {
+      tabsRow._nmTabHooked = true;
+      tabsRow.addEventListener('click', function (e) {
+        const tab = e.target.closest('.model-ep, .model-mlt, .model-md');
+        if (!tab) return;
+        requestAnimationFrame(function () {
     }
   }
 
