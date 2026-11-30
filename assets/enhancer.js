@@ -2107,6 +2107,12 @@
     #player .rotate .jw-time-tip,
     #player .rotate .jw-button-container .jw-icon {
       transform: none !important;
+    }
+    #player .jw-orientation-portrait video,
+    #player .rotate video,
+    #player .rotate iframe {
+      width: 100% !important;
+      height: 100% !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
