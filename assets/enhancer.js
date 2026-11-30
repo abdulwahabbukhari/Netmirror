@@ -2516,6 +2516,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .nm-blur-badge {
+      display: inline-flex;
+      align-items: center;
     }
 
     /* Branded Toast */
