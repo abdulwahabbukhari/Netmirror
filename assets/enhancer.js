@@ -4096,6 +4096,12 @@
       });
     }
     if (transSlider) {
+      transSlider.addEventListener('input', function () {
+        const pct = parseInt(transSlider.value, 10);
+        const applied = applyTransparencyIntensity(pct);
+        localStorage.setItem('nm_transparency_pct', String(applied));
+        if (transBadge) transBadge.textContent = applied + '%';
+      });
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
