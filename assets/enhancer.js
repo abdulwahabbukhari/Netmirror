@@ -5415,6 +5415,12 @@
     const left = active.offsetLeft;
     const width = active.offsetWidth;
     const height = active.offsetHeight;
+    if (instant) {
+      ind.style.transition = 'none';
+      ind.style.width = width + 'px';
+      ind.style.height = height + 'px';
+      ind.style.transform = 'translate3d(' + left + 'px, -50%, 0)';
+      ind.style.opacity = '1';
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
