@@ -4980,6 +4980,12 @@
       if (!postEl) {
         const infoBtn = e.target.closest('.recent-info');
         if (infoBtn) {
+          const row = infoBtn.closest('.recentwatch');
+          postEl = row ? row.querySelector('.post-data') : null;
+        }
+      }
+      if (!postEl) return;
+      const postId = postEl.getAttribute('data-post');
 
     // Capture spotlight My List button as well
     document.addEventListener('click', function (e) {
