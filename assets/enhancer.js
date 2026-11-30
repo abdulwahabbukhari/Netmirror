@@ -5482,6 +5482,11 @@
       if (e.target.closest('.model-btn-play2, .btn-play2, .playerstart, .model-btn-play, .ep-img')) {
         const pEl = document.getElementById('player');
         const alreadyActive = pEl && !pEl.classList.contains('hide');
+        if (alreadyActive && e.target.closest('.model-btn-play')) return;
+        neutralizeLegacyRotation();
+        if (window.NetMirrorNative && typeof window.NetMirrorNative.enterVideoPlayer === 'function') {
+          try { window.NetMirrorNative.enterVideoPlayer(); } catch (err) {}
+        }
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
           bottomNav.style.setProperty('display', 'none', 'important');
