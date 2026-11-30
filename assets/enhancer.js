@@ -2490,6 +2490,12 @@
       border: none;
       border-left: 3px solid transparent;
       text-align: left;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      transition: background 150ms ease;
+    }
+    .nm-season-opt:active {
     }
 
     /* Branded Toast */
