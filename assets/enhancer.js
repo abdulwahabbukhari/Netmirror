@@ -2113,6 +2113,12 @@
     #player .rotate iframe {
       width: 100% !important;
       height: 100% !important;
+      margin: 0 !important;
+    }
+    #player .jw-flag-small-player .jw-settings-menu {
+      max-height: calc(100% - 56px) !important;
+      margin: 0 !important;
+    }
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
