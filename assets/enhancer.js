@@ -1855,7 +1855,15 @@
     @keyframes nm-pop-fill {
       0% { transform: scale(1); }
       40% { transform: scale(1.32); }
-    #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on {
+      70% { transform: scale(0.92); }
+      100% { transform: scale(1); }
+    }
+    .nm-pop-anim {
+      animation: nm-pop-fill 380ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on,
+    #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on {
+      color: #ff2a36 !important;
       color: #34d399 !important;
     }
 
