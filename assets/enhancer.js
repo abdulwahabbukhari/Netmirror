@@ -2594,6 +2594,12 @@
       line-height: 1;
       text-shadow: 0 4px 18px rgba(229, 9, 20, 0.65);
     }
+    .nm-preview-bar {
+      width: 85%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.25);
+      overflow: hidden;
     }
 
     /* Branded Toast */
