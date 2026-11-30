@@ -19,6 +19,9 @@
 - **Privacy & Security:** Automated startup ad bypass, 0 media projection, 0 background audio capture, 0 location tracking
 - **In-App Updates:** Integrated GitHub Releases semver updater
 
+## Latest Release (v3.5.5 Beta 2)
+- Smooth sliding tabs, animated Love Like/Liked & Bookmark Save/Saved actions, transparent-blur Seasons popup, Beta Testing, Screen Refresh Rate & System Intensity (Blur + Transparency live preview), portrait-default player with auto-sensor & expand-compress toggle, and 120Hz player drawer transitions.
+
 ## Key Features
 1. **Automated Ad-Free Experience:** Eliminates intrusive redirects and startup verification interruptions without manual browser hops.
 2. **120Hz & Dynamic VRR Engine:** Native touch-boost controller in `UIEnhancer.smali` and `NetMirrorBridge.smali` that scales display refresh rate during interaction and conserves battery when idle.
