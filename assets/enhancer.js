@@ -2546,6 +2546,12 @@
     .nm-range-input {
       -webkit-appearance: none;
       appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--nm-switch-off);
+      outline: none;
+      margin: 6px 0 18px 0;
     }
 
     /* Branded Toast */
