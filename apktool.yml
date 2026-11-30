@@ -1,5 +1,5 @@
 version: 3.0.3
-apkFileName: NetMirror.apk
+apkFileName: NetMirror_v3.5.5.apk
 usesFramework:
   ids:
   - 1
