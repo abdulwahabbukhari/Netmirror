@@ -2466,6 +2466,12 @@
     .nm-season-close {
       width: 32px;
       height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 16px;
+      display: flex;
     }
 
     /* Branded Toast */
