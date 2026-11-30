@@ -4578,6 +4578,12 @@
   function openSeasonPopup(selectEl) {
     if (!selectEl) return;
     const options = Array.from(selectEl.options || []);
+    if (!options.length) return;
+    applyBlurIntensity(getBlurIntensityPx());
+    applyTransparencyIntensity(getTransparencyPct());
+    const pop = ensureSeasonPopupDOM();
+    const list = pop.querySelector('#nm-season-list');
+    _activeSeasonSelect = selectEl;
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
