@@ -16,3 +16,23 @@
     name = null
 .end annotation
 
+
+# instance fields
+.field final synthetic val$activity:Landroid/app/Activity;
+
+.field final synthetic val$mode:I
+
+
+# direct methods
+.method constructor <init>(Landroid/app/Activity;I)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;->val$activity:Landroid/app/Activity;
+
+    iput p2, p0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;->val$mode:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
