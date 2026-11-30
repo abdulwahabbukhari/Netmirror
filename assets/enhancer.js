@@ -1864,10 +1864,15 @@
     #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on,
     #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on {
       color: #ff2a36 !important;
-      color: #34d399 !important;
+      font-weight: 700 !important;
+    }
+    #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on svg path,
+    #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on svg path {
+      fill: #ff2430 !important;
+      stroke: #ff2430 !important;
     }
 
-    /* Capsule Tab Bar in Modal */
+    /* Capsule Tab Bar in Modal with Smooth Sliding Red Indicator */
     #exampleModalScrollable .model-morethis .model-row {
       display: flex !important;
       align-items: center !important;
