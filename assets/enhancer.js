@@ -2528,6 +2528,12 @@
       font-weight: 700;
       background: var(--nm-pill-bg);
       border: 1px solid var(--nm-pill-border);
+      color: var(--nm-text);
+    }
+    .nm-reset-btn {
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(229, 9, 20, 0.4);
     }
 
     /* Branded Toast */
