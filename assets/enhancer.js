@@ -2638,6 +2638,12 @@
     .nm-preview-row {
       padding: 9px 12px;
       font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+    .nm-preview-row.active {
+      background: rgba(255, 255, 255, 0.11);
+      border-left: 3px solid #e50914;
+      color: #46d369;
     }
 
     /* Branded Toast */
