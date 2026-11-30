@@ -4686,6 +4686,14 @@
       modalPlayBtn._nmPlayHooked = true;
       modalPlayBtn.addEventListener('click', function (e) {
         const playerEl = document.getElementById('player');
+        const active = playerEl && !playerEl.classList.contains('hide');
+        if (!active || typeof window.jwplayer !== 'function') return;
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        try {
+          const pl = window.jwplayer('jw');
+          const st = (pl && typeof pl.getState === 'function') ? pl.getState() : '';
 
     const header = modal.querySelector('.modal-header');
     if (header && !header.querySelector('.nm-modal-back')) {
