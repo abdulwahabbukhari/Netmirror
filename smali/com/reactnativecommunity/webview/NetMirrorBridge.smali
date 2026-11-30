@@ -480,6 +480,20 @@
     move-result-object v1
 
     check-cast v1, Landroid/app/UiModeManager;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/app/UiModeManager;->getNightMode()I
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_1
+
+    const/4 v0, 0x1
 .method public setRefreshRate(I)Z
     .locals 9
     .annotation runtime Landroid/webkit/JavascriptInterface;
