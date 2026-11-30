@@ -456,6 +456,18 @@
 
     move-result-object v1
 
+    iget v1, v1, Landroid/content/res/Configuration;->uiMode:I
+
+    and-int/lit8 v1, v1, 0x30
+
+    const/16 v2, 0x20
+
+    if-ne v1, v2, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
 .method public setRefreshRate(I)Z
     .locals 9
     .annotation runtime Landroid/webkit/JavascriptInterface;
