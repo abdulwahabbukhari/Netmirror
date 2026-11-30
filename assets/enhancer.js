@@ -3702,6 +3702,12 @@
             <div class="nm-chevron">${ICONS.chevRight}</div>
           </div>
         </div>
+
+        <div class="nm-section-title">Visual Effects</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-btn-sys-intensity">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #ec4899, #8b5cf6);">${ICONS.blur}</div>
+        </div>
       </div>
       <div class="nm-content">
         <div class="nm-section-title">Display Refresh Rate</div>
