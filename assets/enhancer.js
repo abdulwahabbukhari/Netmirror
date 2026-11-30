@@ -3770,6 +3770,15 @@
     document.body.appendChild(hzSub);
 
     // Subpage 8B: System Intensity (Blur + Transparency Sliders + Shared Live Media Window Preview + Liquid Glass)
+    const intensitySub = document.createElement('div');
+    intensitySub.id = 'nm-sub-system-intensity';
+    intensitySub.className = 'nm-subpage';
+    intensitySub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">System Intensity</div>
+        </div>
     document.body.appendChild(advSub);
 
     // ==========================================
