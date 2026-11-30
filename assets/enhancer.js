@@ -4467,10 +4467,16 @@
     const btns = modal.querySelectorAll('.model-rating-box .btn-main');
 
     // 0: Save / Saved
-    if (!btn) return;
-    const saved = id ? NMLibrary.isSaved(id) : false;
-    btn.classList.toggle('nm-saved-on', saved);
-    const iconSpan = btn.querySelector('span.btn:first-child');
+    const saveBtn = btns[0] || modal.querySelector('.btn-mylist2');
+    if (saveBtn) {
+      const saved = id ? NMLibrary.isSaved(id) : false;
+      saveBtn.classList.toggle('nm-saved-on', saved);
+      const iconSpan = saveBtn.querySelector('span.btn:first-child');
+      if (iconSpan) iconSpan.innerHTML = ICONS.bookmark;
+      setActionButtonLabel(saveBtn, saved ? 'Saved' : 'Save');
+      if (animateTarget === 'save') triggerPopAnim(saveBtn);
+    }
+
     if (iconSpan) {
       iconSpan.innerHTML = saved
         ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
