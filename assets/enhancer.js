@@ -4934,6 +4934,13 @@
               syncModalMyListState();
               syncModalTabPill(true);
             }, 30);
+          });
+          return res;
+        };
+        wrappedSuggest._nmWrapped = true;
+        window.suggest_data = wrappedSuggest;
+      }
+
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
