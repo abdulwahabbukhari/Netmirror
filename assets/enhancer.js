@@ -3806,6 +3806,15 @@
             <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
               <span class="nm-blur-badge" id="nm-trans-val-badge">54%</span>
               <button type="button" class="nm-reset-btn" id="nm-trans-reset-btn">Reset</button>
+            </div>
+          </div>
+
+          <input type="range" class="nm-range-input" id="nm-trans-slider" min="0" max="100" step="1" value="${getTransparencyPct()}">
+
+          <div class="nm-blur-preview-box" id="nm-blur-preview-box">
+            <div class="nm-preview-scene">
+              <div style="font-size:11px;font-weight:700;letter-spacing:1.2px;color:rgba(255,255,255,0.72);">LIVE PREVIEW</div>
+              <div class="nm-preview-n">N</div>
     document.body.appendChild(advSub);
 
     // ==========================================
