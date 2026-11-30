@@ -106,3 +106,31 @@
 
     const/4 v1, 0x2
 
+    goto :goto_1
+
+    :cond_5
+    :goto_0
+    const/4 v1, 0x1
+
+    :goto_1
+    sget v3, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sLastSensorZone:I
+
+    if-ne v1, v3, :cond_6
+
+    return-void
+
+    :cond_6
+    sput v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sLastSensorZone:I
+
+    const/4 v3, 0x2
+
+    if-ne v1, v3, :cond_7
+
+    sget-boolean v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    if-nez v1, :cond_8
+
+    sput-boolean v2, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    const/4 v1, 0x6
+
