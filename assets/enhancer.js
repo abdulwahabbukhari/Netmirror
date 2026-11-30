@@ -4108,6 +4108,12 @@
         localStorage.setItem('nm_transparency_pct', String(DEFAULT_TRANSPARENCY_PCT));
         syncIntensityUI();
         showToast('Transparency reset to default (' + DEFAULT_TRANSPARENCY_PCT + '%)');
+      });
+    }
+    function handleLiquidGlassAttempt(e) {
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
