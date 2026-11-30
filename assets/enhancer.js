@@ -4658,6 +4658,12 @@
     if (!st && typeof window.jwplayer === 'function') {
       try {
         const pl = window.jwplayer('jw');
+        if (pl && typeof pl.getState === 'function') st = pl.getState();
+      } catch (err) {}
+    }
+    if (!st) st = 'playing';
+
+    if (st === 'playing' || st === 'buffering') {
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
