@@ -2454,6 +2454,12 @@
       height: 50px;
       padding: 0 14px 0 18px;
       display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nm-season-top-title {
+      font-size: 15px;
+      font-weight: 700;
     }
 
     /* Branded Toast */
