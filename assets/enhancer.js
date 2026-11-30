@@ -4664,6 +4664,12 @@
     if (!st) st = 'playing';
 
     if (st === 'playing' || st === 'buffering') {
+      if (dynIcon) {
+        dynIcon.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1.3"/><rect x="14" y="4" width="4" height="16" rx="1.3"/></svg>';
+      }
+      if (labelSpan) labelSpan.textContent = 'Pause';
+    } else {
+      if (dynIcon) {
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
