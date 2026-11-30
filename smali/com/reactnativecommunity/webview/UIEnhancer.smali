@@ -492,24 +492,6 @@
 
     .line 42
     :goto_0
-    return-void
-.end method
-
-.method public static attachBridge(Landroid/webkit/WebView;)V
-    .locals 3
-
-    if-nez p0, :cond_0
-
-    return-void
-
-    :cond_0
-    :try_start_0
-    invoke-virtual {p0}, Landroid/webkit/WebView;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    instance-of v1, v0, Landroid/app/Activity;
-
     if-eqz v1, :cond_1
 
     check-cast v0, Landroid/app/Activity;
