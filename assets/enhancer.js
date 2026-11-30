@@ -4410,7 +4410,7 @@
   }
 
   // ==========================================
-  // 9. DETAILS MODAL REDESIGN & MY LIST / SHARE / HISTORY HOOKS
+  // 9. DETAILS MODAL REDESIGN, LIKES/SAVE, SLIDING TABS & SEASONS POPUP
   // ==========================================
   function getModalCurrentItem() {
     const modal = document.getElementById('exampleModalScrollable');
@@ -4429,6 +4429,12 @@
     };
   }
 
+  function setActionButtonLabel(btn, text) {
+    if (!btn) return;
+    const secondSpan = btn.querySelector('span.btn:nth-child(2)');
+    if (secondSpan) {
+      secondSpan.textContent = text;
+      return;
   function syncModalMyListState() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal) return;
