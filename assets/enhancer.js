@@ -4885,15 +4885,19 @@
         const wrappedSet = function () {
           enhanceModalUI();
           const res = origSet.apply(this, arguments);
-          setTimeout(syncModalMyListState, 250);
-          setTimeout(syncModalMyListState, 1200);
-          setTimeout(syncModalMyListState, 2400);
+          setTimeout(function () { syncModalMyListState(); syncModalTabPill(true); }, 180);
+          setTimeout(function () { syncModalMyListState(); syncModalTabPill(true); }, 650);
+          setTimeout(function () { syncModalMyListState(); syncModalTabPill(true); }, 1600);
           return res;
         };
         wrappedSet._nmWrapped = true;
         window.set_model_post = wrappedSet;
       }
 
+      if (typeof window.clear_model_post === 'function' && !window.clear_model_post._nmWrapped) {
+        const origClear = window.clear_model_post;
+        const wrappedClear = function () {
+          const p = document.getElementById('player');
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
