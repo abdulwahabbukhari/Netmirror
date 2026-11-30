@@ -2472,6 +2472,12 @@
       color: #ffffff;
       font-size: 16px;
       display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .nm-season-list {
+      overflow-y: auto;
     }
 
     /* Branded Toast */
