@@ -4504,6 +4504,14 @@
     const row = modal.querySelector('.model-morethis .model-row');
     if (!row) return;
     let pill = row.querySelector('.nm-modal-tab-pill');
+    if (!pill) {
+      pill = document.createElement('div');
+      pill.className = 'nm-modal-tab-pill';
+      row.insertBefore(pill, row.firstChild);
+    }
+    const tabs = Array.from(row.querySelectorAll('.model-ep, .model-mlt, .model-md')).filter(function (el) {
+      return el.offsetWidth > 0;
+    });
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
