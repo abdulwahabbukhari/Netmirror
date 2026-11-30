@@ -2131,6 +2131,14 @@
       display: none !important;
     }
     body.nm-player-landscape #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-off {
+      display: inline-block !important;
+    }
+
+    /* Top-right Close Cross Icon: ONLY shown in Landscape & auto-hides with controls */
+    #player .btn-payer-back {
+      position: fixed !important;
+      top: 16px !important;
+      right: 16px !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
