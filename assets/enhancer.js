@@ -111,6 +111,12 @@
     return Math.max(0, Math.min(100, raw));
   }
 
+  function applyTransparencyIntensity(pct) {
+    const val = typeof pct === 'number' && Number.isFinite(pct)
+      ? Math.max(0, Math.min(100, Math.round(pct)))
+      : getTransparencyPct();
+    const root = document.documentElement;
+    if (root) {
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
