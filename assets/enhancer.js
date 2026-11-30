@@ -4824,6 +4824,14 @@
       const wrappedPost = function (msg) {
         if (msg === 'rotate_landscape' || msg === 'rotate_portrait') return;
         return origPost(msg);
+      };
+      wrappedPost._nmWrapped = true;
+      window.ReactNativeWebView.postMessage = wrappedPost;
+    }
+    const p = document.getElementById('player');
+    if (p) {
+      p.classList.remove('rotate');
+      p.querySelectorAll('.rotate').forEach(function (el) { el.classList.remove('rotate'); });
     }
   }
 
