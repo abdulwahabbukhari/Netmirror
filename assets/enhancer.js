@@ -4070,6 +4070,12 @@
     const transSlider = document.getElementById('nm-trans-slider');
     const transBadge = document.getElementById('nm-trans-val-badge');
     const transResetBtn = document.getElementById('nm-trans-reset-btn');
+    const liquidCb = document.getElementById('nm-liquid-glass-checkbox');
+    function syncIntensityUI() {
+      const px = applyBlurIntensity();
+      const pct = applyTransparencyIntensity();
+      if (blurSlider) blurSlider.value = String(px);
+      if (blurBadge) blurBadge.textContent = px + 'px';
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
