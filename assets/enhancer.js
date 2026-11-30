@@ -2422,6 +2422,14 @@
       opacity: 0;
       transition: opacity 240ms ease;
     }
+    #nm-season-popup.open #nm-season-backdrop {
+      opacity: 1;
+    }
+    #nm-season-sheet {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 340px;
     }
 
     /* Branded Toast */
