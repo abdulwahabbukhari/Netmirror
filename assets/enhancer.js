@@ -4114,6 +4114,12 @@
       if (e) {
         e.preventDefault();
         e.stopPropagation();
+      }
+      if (liquidCb) liquidCb.checked = false;
+      const row = document.getElementById('nm-liquid-glass-row');
+      if (row) {
+        const sw = row.querySelector('.nm-switch');
+        if (sw) {
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
