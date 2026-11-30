@@ -2095,6 +2095,12 @@
     /* Neutralize legacy home.css 90-deg CSS rotation in portrait */
     #player .jw-orientation-portrait video,
     #player .rotate video,
+    #player .rotate iframe,
+    #player .jw-orientation-portrait .jw-title,
+    #player .jw-orientation-portrait .jw-aspect,
+    #player .jw-orientation-portrait .jw-display-container,
+    #player .jw-orientation-portrait .jw-time-tip,
+    #player .jw-orientation-portrait .jw-button-container .jw-icon,
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
