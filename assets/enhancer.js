@@ -4622,6 +4622,12 @@
 
     if (!isPlayerActive) {
       if (labelSpan) {
+        if (playBtn.dataset.origLabel && playBtn.dataset.origLabel !== 'Pause') {
+          labelSpan.textContent = playBtn.dataset.origLabel;
+        } else {
+          const cur = labelSpan.textContent.trim();
+          if (cur && cur !== 'Pause') playBtn.dataset.origLabel = cur;
+        }
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
