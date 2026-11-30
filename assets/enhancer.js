@@ -4052,6 +4052,12 @@
     function setBetaEnabled(on) {
       localStorage.setItem('nm_beta_enabled', on ? '1' : '0');
       syncBetaUI();
+    }
+    document.getElementById('nm-beta-toggle-row').addEventListener('click', function (e) {
+      if (e.target.closest('.nm-switch')) return;
+      setBetaEnabled(!betaCb.checked);
+    });
+    betaCb.addEventListener('change', function (e) {
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
