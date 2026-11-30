@@ -4974,6 +4974,12 @@
     setTimeout(wrapSiteFns, 2500);
 
     // Bubble-phase delegated click handler so .post-data cards replaced via SPA navigation keep opening the Details Modal
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('.recent-delete')) return;
+      let postEl = e.target.closest('.post-data');
+      if (!postEl) {
+        const infoBtn = e.target.closest('.recent-info');
+        if (infoBtn) {
 
     // Capture spotlight My List button as well
     document.addEventListener('click', function (e) {
