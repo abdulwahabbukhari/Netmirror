@@ -2350,6 +2350,8 @@
       z-index: 2 !important;
       transition:
         transform 300ms cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 230ms cubic-bezier(0.16, 1, 0.3, 1),
+        visibility 0s linear 0s !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
@@ -2398,6 +2400,10 @@
       margin-right: 12px !important;
       font-size: 11px !important;
       color: #46d369 !important;
+    }
+
+    /* Transparent Blur Seasons Popup */
+    #nm-season-popup {
     }
 
     /* Branded Toast */
