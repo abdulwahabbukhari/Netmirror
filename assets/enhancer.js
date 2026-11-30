@@ -2644,6 +2644,12 @@
       background: rgba(255, 255, 255, 0.11);
       border-left: 3px solid #e50914;
       color: #46d369;
+      font-weight: 700;
+    }
+    @keyframes nm-shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
     }
 
     /* Branded Toast */
