@@ -4628,6 +4628,12 @@
           const cur = labelSpan.textContent.trim();
           if (cur && cur !== 'Pause') playBtn.dataset.origLabel = cur;
         }
+      }
+      const dynIcon = playBtn.querySelector('.nm-playbtn-dyn-icon');
+      if (dynIcon) dynIcon.style.display = 'none';
+      if (origImg) origImg.style.display = '';
+      return;
+    }
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
