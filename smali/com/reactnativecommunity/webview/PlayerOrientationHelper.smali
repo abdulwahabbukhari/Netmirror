@@ -54,3 +54,23 @@
 
     const/4 v1, 0x0
 
+    sput-boolean v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    sput v0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sLastSensorZone:I
+
+    new-instance v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;
+
+    invoke-direct {v1, p0, v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;-><init>(Landroid/app/Activity;I)V
+
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public static exitPlayer(Landroid/app/Activity;)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    sput-boolean v0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sPlayerActive:Z
+
