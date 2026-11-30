@@ -2448,6 +2448,12 @@
       transform: scale(1) translateY(0);
       opacity: 1;
     }
+    .nm-season-topbar {
+      background: rgba(14, 14, 18, var(--nm-glass-top-alpha, 0.44));
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      height: 50px;
+      padding: 0 14px 0 18px;
+      display: flex;
     }
 
     /* Branded Toast */
