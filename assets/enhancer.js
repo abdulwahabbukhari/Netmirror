@@ -4640,6 +4640,12 @@
       if (curTxt && curTxt !== 'Pause') {
         playBtn.dataset.origLabel = curTxt;
       } else if (!playBtn.dataset.origLabel) {
+        playBtn.dataset.origLabel = 'Play';
+      }
+    }
+
+    let dynIcon = playBtn.querySelector('.nm-playbtn-dyn-icon');
+    if (!dynIcon && labelSpan) {
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
