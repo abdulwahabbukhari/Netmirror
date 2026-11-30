@@ -4572,6 +4572,12 @@
         }
       }, 240);
     }
+    _activeSeasonSelect = null;
+  }
+
+  function openSeasonPopup(selectEl) {
+    if (!selectEl) return;
+    const options = Array.from(selectEl.options || []);
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
