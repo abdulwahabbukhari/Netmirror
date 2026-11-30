@@ -2626,6 +2626,12 @@
       padding: 0 10px;
       font-size: 11px;
       font-weight: 700;
+      color: #ffffff;
+    }
+    .nm-preview-cc-badge {
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid #e0525c;
     }
 
     /* Branded Toast */
