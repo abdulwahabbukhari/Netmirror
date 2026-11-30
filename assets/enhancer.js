@@ -2047,6 +2047,12 @@
     }
     body.nm-player-portrait.nm-player-inline #player .jw-display-icon-container {
       transform: scale(0.82) !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .player-next-btn {
+      height: 30px !important;
+      min-height: 30px !important;
+      min-width: auto !important;
+      padding: 4px 10px !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
