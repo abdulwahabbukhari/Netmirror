@@ -99,6 +99,12 @@
       root.style.setProperty('--nm-blur-px', val + 'px');
       root.style.setProperty('--nm-blur-soft-px', soft + 'px');
     }
+    return val;
+  }
+
+  function getTransparencyPct() {
+    const raw = parseInt(localStorage.getItem('nm_transparency_pct') || '', 10);
+    if (!Number.isFinite(raw)) {
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
