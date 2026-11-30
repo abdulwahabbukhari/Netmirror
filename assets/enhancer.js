@@ -5403,6 +5403,12 @@
     let ind = bar.querySelector('.nm-jw-tab-indicator');
     if (!ind) {
       ind = document.createElement('div');
+      ind.className = 'nm-jw-tab-indicator';
+      bar.insertBefore(ind, bar.firstChild);
+    }
+    bar.classList.add('nm-has-indicator');
+    const active = bar.querySelector('.jw-icon[aria-expanded="true"]:not(.jw-settings-close)');
+    if (!active || active.offsetWidth <= 0) {
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
