@@ -3139,7 +3139,7 @@
       'nm-saved-grid',
       list,
       'No Saved ' + (tab === 'series' ? 'Series' : 'Movies') + ' Yet',
-      'Tap "My List" inside any movie or series to save it here.',
+      'Tap "Save" inside any movie or series to save it here.',
       true
     );
   }
@@ -3325,6 +3325,13 @@
             <div class="nm-item-vsep"></div>
             <div class="nm-item-text">
               <div class="nm-item-title">Advanced</div>
+              <div class="nm-item-subtitle">Screen Refresh Rate &amp; System Intensity</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
+        </div>
+
+        <div class="nm-section-title" data-sec="beta">Beta Testing</div>
               <div class="nm-item-subtitle">Display refresh rate (60Hz / 90Hz / 120Hz)</div>
             </div>
             <div class="nm-chevron">${ICONS.chevRight}</div>
