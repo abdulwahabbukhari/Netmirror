@@ -3872,6 +3872,15 @@
               <input type="checkbox" id="nm-beta-checkbox">
               <span class="nm-slider"></span>
             </label>
+          </div>
+        </div>
+
+        <div id="nm-beta-features-wrap" style="display:none;">
+          <div class="nm-section-title">Beta Features</div>
+          <div class="nm-card-group" style="padding:24px 18px; text-align:center;">
+            <div style="font-size:15.5px;font-weight:700;color:var(--nm-text);margin-bottom:6px;">No Beta Features Yet</div>
+            <div class="nm-item-subtitle">Beta program is active. New experimental features will appear here in upcoming updates.</div>
+          </div>
     document.body.appendChild(advSub);
 
     // ==========================================
