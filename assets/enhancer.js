@@ -2059,6 +2059,12 @@
     body.nm-player-portrait.nm-player-inline #player .small-pnb {
       display: inline !important;
     }
+    body.nm-player-portrait.nm-player-inline #player .big-pnb {
+      display: none !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player #jw-jw-settings-menu.jw-settings-menu {
+      width: 68% !important;
+      max-width: 280px !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
