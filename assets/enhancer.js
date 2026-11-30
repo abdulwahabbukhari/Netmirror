@@ -2157,6 +2157,12 @@
         max-height: calc(100% - 56px) !important;
       }
       #player .jw-controlbar .jw-icon {
+        min-width: 32px !important;
+      }
+    }
+    @media (orientation: landscape) {
+      #player .btn-payer-back {
+        display: block !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
