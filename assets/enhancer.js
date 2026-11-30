@@ -2256,7 +2256,10 @@
       justify-content: center !important;
       border-radius: 6px !important;
       color: #ffffff !important;
-      transition: all 180ms ease !important;
+      transition: color 220ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    #player .jw-settings-topbar-buttons .jw-icon:active {
+      transform: scale(0.92) !important;
     }
     #player .jw-settings-topbar-buttons .jw-icon.jw-settings-close {
       margin-left: auto !important;
@@ -2275,6 +2278,10 @@
       height: 2.5px;
       background: #e0525c;
       border-radius: 2px;
+    }
+    #player .nm-jw-tab-indicator {
+      position: absolute !important;
+      left: 0 !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
