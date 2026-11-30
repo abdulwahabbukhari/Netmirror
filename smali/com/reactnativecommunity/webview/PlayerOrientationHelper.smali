@@ -112,3 +112,23 @@
     move-result-object v1
 
     iget v1, v1, Landroid/content/res/Configuration;->orientation:I
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_1
+
+    sput-boolean v0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sIsLandscape:Z
+
+    new-instance v1, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, p0, v2}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper$2;-><init>(Landroid/app/Activity;I)V
+
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return v0
+
+    :cond_1
+    const/4 v1, 0x1
+
