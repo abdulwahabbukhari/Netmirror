@@ -2430,6 +2430,12 @@
       z-index: 2;
       width: 100%;
       max-width: 340px;
+      max-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      background: rgba(24, 24, 28, var(--nm-glass-alpha, 0.46));
+      backdrop-filter: blur(var(--nm-blur-px, 22px)) saturate(140%);
+      -webkit-backdrop-filter: blur(var(--nm-blur-px, 22px)) saturate(140%);
     }
 
     /* Branded Toast */
