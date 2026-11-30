@@ -4928,6 +4928,12 @@
                 const lbl = playBtn && playBtn.querySelector('.btn-main-play');
                 if (playBtn && lbl && lbl.textContent.trim() !== 'Pause') {
                   playBtn.dataset.origLabel = lbl.textContent.trim() || 'Play';
+                }
+                syncModalPlayButtonState('closed');
+              }
+              syncModalMyListState();
+              syncModalTabPill(true);
+            }, 30);
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
