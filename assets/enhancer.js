@@ -2478,6 +2478,12 @@
     }
     .nm-season-list {
       overflow-y: auto;
+      padding: 6px 0;
+    }
+    .nm-season-opt {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 15.5px;
     }
 
     /* Branded Toast */
