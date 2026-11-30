@@ -2065,6 +2065,12 @@
     body.nm-player-portrait.nm-player-inline #player #jw-jw-settings-menu.jw-settings-menu {
       width: 68% !important;
       max-width: 280px !important;
+      height: calc(100% - 42px) !important;
+      max-height: calc(100% - 42px) !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .jw-settings-topbar {
+      height: 38px !important;
+      padding: 0 8px !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
