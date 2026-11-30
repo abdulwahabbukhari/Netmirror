@@ -5519,6 +5519,12 @@
     }, true);
 
     window.addEventListener('resize', function () {
+      syncPlayerOrientationClasses();
+      syncModalTabPill(true);
+      syncJwSettingsTabIndicator(true);
+    });
+    window.addEventListener('orientationchange', function () {
+      setTimeout(syncPlayerOrientationClasses, 80);
   }
 
   // ==========================================
