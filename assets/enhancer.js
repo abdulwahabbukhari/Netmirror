@@ -4610,6 +4610,12 @@
     });
   }
 
+  function syncModalPlayButtonState(forceState) {
+    const modal = document.getElementById('exampleModalScrollable');
+    if (!modal) return;
+    const playBtn = modal.querySelector('.model-btn-play');
+    if (!playBtn) return;
+    const labelSpan = playBtn.querySelector('.btn-main-play');
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
