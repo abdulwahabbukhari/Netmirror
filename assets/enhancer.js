@@ -4090,6 +4090,12 @@
     }
     if (blurResetBtn) {
       blurResetBtn.addEventListener('click', function () {
+        localStorage.setItem('nm_blur_px', String(DEFAULT_BLUR_PX));
+        syncIntensityUI();
+        showToast('Blur intensity reset to default (' + DEFAULT_BLUR_PX + 'px)');
+      });
+    }
+    if (transSlider) {
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
