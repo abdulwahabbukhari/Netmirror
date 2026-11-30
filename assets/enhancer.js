@@ -4530,6 +4530,12 @@
       void pill.offsetWidth;
       pill.style.transition = '';
     } else {
+      pill.style.width = width + 'px';
+      pill.style.transform = 'translateX(' + left + 'px)';
+      pill.style.opacity = '1';
+    }
+  }
+
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
