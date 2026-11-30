@@ -4652,6 +4652,12 @@
       playBtn.insertBefore(dynIcon, labelSpan);
     }
     if (origImg) origImg.style.display = 'none';
+    if (dynIcon) dynIcon.style.display = 'inline-flex';
+
+    let st = forceState;
+    if (!st && typeof window.jwplayer === 'function') {
+      try {
+        const pl = window.jwplayer('jw');
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
