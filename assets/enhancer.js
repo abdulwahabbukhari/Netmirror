@@ -2027,6 +2027,12 @@
       z-index: 99999 !important;
     }
     body.nm-player-portrait.nm-player-inline #player {
+      position: fixed !important;
+      top: var(--nm-inline-top, 10px) !important;
+      left: var(--nm-inline-left, 10px) !important;
+      right: auto !important;
+      bottom: auto !important;
+      width: var(--nm-inline-width, calc(100vw - 20px)) !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
