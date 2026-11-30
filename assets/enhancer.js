@@ -5571,6 +5571,11 @@
     const isPlayerVisible = playerEl && !playerEl.classList.contains('hide');
     const hasJw = window.$ && $('#jw').hasClass('jwplayer');
     if (isPlayerVisible || hasJw || (document.body && document.body.classList.contains('overflow3'))) {
+      document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
+      syncModalPlayButtonState('closed');
+      if (window.NetMirrorNative && typeof window.NetMirrorNative.exitVideoPlayer === 'function') {
+        try { window.NetMirrorNative.exitVideoPlayer(); } catch (err) {}
+      }
       const backBtn = document.querySelector('.btn-payer-back');
       if (backBtn) {
         backBtn.click();
