@@ -110,6 +110,11 @@
 
 ### 2. 📱 Portrait-First Video Player & 120Hz Motion
 * **Portrait-Default Playback:** Videos now open inline inside the portrait thumbnail area without jarring forced landscape; play button dynamically reflects `Pause` / `Resume` while active.
+* **Smooth Expand / Compress & Auto-Rotate:** Butter-smooth transitions on expand/compress toggle, landscape-only close button auto-hiding with player controls, and sensor auto-rotation while playing.
+* **120Hz Player Settings Drawer:** Smooth open/close animations and animated transitions across `Quality`, `Subtitle`, `Speed`, and `Audio`.
+
+### 3. ⚙️ System Intensity, Screen Refresh Rate & Beta Testing
+* **System Intensity:** Full-screen Blur Intensity & Transparency Intensity sliders with live media window preview and one-tap **Reset**, plus `Liquid Glass` (under development) preview toggle.
 ## 🚀 What's New in v3.5.0 (Beta 1)
 
 ### 1. 🎨 Complete Settings, App Info & App Updates Redesign
