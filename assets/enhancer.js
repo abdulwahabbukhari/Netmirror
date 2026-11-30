@@ -2139,6 +2139,12 @@
       position: fixed !important;
       top: 16px !important;
       right: 16px !important;
+      left: unset !important;
+      z-index: 100001 !important;
+      transition: opacity 220ms ease, visibility 220ms ease !important;
+    }
+    @media (orientation: portrait) {
+      #player .btn-payer-back {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
