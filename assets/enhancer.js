@@ -5409,6 +5409,12 @@
     bar.classList.add('nm-has-indicator');
     const active = bar.querySelector('.jw-icon[aria-expanded="true"]:not(.jw-settings-close)');
     if (!active || active.offsetWidth <= 0) {
+      ind.style.opacity = '0';
+      return;
+    }
+    const left = active.offsetLeft;
+    const width = active.offsetWidth;
+    const height = active.offsetHeight;
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
