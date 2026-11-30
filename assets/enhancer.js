@@ -81,6 +81,12 @@
   const DEFAULT_TRANSPARENCY_PCT = 54;
 
   function getBlurIntensityPx() {
+    const raw = parseInt(localStorage.getItem('nm_blur_px') || '', 10);
+    if (!Number.isFinite(raw)) {
+      localStorage.setItem('nm_blur_px', String(DEFAULT_BLUR_PX));
+      return DEFAULT_BLUR_PX;
+    }
+    return Math.max(0, Math.min(40, raw));
   applyThemeClasses(false);
 
   // Re-assert back handler & theme whenever UIEnhancer.inject() runs again
