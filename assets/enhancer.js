@@ -4700,6 +4700,10 @@
           } else {
             pl.play(true);
             syncModalPlayButtonState('playing');
+          }
+        } catch (err) {}
+      }, true);
+    }
 
     const header = modal.querySelector('.modal-header');
     if (header && !header.querySelector('.nm-modal-back')) {
@@ -4717,7 +4721,7 @@
 
     // Action buttons inside .model-rating-box
     const btns = modal.querySelectorAll('.model-rating-box .btn-main');
-    // 0: My List
+    // 0: Save / Saved
     if (btns[0]) {
       btns[0].addEventListener('click', function (e) {
         e.preventDefault();
