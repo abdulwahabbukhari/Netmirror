@@ -4126,6 +4126,12 @@
         }
       }
       showToast('Liquid Glass is under development');
+    }
+    document.getElementById('nm-liquid-glass-row').addEventListener('click', handleLiquidGlassAttempt);
+    if (liquidCb) {
+      liquidCb.addEventListener('change', handleLiquidGlassAttempt);
+    }
+    syncIntensityUI();
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
