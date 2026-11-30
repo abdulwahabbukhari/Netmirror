@@ -4512,6 +4512,12 @@
     const tabs = Array.from(row.querySelectorAll('.model-ep, .model-mlt, .model-md')).filter(function (el) {
       return el.offsetWidth > 0;
     });
+    if (!tabs.length) {
+      pill.style.opacity = '0';
+      return;
+    }
+    const active = tabs.find(function (el) {
+      return el.classList.contains('active') || el.classList.contains('selected');
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
