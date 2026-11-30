@@ -2077,6 +2077,12 @@
       height: 28px !important;
     }
     body.nm-player-portrait.nm-player-inline #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item {
+      padding: 8px 14px !important;
+      min-height: 34px !important;
+      font-size: 13px !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .jw-controlbar .jw-icon {
+      min-width: 28px !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
