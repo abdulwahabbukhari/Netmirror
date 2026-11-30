@@ -4910,6 +4910,12 @@
             }
           }
           syncModalPlayButtonState('closed');
+          return origClear.apply(this, arguments);
+        };
+        wrappedClear._nmWrapped = true;
+        window.clear_model_post = wrappedClear;
+      }
+
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
