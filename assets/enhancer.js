@@ -2209,6 +2209,12 @@
       flex-direction: column !important;
       overflow: hidden !important;
       opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      transform: translate3d(104%, 0, 0) scale(0.985) !important;
+      will-change: transform, opacity !important;
+      transition:
+        transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
     }
     #player .jw-settings-topbar {
       background: rgba(14, 14, 18, 0.42) !important;
