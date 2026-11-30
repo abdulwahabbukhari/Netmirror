@@ -2215,6 +2215,12 @@
       will-change: transform, opacity !important;
       transition:
         transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 220ms cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 300ms !important;
+    }
+    #player #jw-jw-settings-menu.jw-settings-menu[aria-expanded="true"] {
+      opacity: 1 !important;
+      visibility: visible !important;
     }
     #player .jw-settings-topbar {
       background: rgba(14, 14, 18, 0.42) !important;
