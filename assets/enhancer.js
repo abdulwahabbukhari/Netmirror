@@ -4566,6 +4566,12 @@
     const pop = document.getElementById('nm-season-popup');
     if (pop) {
       pop.classList.remove('open');
+      setTimeout(function () {
+        if (!pop.classList.contains('open')) {
+          pop.classList.remove('visible');
+        }
+      }, 240);
+    }
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
