@@ -4850,6 +4850,12 @@
     }
     return isModalOpen;
   }
+
+  function syncPlayerOrientationClasses() {
+    const playerEl = document.getElementById('player');
+    const isActive = playerEl && !playerEl.classList.contains('hide');
+    if (!isActive) {
+      document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
     }
   }
 
