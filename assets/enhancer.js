@@ -4524,6 +4524,12 @@
     if (width <= 0) return;
     if (instant) {
       pill.style.transition = 'none';
+      pill.style.width = width + 'px';
+      pill.style.transform = 'translateX(' + left + 'px)';
+      pill.style.opacity = '1';
+      void pill.offsetWidth;
+      pill.style.transition = '';
+    } else {
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
