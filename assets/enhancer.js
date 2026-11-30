@@ -2410,6 +2410,12 @@
       display: none;
       align-items: center;
       justify-content: center;
+      padding: 24px;
+    }
+    #nm-season-popup.visible {
+      display: flex;
+    }
+    #nm-season-backdrop {
     }
 
     /* Branded Toast */
