@@ -2151,6 +2151,12 @@
         pointer-events: none !important;
       }
       #player #jw-jw-settings-menu.jw-settings-menu {
+        width: 82% !important;
+        max-width: 340px !important;
+        height: calc(100% - 56px) !important;
+        max-height: calc(100% - 56px) !important;
+      }
+      #player .jw-controlbar .jw-icon {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
