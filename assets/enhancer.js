@@ -2089,6 +2089,12 @@
     }
     #player .player-box.nm-rot-anim {
       opacity: 0.72;
+      transform: scale(0.975);
+    }
+
+    /* Neutralize legacy home.css 90-deg CSS rotation in portrait */
+    #player .jw-orientation-portrait video,
+    #player .rotate video,
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
