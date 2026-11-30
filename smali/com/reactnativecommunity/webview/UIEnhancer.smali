@@ -492,24 +492,6 @@
 
     .line 42
     :goto_0
-    if-eqz v1, :cond_1
-
-    check-cast v0, Landroid/app/Activity;
-
-    goto :goto_0
-
-    :cond_1
-    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
-
-    :goto_0
-    if-eqz v0, :cond_2
-
-    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge;
-
-    invoke-direct {v1, v0}, Lcom/reactnativecommunity/webview/NetMirrorBridge;-><init>(Landroid/app/Activity;)V
-
-    const-string v2, "NetMirrorNative"
-
     invoke-virtual {p0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v1, 0x1
