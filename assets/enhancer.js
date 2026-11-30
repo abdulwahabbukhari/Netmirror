@@ -3833,6 +3833,15 @@
         </div>
 
         <div class="nm-section-title">Experimental Material</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-liquid-glass-row">
+            <div class="nm-item-text">
+              <div class="nm-item-title">Liquid Glass</div>
+              <div class="nm-item-subtitle">Dynamic refractive glass effect (Under development)</div>
+            </div>
+            <label class="nm-switch">
+              <input type="checkbox" id="nm-liquid-glass-checkbox">
+              <span class="nm-slider"></span>
     document.body.appendChild(advSub);
 
     // ==========================================
