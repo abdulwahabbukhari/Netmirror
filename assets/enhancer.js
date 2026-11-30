@@ -4898,6 +4898,12 @@
         const origClear = window.clear_model_post;
         const wrappedClear = function () {
           const p = document.getElementById('player');
+          if (p && !p.classList.contains('hide')) {
+            document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
+            if (window.NetMirrorNative && typeof window.NetMirrorNative.exitVideoPlayer === 'function') {
+              try { window.NetMirrorNative.exitVideoPlayer(); } catch (err) {}
+            }
+            p.classList.add('hide');
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
