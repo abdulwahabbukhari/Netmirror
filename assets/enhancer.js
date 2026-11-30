@@ -5094,6 +5094,11 @@
 
         pl.on('levels', applyPreferredQuality);
         pl.on('firstFrame', applyPreferredQuality);
+        pl.on('play', function () { syncModalPlayButtonState('playing'); });
+        pl.on('buffer', function () { syncModalPlayButtonState('buffering'); });
+        pl.on('pause', function () { syncModalPlayButtonState('paused'); });
+        pl.on('complete', function () { syncModalPlayButtonState('paused'); });
+        pl.on('remove', function () { syncModalPlayButtonState('closed'); });
         applyPreferredQuality();
       } catch (e) {}
     }, 350);
