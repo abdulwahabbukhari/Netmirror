@@ -4590,6 +4590,14 @@
       const btn = document.createElement('button');
       btn.type = 'button';
       const isSelected = opt.value === selectEl.value || opt.selected;
+      btn.className = 'nm-season-opt' + (isSelected ? ' active' : '');
+      btn.textContent = opt.textContent.trim();
+      btn.addEventListener('click', function () {
+        if (_activeSeasonSelect) {
+          _activeSeasonSelect.value = opt.value;
+          _activeSeasonSelect.dispatchEvent(new Event('change', { bubbles: true }));
+          setTimeout(function () { syncModalTabPill(true); }, 120);
+        }
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
