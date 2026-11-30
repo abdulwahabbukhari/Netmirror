@@ -4856,6 +4856,12 @@
     const isActive = playerEl && !playerEl.classList.contains('hide');
     if (!isActive) {
       document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
+      return;
+    }
+    const isLandscape = window.innerWidth > window.innerHeight;
+    const isModalOpen = syncPlayerInlineBounds();
+    document.body.classList.toggle('nm-player-landscape', isLandscape);
+    document.body.classList.toggle('nm-player-portrait', !isLandscape);
     }
   }
 
