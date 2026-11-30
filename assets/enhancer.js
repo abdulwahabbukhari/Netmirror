@@ -4445,6 +4445,15 @@
     }
     const firstIcon = btn.querySelector('span.btn:first-child');
     const candidates = btn.querySelectorAll('span, p, div');
+    for (let i = candidates.length - 1; i >= 0; i--) {
+      if (candidates[i] !== firstIcon && candidates[i].children.length === 0) {
+        candidates[i].textContent = text;
+        return;
+      }
+    }
+  }
+
+  function triggerPopAnim(el) {
   function syncModalMyListState() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal) return;
