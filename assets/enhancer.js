@@ -2071,6 +2071,12 @@
     body.nm-player-portrait.nm-player-inline #player .jw-settings-topbar {
       height: 38px !important;
       padding: 0 8px !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player .jw-settings-topbar-buttons .jw-icon {
+      width: 32px !important;
+      height: 28px !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player #jw-jw-settings-menu .jw-settings-submenu button.jw-reset-text.jw-settings-content-item {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
