@@ -4950,7 +4950,13 @@
             playBtn.dataset.origLabel = lbl.textContent.trim() || 'Play';
           }
           recordWatchHistory(videoId);
+          neutralizeLegacyRotation();
+          if (window.NetMirrorNative && typeof window.NetMirrorNative.enterVideoPlayer === 'function') {
+            try { window.NetMirrorNative.enterVideoPlayer(); } catch (err) {}
+          }
           const res = origPlay.apply(this, arguments);
+          applyBlurIntensity(getBlurIntensityPx());
+          applyTransparencyIntensity(getTransparencyPct());
           attachPlayerQualityHook();
           return res;
         };
