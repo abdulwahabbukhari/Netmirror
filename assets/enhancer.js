@@ -2296,6 +2296,12 @@
       content: "";
       position: absolute;
       left: 3px;
+      right: 3px;
+      bottom: -9px;
+      height: 2.5px;
+      background: #e0525c;
+      border-radius: 2px;
+    }
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
