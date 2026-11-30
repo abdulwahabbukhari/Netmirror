@@ -4082,6 +4082,14 @@
     }
     if (blurSlider) {
       blurSlider.addEventListener('input', function () {
+        const px = parseInt(blurSlider.value, 10);
+        const applied = applyBlurIntensity(px);
+        localStorage.setItem('nm_blur_px', String(applied));
+        if (blurBadge) blurBadge.textContent = applied + 'px';
+      });
+    }
+    if (blurResetBtn) {
+      blurResetBtn.addEventListener('click', function () {
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
