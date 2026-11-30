@@ -4518,6 +4518,12 @@
     }
     const active = tabs.find(function (el) {
       return el.classList.contains('active') || el.classList.contains('selected');
+    }) || tabs[0];
+    const left = active.offsetLeft;
+    const width = active.offsetWidth;
+    if (width <= 0) return;
+    if (instant) {
+      pill.style.transition = 'none';
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
