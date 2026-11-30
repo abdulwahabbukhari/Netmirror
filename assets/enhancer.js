@@ -4916,6 +4916,12 @@
         window.clear_model_post = wrappedClear;
       }
 
+      if (typeof window.suggest_data === 'function' && !window.suggest_data._nmWrapped) {
+        const origSuggest = window.suggest_data;
+        const wrappedSuggest = function () {
+          const res = origSuggest.apply(this, arguments);
+          requestAnimationFrame(function () {
+            setTimeout(function () {
       if (typeof window.playerstart === 'function' && !window.playerstart._nmWrapped) {
         const origPlay = window.playerstart;
         const wrappedPlay = function (videoId) {
