@@ -5397,6 +5397,12 @@
     }, true);
   }
 
+  function syncJwSettingsTabIndicator(instant) {
+    const bar = document.querySelector('#player .jw-settings-topbar-buttons');
+    if (!bar) return;
+    let ind = bar.querySelector('.nm-jw-tab-indicator');
+    if (!ind) {
+      ind = document.createElement('div');
   function setupPlayerNavSync() {
     if (window.__NM_PLAYERN_HOOKED__) return;
     window.__NM_PLAYERN_HOOKED__ = true;
