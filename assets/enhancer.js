@@ -5657,6 +5657,10 @@
 
   window.__NM_REASSERT__ = function () {
     applyThemeClasses(false);
+    applyBlurIntensity(getBlurIntensityPx());
+    applyTransparencyIntensity(getTransparencyPct());
+    neutralizeLegacyRotation();
+    syncPlayerOrientationClasses();
     installBackHandler();
     setupSiteIntegrations();
   };
@@ -5666,6 +5670,10 @@
   // ==========================================
   function init() {
     applyThemeClasses(false);
+    applyBlurIntensity(getBlurIntensityPx());
+    applyTransparencyIntensity(getTransparencyPct());
+    neutralizeLegacyRotation();
+    syncPlayerOrientationClasses();
     installBackHandler();
     ensureToast();
     checkAndBypassAd();
