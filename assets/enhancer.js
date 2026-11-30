@@ -2608,6 +2608,12 @@
     }
     .nm-blur-preview-panel {
       width: 54%;
+      height: 100%;
+      background: rgba(24, 24, 28, var(--nm-glass-alpha, 0.46));
+      backdrop-filter: blur(var(--nm-blur-px, 22px)) saturate(140%);
+      -webkit-backdrop-filter: blur(var(--nm-blur-px, 22px)) saturate(140%);
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
     }
 
     /* Branded Toast */
