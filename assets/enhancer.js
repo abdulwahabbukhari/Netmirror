@@ -4542,6 +4542,12 @@
     if (pop) return pop;
     pop = document.createElement('div');
     pop.id = 'nm-season-popup';
+    pop.innerHTML =
+      '<div id="nm-season-backdrop"></div>' +
+      '<div id="nm-season-sheet" role="dialog" aria-modal="true" aria-label="Select Season">' +
+        '<div class="nm-season-topbar">' +
+          '<span class="nm-season-top-title">Select Season</span>' +
+          '<button type="button" class="nm-season-close" aria-label="Close">' +
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
