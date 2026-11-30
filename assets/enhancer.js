@@ -4794,6 +4794,12 @@
         const sel = e.target.closest('.season-box');
         if (!sel) return;
         if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ' && e.key !== 'ArrowDown') return;
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        try { sel.blur(); } catch (err) {}
+        if (e.type === 'click' || e.type === 'keydown') {
+          openSeasonPopup(sel);
     }
   }
 
