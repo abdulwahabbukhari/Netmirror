@@ -3693,6 +3693,14 @@
         <div class="nm-section-title">Display</div>
         <div class="nm-card-group">
           <div class="nm-item" id="nm-btn-screen-hz">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #7c3aed, #5b21b6);">${ICONS.bolt}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Screen Refresh Rate</div>
+              <div class="nm-item-subtitle" id="nm-adv-hz-sub">60Hz / 90Hz / 120Hz / Dynamic VRR</div>
+            </div>
+            <div class="nm-chevron">${ICONS.chevRight}</div>
+          </div>
         </div>
       </div>
       <div class="nm-content">
