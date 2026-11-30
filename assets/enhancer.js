@@ -3332,7 +3332,13 @@
         </div>
 
         <div class="nm-section-title" data-sec="beta">Beta Testing</div>
-              <div class="nm-item-subtitle">Display refresh rate (60Hz / 90Hz / 120Hz)</div>
+        <div class="nm-card-group" data-sec="beta">
+          <div class="nm-item" id="nm-btn-beta-testing" data-keywords="beta testing experimental features">
+            <div class="nm-item-icon" style="background: linear-gradient(135deg, #06b6d4, #0284c7);">${ICONS.beta}</div>
+            <div class="nm-item-vsep"></div>
+            <div class="nm-item-text">
+              <div class="nm-item-title">Beta Testing</div>
+              <div class="nm-item-subtitle">Experimental beta features &amp; early previews</div>
             </div>
             <div class="nm-chevron">${ICONS.chevRight}</div>
           </div>
@@ -3672,7 +3678,7 @@
     `;
     document.body.appendChild(updatesSub);
 
-    // Subpage 8: Advanced (Refresh Rate)
+    // Subpage 8: Advanced Hub (Screen Refresh Rate & System Intensity)
     const advSub = document.createElement('div');
     advSub.id = 'nm-sub-advanced';
     advSub.className = 'nm-subpage';
