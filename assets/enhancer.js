@@ -5495,8 +5495,12 @@
         if (dock) {
           dock.style.setProperty('display', 'none', 'important');
         }
+        setTimeout(syncPlayerOrientationClasses, 60);
       }
+
       if (e.target.closest('.btn-payer-back')) {
+        document.body.classList.remove('nm-player-portrait', 'nm-player-landscape', 'nm-player-inline');
+        syncModalPlayButtonState('closed');
         const bottomNav = document.querySelector('.bottom-navigation-container');
         if (bottomNav) {
           bottomNav.style.removeProperty('display');
