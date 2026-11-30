@@ -4035,6 +4035,12 @@
       openSubpage('nm-sub-beta');
     });
 
+    // Beta Testing Toggle
+    const betaCb = document.getElementById('nm-beta-checkbox');
+    const betaStatus = document.getElementById('nm-beta-status');
+    const betaWrap = document.getElementById('nm-beta-features-wrap');
+    function syncBetaUI() {
+
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
       e.stopPropagation();
