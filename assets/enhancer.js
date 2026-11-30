@@ -2484,6 +2484,12 @@
       width: 100%;
       padding: 14px 20px;
       font-size: 15.5px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.90);
+      background: transparent;
+      border: none;
+      border-left: 3px solid transparent;
+      text-align: left;
     }
 
     /* Branded Toast */
