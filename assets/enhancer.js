@@ -2338,6 +2338,12 @@
       top: 38px !important;
     }
     #player #jw-jw-settings-menu .jw-settings-submenu.jw-settings-submenu-active ~ .jw-settings-submenu,
+    #player #jw-jw-settings-menu .jw-settings-submenu[aria-expanded="true"] ~ .jw-settings-submenu {
+      transform: translate3d(26px, 0, 0) !important;
+    }
+    #player #jw-jw-settings-menu .jw-settings-submenu.jw-settings-submenu-active,
+    #player #jw-jw-settings-menu .jw-settings-submenu[aria-expanded="true"] {
+      opacity: 1 !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
