@@ -1914,10 +1914,10 @@
       white-space: nowrap !important;
     }
     #exampleModalScrollable .model-morethis .model-col.active {
-      background: #b9101a !important;
+      background: transparent !important;
       color: #ffffff !important;
       border-bottom: none !important;
-      box-shadow: 0 4px 14px rgba(185, 16, 26, 0.45) !important;
+      box-shadow: none !important;
     }
 
     /* Season Selector Pill */
@@ -1989,7 +1989,9 @@
       color: #374151 !important;
     }
     html.nm-theme-light #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on svg,
-    html.nm-theme-light #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on .svg-icon {
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on .svg-icon,
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on svg,
+    html.nm-theme-light #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on .svg-icon {
       filter: none !important;
       color: #059669 !important;
     }
