@@ -36,3 +36,21 @@
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static enterPlayer(Landroid/app/Activity;)V
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const/4 v0, 0x1
+
+    sput-boolean v0, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->sPlayerActive:Z
+
+    const/4 v1, 0x0
+
