@@ -4844,6 +4844,12 @@
       if (r.width > 80 && r.height > 60 && r.top >= -5 && r.top < 120) {
         document.documentElement.style.setProperty('--nm-inline-top', Math.round(r.top) + 'px');
         document.documentElement.style.setProperty('--nm-inline-left', Math.round(r.left) + 'px');
+        document.documentElement.style.setProperty('--nm-inline-width', Math.round(r.width) + 'px');
+        document.documentElement.style.setProperty('--nm-inline-height', Math.round(r.height) + 'px');
+      }
+    }
+    return isModalOpen;
+  }
     }
   }
 
