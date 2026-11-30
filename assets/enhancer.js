@@ -4604,6 +4604,12 @@
     });
 
     pop.classList.add('visible');
+    void pop.offsetWidth;
+    requestAnimationFrame(function () {
+      pop.classList.add('open');
+    });
+  }
+
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
