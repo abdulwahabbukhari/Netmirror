@@ -4076,6 +4076,12 @@
       const pct = applyTransparencyIntensity();
       if (blurSlider) blurSlider.value = String(px);
       if (blurBadge) blurBadge.textContent = px + 'px';
+      if (transSlider) transSlider.value = String(pct);
+      if (transBadge) transBadge.textContent = pct + '%';
+      if (liquidCb) liquidCb.checked = false;
+    }
+    if (blurSlider) {
+      blurSlider.addEventListener('input', function () {
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
