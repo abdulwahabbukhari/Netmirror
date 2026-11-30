@@ -4770,8 +4770,12 @@
       btns[3].addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
-        showToast('Report submitted');
+        e.stopImmediatePropagation();
       }, true);
+    }
+
+    // Sliding selection pill on Episodes / More Like This / More Details
+    const tabsRow = modal.querySelector('.model-morethis .model-row');
     }
   }
 
