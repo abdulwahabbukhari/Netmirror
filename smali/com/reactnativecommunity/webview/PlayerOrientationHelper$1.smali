@@ -52,3 +52,31 @@
     :cond_1
     :try_start_0
     invoke-virtual {v0}, Landroid/app/Activity;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v1
+
+    const-string v2, "accelerometer_rotation"
+
+    const/4 v3, 0x0
+
+    invoke-static {v1, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eq v1, v2, :cond_2
+
+    return-void
+
+    :cond_2
+    const/16 v1, 0x14f
+
+    const/16 v3, 0x19
+
+    if-ge p1, v1, :cond_5
+
+    if-gt p1, v3, :cond_3
+
+    goto :goto_0
+
