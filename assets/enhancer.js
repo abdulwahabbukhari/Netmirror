@@ -272,6 +272,12 @@
     },
     toggleLike: function (item) {
       const norm = normalizeItem(item);
+      if (!norm) return { liked: false };
+      const list = safeParseJson('nm_likes', []).map(normalizeItem).filter(Boolean);
+      const idx = list.findIndex(function (x) { return x.id === norm.id; });
+      let liked = false;
+      if (idx !== -1) {
+        list.splice(idx, 1);
     like: function (item) {
       const norm = normalizeItem(item);
       if (!norm) return [];
