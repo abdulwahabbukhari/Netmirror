@@ -4120,6 +4120,12 @@
       if (row) {
         const sw = row.querySelector('.nm-switch');
         if (sw) {
+          sw.classList.remove('nm-shake');
+          void sw.offsetWidth;
+          sw.classList.add('nm-shake');
+        }
+      }
+      showToast('Liquid Glass is under development');
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
