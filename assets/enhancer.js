@@ -4554,6 +4554,12 @@
         '<div class="nm-season-list" id="nm-season-list"></div>' +
       '</div>';
     pop.addEventListener('click', function (e) {
+      if (e.target === pop || e.target.id === 'nm-season-backdrop' || e.target.closest('.nm-season-close')) {
+        closeSeasonPopup();
+      }
+    });
+    document.body.appendChild(pop);
+    return pop;
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
