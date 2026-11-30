@@ -4862,6 +4862,11 @@
     const isModalOpen = syncPlayerInlineBounds();
     document.body.classList.toggle('nm-player-landscape', isLandscape);
     document.body.classList.toggle('nm-player-portrait', !isLandscape);
+    document.body.classList.toggle('nm-player-inline', !isLandscape && isModalOpen);
+    playerEl.classList.remove('rotate');
+    playerEl.querySelectorAll('.rotate').forEach(function (el) { el.classList.remove('rotate'); });
+    if (typeof window.jwplayer === 'function') {
+      try { window.jwplayer().resize('100%', '100%'); } catch (e) {}
     }
   }
 
