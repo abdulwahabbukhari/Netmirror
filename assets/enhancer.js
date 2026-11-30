@@ -4740,7 +4740,13 @@
       btns[1].addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
-        showToast('Likes & Rating coming in next update');
+        e.stopImmediatePropagation();
+        const item = getModalCurrentItem();
+        if (item) {
+          const res = NMLibrary.toggleLike(item);
+          syncModalMyListState('like');
+          showToast(res.liked ? 'Added to Likes' : 'Removed from Likes');
+        }
       }, true);
     }
     // 2: Share
@@ -4759,7 +4765,7 @@
         }
       }, true);
     }
-    // 3: Reports
+    // 3: Reports — intentional no-op (future feature)
     if (btns[3]) {
       btns[3].addEventListener('click', function (e) {
         e.preventDefault();
