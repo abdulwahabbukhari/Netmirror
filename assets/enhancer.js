@@ -4726,15 +4726,16 @@
       btns[0].addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
+        e.stopImmediatePropagation();
         const item = getModalCurrentItem();
         if (item) {
           const res = NMLibrary.toggleSaved(item);
-          syncModalMyListState();
-          showToast(res.saved ? 'Saved to My List' : 'Removed from My List');
+          syncModalMyListState('save');
+          showToast(res.saved ? 'Saved' : 'Removed from Saved');
         }
       }, true);
     }
-    // 1: Rate (under development)
+    // 1: Like / Liked
     if (btns[1]) {
       btns[1].addEventListener('click', function (e) {
         e.preventDefault();
