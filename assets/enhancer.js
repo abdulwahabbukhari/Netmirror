@@ -3881,7 +3881,10 @@
             <div style="font-size:15.5px;font-weight:700;color:var(--nm-text);margin-bottom:6px;">No Beta Features Yet</div>
             <div class="nm-item-subtitle">Beta program is active. New experimental features will appear here in upcoming updates.</div>
           </div>
-    document.body.appendChild(advSub);
+        </div>
+      </div>
+    `;
+    document.body.appendChild(betaSub);
 
     // ==========================================
     // 8. SETTINGS EVENT HANDLERS
@@ -4014,6 +4017,9 @@
       fetchLatestGitHubRelease();
     });
     document.getElementById('nm-btn-advanced').addEventListener('click', function () {
+      const savedRate = localStorage.getItem('nm_pref_hz') || '120';
+      const sub = document.getElementById('nm-adv-hz-sub');
+      if (sub) sub.textContent = savedRate === '0' ? 'Active: Dynamic / Variable (VRR)' : 'Active: ' + savedRate + 'Hz display mode';
       openSubpage('nm-sub-advanced');
       initRefreshRateUI();
     });
