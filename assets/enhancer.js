@@ -1993,7 +1993,7 @@
     html.nm-theme-light #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on svg,
     html.nm-theme-light #exampleModalScrollable .model-rating-box .nm-btn-like.nm-liked-on .svg-icon {
       filter: none !important;
-      color: #059669 !important;
+      color: #e50914 !important;
     }
     html.nm-theme-light #exampleModalScrollable .model-ep-box .season-box {
       background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23111827' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
@@ -2009,7 +2009,7 @@
     }
 
     /* ==========================================
-       9. VIDEO PLAYER SETTINGS PANEL (TRANSPARENT BLUR) & DARK LOCK
+       9. VIDEO PLAYER SETTINGS PANEL (TRANSPARENT BLUR), PORTRAIT PLAYER & ROTATION UX
        ========================================== */
     #player, #player *, #jw, #jw *, .jwplayer, .jwplayer * {
       color-scheme: dark !important;
@@ -2019,6 +2019,8 @@
       background-color: #000000 !important;
       color: #ffffff !important;
     }
+    body.nm-player-landscape #player {
+      inset: 0 !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
