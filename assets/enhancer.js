@@ -2125,6 +2125,12 @@
       display: inline-block !important;
     }
     body.nm-player-portrait #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-off {
+      display: none !important;
+    }
+    body.nm-player-landscape #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-on {
+      display: none !important;
+    }
+    body.nm-player-landscape #player .jw-icon-fullscreen .jw-svg-icon-fullscreen-off {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
