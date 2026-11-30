@@ -3824,6 +3824,15 @@
               <div class="nm-preview-top">
                 <span>Menu</span>
                 <span class="nm-preview-cc-badge">CC</span>
+              </div>
+              <div class="nm-preview-row active">▶ Off</div>
+              <div class="nm-preview-row">English</div>
+              <div class="nm-preview-row">Hindi</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nm-section-title">Experimental Material</div>
     document.body.appendChild(advSub);
 
     // ==========================================
