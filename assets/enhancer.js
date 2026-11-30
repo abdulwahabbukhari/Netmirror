@@ -3851,6 +3851,18 @@
 
     // Subpage 9: Beta Testing
     const betaSub = document.createElement('div');
+    betaSub.id = 'nm-sub-beta';
+    betaSub.className = 'nm-subpage';
+    betaSub.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Beta Testing</div>
+        </div>
+      </div>
+      <div class="nm-content">
+        <div class="nm-section-title">Beta Program</div>
+        <div class="nm-card-group">
     document.body.appendChild(advSub);
 
     // ==========================================
