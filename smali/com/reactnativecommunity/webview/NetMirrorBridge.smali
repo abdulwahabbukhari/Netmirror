@@ -740,3 +740,17 @@
     .line 47
     return-void
 .end method
+
+.method public toggleVideoOrientation()Z
+    .locals 1
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->toggleOrientation(Landroid/app/Activity;)Z
+
+    move-result v0
+
+    return v0
+.end method
