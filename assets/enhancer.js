@@ -2021,6 +2021,12 @@
     }
     body.nm-player-landscape #player {
       inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      border-radius: 0 !important;
+      z-index: 99999 !important;
+    }
+    body.nm-player-portrait.nm-player-inline #player {
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
