@@ -1635,6 +1635,7 @@
     #exampleModalScrollable .modal-body {
       overflow-y: auto !important;
       min-height: 0 !important;
+    }
     #exampleModalScrollable .modal-header {
       position: relative !important;
       margin-top: 0 !important;
@@ -1840,7 +1841,11 @@
       color: var(--nm-subtext) !important;
       font-weight: 500 !important;
       cursor: pointer !important;
+      transition: color 260ms ease !important;
     }
+    #exampleModalScrollable .model-rating-box .btn-main .btn:first-child {
+      display: inline-flex !important;
+      align-items: center !important;
     #exampleModalScrollable .model-rating-box .btn-mylist2.nm-saved-on {
       color: #34d399 !important;
     }
