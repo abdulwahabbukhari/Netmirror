@@ -2534,6 +2534,12 @@
       padding: 5px 14px;
       border-radius: 999px;
       border: 1px solid rgba(229, 9, 20, 0.4);
+      background: rgba(229, 9, 20, 0.14);
+      color: #ff4d58;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
     }
 
     /* Branded Toast */
