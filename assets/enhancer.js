@@ -4040,6 +4040,12 @@
     const betaStatus = document.getElementById('nm-beta-status');
     const betaWrap = document.getElementById('nm-beta-features-wrap');
     function syncBetaUI() {
+      const on = localStorage.getItem('nm_beta_enabled') === '1';
+      if (betaCb) betaCb.checked = on;
+      if (betaWrap) betaWrap.style.display = on ? '' : 'none';
+      if (betaStatus) {
+        betaStatus.textContent = on
+          ? 'On — Beta features section unlocked below'
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
