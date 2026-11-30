@@ -2502,6 +2502,12 @@
       background: rgba(255, 255, 255, 0.11);
       border-left: 3px solid #e50914;
       color: #46d369;
+      font-weight: 700;
+    }
+    .nm-season-opt.active::before {
+      content: "\\25B6";
+      margin-right: 11px;
+      font-size: 11px;
     }
 
     /* Branded Toast */
