@@ -2083,6 +2083,12 @@
     }
     body.nm-player-portrait.nm-player-inline #player .jw-controlbar .jw-icon {
       min-width: 28px !important;
+    }
+    #player .player-box {
+      transition: opacity 220ms cubic-bezier(0.22, 1, 0.36, 1), transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #player .player-box.nm-rot-anim {
+      opacity: 0.72;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
