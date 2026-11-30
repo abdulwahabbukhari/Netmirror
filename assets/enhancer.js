@@ -353,7 +353,7 @@
   if (oldStyle) oldStyle.remove();
 
   const styleEl = document.createElement('style');
-  styleEl.id = 'nm-v350-styles';
+  styleEl.id = 'nm-v355-styles';
   styleEl.textContent = `
     /* Theme CSS Variables (Default = Grey Dark) */
     :root, html.nm-theme-dark {
@@ -1629,6 +1629,12 @@
     /* ==========================================
        8. DETAILS MODAL REDESIGN (photo_1_2026-11-28_22-11-32.jpg)
        ========================================== */
+    #exampleModalScrollable .modal-content {
+      overflow: hidden !important;
+    }
+    #exampleModalScrollable .modal-body {
+      overflow-y: auto !important;
+      min-height: 0 !important;
     #exampleModalScrollable .modal-header {
       position: relative !important;
       margin-top: 0 !important;
