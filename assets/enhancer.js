@@ -3788,6 +3788,15 @@
               <div class="nm-item-title" style="margin-bottom:2px;">Blur Intensity</div>
               <div class="nm-item-subtitle">Adjust backdrop blur across player &amp; season menus</div>
             </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+              <span class="nm-blur-badge" id="nm-blur-val-badge">22px</span>
+              <button type="button" class="nm-reset-btn" id="nm-blur-reset-btn">Reset</button>
+            </div>
+          </div>
+
+          <input type="range" class="nm-range-input" id="nm-blur-slider" min="0" max="40" step="1" value="${getBlurIntensityPx()}">
+
+          <div style="height:1px;background:var(--nm-divider);margin:2px 0 14px 0;"></div>
     document.body.appendChild(advSub);
 
     // ==========================================
