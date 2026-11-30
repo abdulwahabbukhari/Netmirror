@@ -3725,6 +3725,9 @@
     hzSub.className = 'nm-subpage';
     hzSub.innerHTML = `
       <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back" onclick="window.__NM_CLOSE_SUBPAGE__()">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Screen Refresh Rate</div>
         </div>
       </div>
       <div class="nm-content">
@@ -3764,6 +3767,9 @@
         </div>
       </div>
     `;
+    document.body.appendChild(hzSub);
+
+    // Subpage 8B: System Intensity (Blur + Transparency Sliders + Shared Live Media Window Preview + Liquid Glass)
     document.body.appendChild(advSub);
 
     // ==========================================
