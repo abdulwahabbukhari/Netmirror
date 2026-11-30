@@ -4021,8 +4021,13 @@
       const sub = document.getElementById('nm-adv-hz-sub');
       if (sub) sub.textContent = savedRate === '0' ? 'Active: Dynamic / Variable (VRR)' : 'Active: ' + savedRate + 'Hz display mode';
       openSubpage('nm-sub-advanced');
+    });
+    document.getElementById('nm-btn-screen-hz').addEventListener('click', function () {
+      openSubpage('nm-sub-refresh-rate');
       initRefreshRateUI();
     });
+    document.getElementById('nm-btn-sys-intensity').addEventListener('click', function () {
+      syncIntensityUI();
 
     // History clear dropdown
     document.getElementById('nm-hist-menu-btn').addEventListener('click', function (e) {
