@@ -4646,6 +4646,12 @@
 
     let dynIcon = playBtn.querySelector('.nm-playbtn-dyn-icon');
     if (!dynIcon && labelSpan) {
+      dynIcon = document.createElement('span');
+      dynIcon.className = 'nm-playbtn-dyn-icon';
+      dynIcon.style.cssText = 'display:inline-flex;align-items:center;margin-right:10px;';
+      playBtn.insertBefore(dynIcon, labelSpan);
+    }
+    if (origImg) origImg.style.display = 'none';
   function enhanceModalUI() {
     const modal = document.getElementById('exampleModalScrollable');
     if (!modal || modal._nmEnhanced) return;
