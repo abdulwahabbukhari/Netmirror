@@ -2101,6 +2101,12 @@
     #player .jw-orientation-portrait .jw-display-container,
     #player .jw-orientation-portrait .jw-time-tip,
     #player .jw-orientation-portrait .jw-button-container .jw-icon,
+    #player .rotate .jw-title,
+    #player .rotate .jw-aspect,
+    #player .rotate .jw-display-container,
+    #player .rotate .jw-time-tip,
+    #player .rotate .jw-button-container .jw-icon {
+      transform: none !important;
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
