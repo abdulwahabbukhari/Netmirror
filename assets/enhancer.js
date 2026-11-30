@@ -1894,6 +1894,11 @@
       border-radius: 999px !important;
       background: #b9101a !important;
       box-shadow: 0 4px 14px rgba(185, 16, 26, 0.45) !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+      will-change: transform, width !important;
+      transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1), width 340ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
     #exampleModalScrollable .model-morethis .model-col {
       border: none !important;
       padding: 10px 8px !important;
