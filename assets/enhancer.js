@@ -3690,6 +3690,12 @@
         </div>
       </div>
       <div class="nm-content">
+        <div class="nm-section-title">Display</div>
+        <div class="nm-card-group">
+          <div class="nm-item" id="nm-btn-screen-hz">
+        </div>
+      </div>
+      <div class="nm-content">
         <div class="nm-section-title">Display Refresh Rate</div>
         <div class="nm-card-group" id="nm-refresh-options">
           <div class="nm-radio-item" data-rate="60">
