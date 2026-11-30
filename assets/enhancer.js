@@ -2320,6 +2320,12 @@
       right: 0 !important;
       bottom: 0 !important;
       width: 100% !important;
+      height: auto !important;
+      max-height: none !important;
+      overflow-y: auto !important;
+      -webkit-overflow-scrolling: touch !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
     }
     #player .jw-submenu-topbar {
       background: rgba(255, 255, 255, 0.04) !important;
