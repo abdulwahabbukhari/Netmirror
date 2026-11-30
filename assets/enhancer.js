@@ -2163,6 +2163,12 @@
     @media (orientation: landscape) {
       #player .btn-payer-back {
         display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+      }
+      #player .jw-flag-user-inactive.jw-state-playing .btn-payer-back,
+      #player .jw-flag-user-inactive.jw-state-buffering .btn-payer-back,
     #player .player-bottom-title,
     #player .jw-title-primary,
     #player .jw-title-secondary,
