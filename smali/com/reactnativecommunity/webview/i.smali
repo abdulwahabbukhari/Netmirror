@@ -413,11 +413,28 @@
 .end method
 
 .method public onPageStarted(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V
-    .locals 0
+    .locals 1
 
     .line 1
     invoke-super {p0, p1, p2, p3}, Landroid/webkit/WebViewClient;->onPageStarted(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V
 
+    if-eqz p2, :inject_enhancer
+
+    const-string v0, "https://net52.cc"
+    invoke-virtual {p2, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-nez v0, :show_boot_splash
+
+    const-string v0, "http://net52.cc"
+    invoke-virtual {p2, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-nez v0, :show_boot_splash
+    goto :inject_enhancer
+
+    :show_boot_splash
+    invoke-static {p1}, Lcom/reactnativecommunity/webview/UIEnhancer;->showBootSplash(Landroid/webkit/WebView;)V
+
+    :inject_enhancer
     invoke-static {p1, p2}, Lcom/reactnativecommunity/webview/UIEnhancer;->inject(Landroid/webkit/WebView;Ljava/lang/String;)V
 
     .line 2

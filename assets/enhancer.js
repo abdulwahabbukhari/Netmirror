@@ -1,5 +1,5 @@
 /**
- * Harry Flix Native UI, Theme, Library & Motion Engine v3.5.5 (Beta 2)
+ * Harry Flix Native UI, Theme, Library & Motion Engine v3.5.6 (Beta 2)
  * - Authoritative Android Native Back Gesture & Overlay Stack
  * - Animated Icon-Origin Profile Popup ("Harry Flix Activated Successfully")
  * - Tri-Mode Theme Engine + Follow System (Grey Dark, AMOLED Dark, Light Mode)
@@ -10,8 +10,8 @@
 (function () {
   'use strict';
 
-  const NM_VERSION = '3.5.5';
-  const NM_BUILD = 355;
+  const NM_VERSION = '3.5.6';
+  const NM_BUILD = 356;
   const NM_CHANNEL = 'Beta 2';
   const HF_AUTH_API_BASE = String(window.__HF_AUTH_API_BASE__ || '').replace(/\/+$/, '');
   const NM_HARRY_FLIX_ICON_URI = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="hf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff243b"/><stop offset=".56" stop-color="#ed174f"/><stop offset="1" stop-color="#a331ff"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter></defs><rect width="512" height="512" rx="92" fill="#101317"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="58" stroke-linecap="square" filter="url(#glow)" opacity=".8"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="48" stroke-linecap="square"/><path d="M160 111v111m0 72v108m192-300v108m0 72v120" fill="none" stroke="#ff9aad" stroke-opacity=".44" stroke-width="3"/></svg>');
@@ -1295,6 +1295,18 @@
       color: var(--nm-subtext);
       font-size: 12.5px;
       line-height: 1.4;
+    }
+    .nm-profile-download-action {
+      margin-top: 10px;
+      min-height: 38px;
+      padding: 0 13px;
+      border: 1px solid rgba(229, 9, 20, 0.35);
+      border-radius: 11px;
+      color: #ff6b75;
+      background: rgba(229, 9, 20, 0.09);
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
     }
 
     .nm-live-hero {
@@ -3764,7 +3776,8 @@
           </div>
           <div>
             <div class="nm-profile-empty-title">No downloads yet</div>
-            <div class="nm-profile-empty-copy">Offline titles will appear here when download support is connected.</div>
+            <div class="nm-profile-empty-copy">Files downloaded from the app are saved in your device Downloads.</div>
+            <button type="button" class="nm-profile-download-action" id="nm-open-downloads">Open downloads</button>
           </div>
         </div>
 
@@ -3857,6 +3870,16 @@
     document.body.appendChild(settingsDiv);
     const profileLogout = document.getElementById('nm-profile-logout');
     if (profileLogout) profileLogout.addEventListener('click', logoutFromApp);
+    const openDownloads = document.getElementById('nm-open-downloads');
+    if (openDownloads) {
+      openDownloads.addEventListener('click', function () {
+        if (window.NetMirrorNative && window.NetMirrorNative.openDownloads) {
+          window.NetMirrorNative.openDownloads();
+        } else {
+          showToast('Downloads are available on your device.');
+        }
+      });
+    }
     if (window.__HF_SESSION_USER__) updateProfileSummary(window.__HF_SESSION_USER__);
 
     // Hub Subpage A: History & Library
@@ -6527,6 +6550,13 @@
 
   function startBootSplash() {
     if (window.__NM_BOOT_COMPLETED__) return;
+    try {
+      if (window.NetMirrorNative && window.NetMirrorNative.isBootSplashComplete &&
+          window.NetMirrorNative.isBootSplashComplete()) {
+        window.__NM_BOOT_COMPLETED__ = true;
+        return;
+      }
+    } catch (e) {}
     if (document.getElementById('nm-boot-splash') || !document.documentElement) return;
     const splash = document.createElement('div');
     splash.id = 'nm-boot-splash';
@@ -6564,6 +6594,11 @@
     }
 
     window.__NM_BOOT_COMPLETED__ = true;
+    try {
+      if (window.NetMirrorNative && window.NetMirrorNative.hideBootSplash) {
+        window.NetMirrorNative.hideBootSplash();
+      }
+    } catch (e) {}
     const splash = document.getElementById('nm-boot-splash');
     if (splash) {
       splash.classList.add('nm-boot-splash-exit');

@@ -8,6 +8,10 @@
 
 .field private static sBridgeAttached:Z
 
+.field private static sBootComplete:Z
+
+.field private static sBootOverlay:Landroid/view/View;
+
 .field private static sCachedJs:Ljava/lang/String;
 
 .field private static sCookieInitialized:Z
@@ -63,6 +67,7 @@
     sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
 
     sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sCachedJs:Ljava/lang/String;
+    sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
 
     .line 21
     const/4 v1, 0x0
@@ -71,6 +76,7 @@
 
     .line 22
     sput-boolean v1, Lcom/reactnativecommunity/webview/UIEnhancer;->sBridgeAttached:Z
+    sput-boolean v1, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootComplete:Z
 
     .line 23
     new-instance v2, Landroid/os/Handler;
@@ -106,6 +112,100 @@
     return-void
 .end method
 
+.method public static showBootSplash(Landroid/webkit/WebView;)V
+    .locals 8
+
+    if-eqz p0, :return
+
+    sget-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootComplete:Z
+    if-nez v0, :return
+
+    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
+    if-eqz v0, :create_overlay
+
+    invoke-virtual {v0}, Landroid/view/View;->bringToFront()V
+    return-void
+
+    :create_overlay
+    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sActivity:Landroid/app/Activity;
+    if-nez v0, :have_activity
+
+    invoke-virtual {p0}, Landroid/webkit/WebView;->getContext()Landroid/content/Context;
+    move-result-object v0
+    instance-of v1, v0, Landroid/app/Activity;
+    if-eqz v1, :return
+    check-cast v0, Landroid/app/Activity;
+
+    :have_activity
+    invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+    move-result-object v1
+    invoke-virtual {v1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    move-result-object v1
+    const v2, 0x01020002
+    invoke-virtual {v1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-result-object v1
+    instance-of v2, v1, Landroid/view/ViewGroup;
+    if-eqz v2, :return
+    check-cast v1, Landroid/view/ViewGroup;
+
+    invoke-virtual {v0}, Landroid/app/Activity;->getResources()Landroid/content/res/Resources;
+    move-result-object v2
+    const-string v3, "hf_native_boot_overlay"
+    const-string v4, "layout"
+    invoke-virtual {v0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
+    move-result-object v5
+    invoke-virtual {v2, v3, v4, v5}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+    move-result v3
+    if-eqz v3, :return
+
+    invoke-virtual {v0}, Landroid/app/Activity;->getLayoutInflater()Landroid/view/LayoutInflater;
+    move-result-object v2
+    invoke-virtual {v2, v3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    move-result-object v3
+    if-eqz v3, :return
+    sput-object v3, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
+
+    const/4 v4, 0x1
+    invoke-virtual {v3, v4}, Landroid/view/View;->setClickable(Z)V
+    invoke-virtual {v3, v4}, Landroid/view/View;->setFocusable(Z)V
+    new-instance v4, Landroid/view/ViewGroup$LayoutParams;
+    const/4 v5, -0x1
+    invoke-direct {v4, v5, v5}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+    invoke-virtual {v1, v3, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v3}, Landroid/view/View;->bringToFront()V
+
+    :return
+    return-void
+.end method
+
+.method public static hideBootSplashNow()V
+    .locals 3
+
+    const/4 v0, 0x1
+    sput-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootComplete:Z
+    sget-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
+    if-eqz v0, :clear_overlay
+
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    move-result-object v1
+    instance-of v2, v1, Landroid/view/ViewGroup;
+    if-eqz v2, :clear_overlay
+    check-cast v1, Landroid/view/ViewGroup;
+    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    :clear_overlay
+    const/4 v0, 0x0
+    sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
+    return-void
+.end method
+
+.method public static isBootSplashComplete()Z
+    .locals 1
+
+    sget-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootComplete:Z
+    return v0
+.end method
+
 .method public static applyInitialRefreshRate(Landroid/app/Activity;)V
     .locals 10
 
@@ -121,6 +221,8 @@
     const/4 v0, 0x0
 
     sput-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBridgeAttached:Z
+    sput-boolean v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootComplete:Z
+    sput-object v0, Lcom/reactnativecommunity/webview/UIEnhancer;->sBootOverlay:Landroid/view/View;
 
     :try_start_0
     const-string v0, "NetMirrorSettings"

@@ -91,6 +91,46 @@
     return-void
 .end method
 
+.method public hideBootSplash()V
+    .locals 2
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+    if-eqz v0, :return
+    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$6;
+    invoke-direct {v1, p0}, Lcom/reactnativecommunity/webview/NetMirrorBridge$6;-><init>(Lcom/reactnativecommunity/webview/NetMirrorBridge;)V
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :return
+    return-void
+.end method
+
+.method public isBootSplashComplete()Z
+    .locals 1
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/UIEnhancer;->isBootSplashComplete()Z
+    move-result v0
+    return v0
+.end method
+
+.method public openDownloads()V
+    .locals 2
+    .annotation runtime Landroid/webkit/JavascriptInterface;
+    .end annotation
+
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
+    if-eqz v0, :return
+    new-instance v1, Lcom/reactnativecommunity/webview/NetMirrorBridge$7;
+    invoke-direct {v1, p0}, Lcom/reactnativecommunity/webview/NetMirrorBridge$7;-><init>(Lcom/reactnativecommunity/webview/NetMirrorBridge;)V
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :return
+    return-void
+.end method
+
 .method public enterVideoPlayer()V
     .locals 1
     .annotation runtime Landroid/webkit/JavascriptInterface;
