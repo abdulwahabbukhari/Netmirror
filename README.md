@@ -92,7 +92,7 @@
 
 | Feature / Specification | Details |
 | :--- | :--- |
-| **Package Identifier** | `app.netmirror.nmv2` |
+| **Package Identifier** | `app.harryflix.nmv2` |
 | **Maintainer** | [smartworldarafath](https://github.com/smartworldarafath) |
 | **Platform & SDK** | Android 7.0+ (Min SDK 24 / Target SDK 35 — Android 15) |
 | **Form Factors** | Android Phones, Tablets & Foldables (`<supports-screens>` + adaptive CSS) |

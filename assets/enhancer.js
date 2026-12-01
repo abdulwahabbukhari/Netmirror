@@ -3617,7 +3617,7 @@
             <div class="nm-spec-icon">${ICONS.pkg}</div>
             <div class="nm-item-text">
               <div class="nm-item-title">Package Name</div>
-              <div class="nm-item-subtitle">app.netmirror.nmv2</div>
+              <div class="nm-item-subtitle">app.harryflix.nmv2</div>
             </div>
             <div class="nm-item-vsep" style="margin-right:10px;margin-left:10px;"></div>
             <div class="nm-copy-btn" aria-label="Copy package name">${ICONS.copy}</div>
@@ -4255,7 +4255,7 @@
 
     // App Info Copy & Menu
     document.getElementById('nm-copy-pkg-row').addEventListener('click', function () {
-      copyToClipboard('app.netmirror.nmv2', 'Package name copied');
+      copyToClipboard('app.harryflix.nmv2', 'Package name copied');
     });
     document.getElementById('nm-info-menu-btn').addEventListener('click', function (e) {
       e.stopPropagation();
@@ -4264,7 +4264,7 @@
     document.getElementById('nm-info-copy-all').addEventListener('click', function () {
       closeDropdowns();
       copyToClipboard(
-        'Harry Flix v' + NM_VERSION + ' (Build ' + NM_BUILD + ' - ' + NM_CHANNEL + ')\nPackage: app.netmirror.nmv2\nTarget SDK: Android 15 (API 35)\nDeveloper: smartworldarafath',
+        'Harry Flix v' + NM_VERSION + ' (Build ' + NM_BUILD + ' - ' + NM_CHANNEL + ')\nPackage: app.harryflix.nmv2\nTarget SDK: Android 15 (API 35)\nDeveloper: smartworldarafath',
         'App details copied'
       );
     });
