@@ -709,13 +709,13 @@
       justify-content: center;
       height: 100%;
       width: 100%;
-      pointer-events: auto;
+      pointer-events: none;
       padding: 2px 0 0;
       margin: 0;
       border: 0;
       outline: 0;
       background: transparent;
-      cursor: pointer;
+      cursor: default;
     }
 
     .nm-dock-center-halo {
@@ -726,46 +726,18 @@
       background: radial-gradient(circle, rgba(229, 9, 20, 0.22) 0%, rgba(154, 5, 10, 0.08) 55%, transparent 75%);
     }
 
-    .nm-dock-live-icon {
+    .nm-dock-h-wrap {
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #d8e0eb;
-      margin-bottom: 3px;
-      transition: color 0.4s ease, filter 0.4s ease, transform 0.4s ease;
+      filter: drop-shadow(0 4px 14px rgba(229, 9, 20, 0.48));
     }
 
-    .nm-dock-live-icon svg {
-      width: 25px;
-      height: 25px;
+    .nm-dock-h-wrap svg {
+      width: 42px;
+      height: 45px;
       display: block;
-    }
-
-    .nm-dock-live-label {
-      color: #8c9bae;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      line-height: 1;
-      white-space: nowrap;
-      transition: color 0.4s ease, text-shadow 0.4s ease;
-    }
-
-    .nm-dock-item.active .nm-dock-live-icon {
-      color: #ff2a1f;
-      filter: drop-shadow(0 0 8px rgba(255, 42, 31, 0.65));
-      transform: translateY(-1px);
-    }
-
-    .nm-dock-item.active .nm-dock-live-label {
-      color: #ff2a1f;
-      text-shadow: 0 0 12px rgba(255, 42, 31, 0.5);
-    }
-
-    html.nm-theme-light .nm-dock-live-icon,
-    html.nm-theme-light .nm-dock-live-label {
-      color: #64748b;
     }
 
     /* ==========================================
@@ -5741,17 +5713,28 @@
         <span class="nm-dock-label">Series</span>
       </button>
 
-      <button type="button" data-section="3" class="nm-dock-center nm-dock-item" aria-label="Live TV">
+      <div class="nm-dock-center" role="img" aria-label="Harry Flix">
         <div class="nm-dock-center-halo"></div>
-        <div class="nm-dock-live-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="6" width="18" height="13" rx="2.5" />
-            <path d="m9 3 3 3 3-3" />
-            <path d="m10 10 5 2.5-5 2.5z" fill="currentColor" stroke="none" />
+        <div class="nm-dock-h-wrap" aria-hidden="true">
+          <svg viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="nmDockHGrad" x1="20" y1="10" x2="80" y2="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF3B1F" />
+                <stop offset="52%" stop-color="#E61414" />
+                <stop offset="100%" stop-color="#9A050A" />
+              </linearGradient>
+              <filter id="nmDockHShadow" x="10%" y="0%" width="80%" height="100%">
+                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.65" />
+              </filter>
+            </defs>
+            <circle cx="50" cy="55" r="39" fill="url(#nmDockHGrad)" opacity="0.14" />
+            <g filter="url(#nmDockHShadow)">
+              <path d="M25 18 V92 M75 18 V92 M25 55 H75" stroke="url(#nmDockHGrad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M29 23 V48 M29 63 V87 M71 23 V48 M71 63 V87 M34 55 H66" stroke="#FF806E" stroke-width="1.2" stroke-opacity="0.48" stroke-linecap="round" />
+            </g>
           </svg>
         </div>
-        <span class="nm-dock-live-label">Live TV</span>
-      </button>
+      </div>
 
       <button type="button" data-section="2" class="nm-dock-item" aria-label="Movies">
         <div class="nm-dock-icon">
@@ -5785,10 +5768,6 @@
         const sec = Number(btn.getAttribute('data-section'));
         if (sec === 4) {
           openProfileScreen();
-          return;
-        }
-        if (sec === 3) {
-          openLiveTVScreen();
           return;
         }
         if (window.__NM_LIVE_TV_OPEN__) closeLiveTVScreen();
@@ -6121,28 +6100,8 @@
     setupSiteIntegrations();
   };
 
-  function hasCompletedBootForSession() {
-    try {
-      return window.sessionStorage.getItem('hf_boot_complete') === '1';
-    } catch (e) {
-      return false;
-    }
-  }
-
   function startBootSplash() {
-    if (window.__NM_BOOT_COMPLETED__ || hasCompletedBootForSession()) {
-      window.__NM_BOOT_COMPLETED__ = true;
-      return;
-    }
-    if (!window.__NM_BOOT_STARTED_AT__) {
-      try {
-        const storedStart = Number(window.sessionStorage.getItem('hf_boot_started_at'));
-        window.__NM_BOOT_STARTED_AT__ = storedStart > 0 ? storedStart : Date.now();
-        window.sessionStorage.setItem('hf_boot_started_at', String(window.__NM_BOOT_STARTED_AT__));
-      } catch (e) {
-        window.__NM_BOOT_STARTED_AT__ = Date.now();
-      }
-    }
+    if (window.__NM_BOOT_COMPLETED__) return;
     if (document.getElementById('nm-boot-splash') || !document.documentElement) return;
     const splash = document.createElement('div');
     splash.id = 'nm-boot-splash';
@@ -6166,8 +6125,8 @@
 
   function releaseBootSplashWhenReady() {
     if (!window.__NM_BOOT_UI_READY__ || window.__NM_BOOT_COMPLETED__) return;
-    const startedAt = Number(window.__NM_BOOT_STARTED_AT__) || Date.now();
-    const remaining = Math.max(0, 5000 - (Date.now() - startedAt));
+    const readyAt = Number(window.__NM_BOOT_READY_AT__) || Date.now();
+    const remaining = Math.max(0, 5000 - (Date.now() - readyAt));
     if (remaining > 0) {
       clearTimeout(window.__NM_BOOT_RELEASE_TIMER__);
       window.__NM_BOOT_RELEASE_TIMER__ = setTimeout(releaseBootSplashWhenReady, remaining);
@@ -6175,10 +6134,6 @@
     }
 
     window.__NM_BOOT_COMPLETED__ = true;
-    try {
-      window.sessionStorage.setItem('hf_boot_complete', '1');
-      window.sessionStorage.removeItem('hf_boot_started_at');
-    } catch (e) {}
     const splash = document.getElementById('nm-boot-splash');
     if (splash) {
       splash.classList.add('nm-boot-splash-exit');
@@ -6203,8 +6158,7 @@
     createFloatingDock();
     if (!document.getElementById('nm-floating-dock') || !document.getElementById('nm-settings-screen')) return;
 
-    if (window.__NM_BOOT_COMPLETED__ || hasCompletedBootForSession()) {
-      window.__NM_BOOT_COMPLETED__ = true;
+    if (window.__NM_BOOT_COMPLETED__) {
       if (window.__NM_BOOT_OBSERVER__) {
         window.__NM_BOOT_OBSERVER__.disconnect();
         window.__NM_BOOT_OBSERVER__ = null;
@@ -6212,7 +6166,10 @@
       return;
     }
 
-    window.__NM_BOOT_UI_READY__ = true;
+    if (!window.__NM_BOOT_UI_READY__) {
+      window.__NM_BOOT_UI_READY__ = true;
+      window.__NM_BOOT_READY_AT__ = Date.now();
+    }
     if (window.__NM_BOOT_OBSERVER__) {
       window.__NM_BOOT_OBSERVER__.disconnect();
       window.__NM_BOOT_OBSERVER__ = null;
