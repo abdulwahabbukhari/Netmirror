@@ -1,7 +1,7 @@
 /**
- * NetMirror Native UI, Theme, Library & Motion Engine v3.5.5 (Beta 2)
+ * Harry Flix Native UI, Theme, Library & Motion Engine v3.5.5 (Beta 2)
  * - Authoritative Android Native Back Gesture & Overlay Stack
- * - Animated Icon-Origin Profile Popup ("Netmirror Activated Successfully")
+ * - Animated Icon-Origin Profile Popup ("Harry Flix Activated Successfully")
  * - Tri-Mode Theme Engine + Follow System (Grey Dark, AMOLED Dark, Light Mode)
  * - Nested Settings + Beta Testing + Advanced (Screen Refresh Rate & System Intensity Blur/Liquid Glass)
  * - Smooth Sliding Tab Pill, Animated Like/Save Red Fills & Transparent-Blur Seasons Popup
@@ -13,6 +13,7 @@
   const NM_VERSION = '3.5.5';
   const NM_BUILD = 355;
   const NM_CHANNEL = 'Beta 2';
+  const NM_HARRY_FLIX_ICON_URI = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="hf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff243b"/><stop offset=".56" stop-color="#ed174f"/><stop offset="1" stop-color="#a331ff"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter></defs><rect width="512" height="512" rx="92" fill="#101317"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="58" stroke-linecap="square" filter="url(#glow)" opacity=".8"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="48" stroke-linecap="square"/><path d="M160 111v111m0 72v108m192-300v108m0 72v120" fill="none" stroke="#ff9aad" stroke-opacity=".44" stroke-width="3"/></svg>');
   const NM_APP_ICON_URI = 'data:image/jpeg;base64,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';
 
   // ==========================================
@@ -2818,10 +2819,11 @@
       loader.id = 'nm-seamless-loader';
       loader.innerHTML = `
         <svg class="nm-logo-glow" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M26 15V85L74 15V85" stroke="#E50914" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs><linearGradient id="hf-loader-gradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff243b"/><stop offset=".56" stop-color="#ed174f"/><stop offset="1" stop-color="#a331ff"/></linearGradient></defs>
+          <path d="M29 16V84M71 16V84M29 50H71" stroke="url(#hf-loader-gradient)" stroke-width="12" stroke-linecap="square"/>
         </svg>
         <div class="nm-progress-bar"><div class="nm-progress-fill"></div></div>
-        <div class="nm-loader-text">Loading NetMirror v${NM_VERSION}</div>
+        <div class="nm-loader-text">Loading Harry Flix v${NM_VERSION}</div>
       `;
       document.body.appendChild(loader);
     }
@@ -2878,9 +2880,9 @@
       <div id="nm-profile-card">
         <button type="button" id="nm-profile-close" aria-label="Close">✕</button>
         <div class="nm-app-icon-box" style="width:82px;height:82px;border-radius:20px;margin-bottom:16px;">
-          <img src="${NM_APP_ICON_URI}" alt="NetMirror" />
+          <img src="${NM_HARRY_FLIX_ICON_URI}" alt="Harry Flix" />
         </div>
-        <div id="nm-profile-title">Netmirror Activated Successfully</div>
+        <div id="nm-profile-title">Harry Flix Activated Successfully</div>
         <div id="nm-profile-sub">✓ Active • v${NM_VERSION} (${NM_CHANNEL})</div>
       </div>
     `;
@@ -3600,9 +3602,9 @@
       <div class="nm-content">
         <div class="nm-info-hero">
           <div class="nm-app-icon-box">
-            <img src="${NM_APP_ICON_URI}" alt="NetMirror Icon" />
+            <img src="${NM_HARRY_FLIX_ICON_URI}" alt="Harry Flix Icon" />
           </div>
-          <div class="nm-info-name">NetMirror</div>
+          <div class="nm-info-name">Harry Flix</div>
           <div class="nm-info-ver-row">
             <span class="nm-info-ver-text">Version ${NM_VERSION} (Build ${NM_BUILD})</span>
             <span class="nm-pill-badge">✓ ${NM_CHANNEL}</span>
@@ -3655,7 +3657,7 @@
             <div class="nm-upd-circle ok">${ICONS.check}</div>
             <div class="nm-item-text">
               <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span class="nm-item-title" style="margin-bottom:0;">NetMirror v${NM_VERSION}</span>
+                <span class="nm-item-title" style="margin-bottom:0;">Harry Flix v${NM_VERSION}</span>
                 <span class="nm-pill-badge green">✓ Installed</span>
               </div>
               <div class="nm-item-subtitle" id="nm-installed-sub" style="margin-top:4px;">Currently active build on this device${sizeText}</div>
@@ -4262,7 +4264,7 @@
     document.getElementById('nm-info-copy-all').addEventListener('click', function () {
       closeDropdowns();
       copyToClipboard(
-        'NetMirror v' + NM_VERSION + ' (Build ' + NM_BUILD + ' - ' + NM_CHANNEL + ')\nPackage: app.netmirror.nmv2\nTarget SDK: Android 15 (API 35)\nDeveloper: smartworldarafath',
+        'Harry Flix v' + NM_VERSION + ' (Build ' + NM_BUILD + ' - ' + NM_CHANNEL + ')\nPackage: app.netmirror.nmv2\nTarget SDK: Android 15 (API 35)\nDeveloper: smartworldarafath',
         'App details copied'
       );
     });
@@ -4756,8 +4758,8 @@
         e.stopPropagation();
         const item = getModalCurrentItem();
         const shareMsg = item
-          ? 'Watch "' + item.title + '" on NetMirror: https://net52.cc/mobile/home'
-          : 'Watch on NetMirror: https://net52.cc/mobile/home';
+          ? 'Watch "' + item.title + '" on Harry Flix: https://net52.cc/mobile/home'
+          : 'Watch on Harry Flix: https://net52.cc/mobile/home';
         if (window.NetMirrorNative && window.NetMirrorNative.shareText) {
           window.NetMirrorNative.shareText(shareMsg);
         } else {
