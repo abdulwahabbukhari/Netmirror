@@ -704,11 +704,18 @@
       position: relative;
       z-index: 10;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       height: 100%;
       width: 100%;
-      pointer-events: none;
+      pointer-events: auto;
+      padding: 2px 0 0;
+      margin: 0;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      cursor: pointer;
     }
 
     .nm-dock-center-halo {
@@ -719,18 +726,46 @@
       background: radial-gradient(circle, rgba(229, 9, 20, 0.22) 0%, rgba(154, 5, 10, 0.08) 55%, transparent 75%);
     }
 
-    .nm-dock-n-wrap {
+    .nm-dock-live-icon {
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      filter: drop-shadow(0 4px 14px rgba(229, 9, 20, 0.45));
+      color: #d8e0eb;
+      margin-bottom: 3px;
+      transition: color 0.4s ease, filter 0.4s ease, transform 0.4s ease;
     }
 
-    .nm-dock-n-wrap svg {
-      width: 42px;
-      height: 45px;
+    .nm-dock-live-icon svg {
+      width: 25px;
+      height: 25px;
       display: block;
+    }
+
+    .nm-dock-live-label {
+      color: #8c9bae;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1;
+      white-space: nowrap;
+      transition: color 0.4s ease, text-shadow 0.4s ease;
+    }
+
+    .nm-dock-item.active .nm-dock-live-icon {
+      color: #ff2a1f;
+      filter: drop-shadow(0 0 8px rgba(255, 42, 31, 0.65));
+      transform: translateY(-1px);
+    }
+
+    .nm-dock-item.active .nm-dock-live-label {
+      color: #ff2a1f;
+      text-shadow: 0 0 12px rgba(255, 42, 31, 0.5);
+    }
+
+    html.nm-theme-light .nm-dock-live-icon,
+    html.nm-theme-light .nm-dock-live-label {
+      color: #64748b;
     }
 
     /* ==========================================
@@ -1169,6 +1204,315 @@
       color: var(--nm-subtext);
       line-height: 1.35;
       word-break: break-word;
+    }
+
+    .nm-profile-summary {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 18px;
+      margin: 12px 0 6px;
+      border: 1px solid var(--nm-border);
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(229, 9, 20, 0.16), var(--nm-card-glass) 58%);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    }
+    .nm-profile-avatar {
+      width: 54px;
+      height: 54px;
+      flex: 0 0 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      color: #fff;
+      font-size: 24px;
+      font-weight: 900;
+      background: linear-gradient(135deg, #ff3b4e, #9d1ce0);
+      box-shadow: 0 6px 20px rgba(229, 9, 20, 0.32);
+    }
+    .nm-profile-summary .nm-item-text {
+      flex: 1;
+    }
+    .nm-profile-summary .nm-item-title {
+      font-size: 18px;
+    }
+    .nm-profile-plan-card {
+      padding: 17px;
+      border: 1px solid var(--nm-border);
+      border-radius: 22px;
+      background: var(--nm-card-glass);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
+    }
+    .nm-profile-plan-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .nm-profile-plan-label {
+      color: var(--nm-subtext);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .nm-profile-plan-name {
+      color: var(--nm-text);
+      font-size: 19px;
+      font-weight: 750;
+      margin-bottom: 14px;
+    }
+    .nm-profile-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .nm-profile-stat {
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid var(--nm-divider);
+      border-radius: 15px;
+      background: var(--nm-card);
+    }
+    .nm-profile-stat-label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--nm-subtext);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .nm-profile-stat-value {
+      color: var(--nm-text);
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .nm-profile-empty {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 17px;
+      border: 1px solid var(--nm-border);
+      border-radius: 22px;
+      background: var(--nm-card-glass);
+    }
+    .nm-profile-empty-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 46px;
+      color: #fff;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+    }
+    .nm-profile-empty-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+    .nm-profile-empty-title {
+      color: var(--nm-text);
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .nm-profile-empty-copy {
+      color: var(--nm-subtext);
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    .nm-live-hero {
+      padding: 14px;
+      margin: 12px 0 22px;
+      border: 1px solid var(--nm-border);
+      border-radius: 24px;
+      background: var(--nm-card-glass);
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.20);
+    }
+    .nm-live-stage {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      min-height: 170px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background:
+        radial-gradient(circle at 50% 40%, rgba(229, 9, 20, 0.26), transparent 38%),
+        linear-gradient(135deg, #17171c, #090a0e 72%);
+      text-align: center;
+    }
+    .nm-live-stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.035) 50%, transparent 80%);
+    }
+    .nm-live-stage-icon {
+      display: grid;
+      place-items: center;
+      width: 56px;
+      height: 56px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 18px;
+      color: #fff;
+      background: linear-gradient(135deg, #ff3345, #a51fff);
+      box-shadow: 0 8px 24px rgba(229, 9, 20, 0.28);
+    }
+    .nm-live-stage-icon svg {
+      width: 27px;
+      height: 27px;
+    }
+    .nm-live-stage-title {
+      position: relative;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .nm-live-stage-copy {
+      position: relative;
+      margin-top: 5px;
+      color: #aeb8c6;
+      font-size: 12px;
+    }
+    .nm-live-channel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .nm-live-channel-card {
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 11px;
+      border: 1px solid var(--nm-border);
+      border-radius: 17px;
+      background: var(--nm-card-glass);
+      color: var(--nm-text);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+    .nm-live-channel-card:active {
+      transform: scale(0.97);
+      background: var(--nm-surface-2);
+    }
+    .nm-live-channel-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+      border-radius: 13px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      background: linear-gradient(135deg, #e50914, #6d28d9);
+    }
+    .nm-live-channel-copy {
+      min-width: 0;
+    }
+    .nm-live-channel-name {
+      overflow: hidden;
+      color: var(--nm-text);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .nm-live-channel-state {
+      margin-top: 4px;
+      color: var(--nm-subtext);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    #nm-boot-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483647;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: #f5f5f7;
+      background:
+        radial-gradient(circle at 50% 44%, rgba(229, 9, 20, 0.22), transparent 36%),
+        radial-gradient(circle at 72% 76%, rgba(132, 36, 194, 0.14), transparent 42%),
+        #08090d;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 280ms ease, visibility 0s linear 280ms;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    #nm-boot-splash.nm-boot-splash-exit {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .nm-boot-mark {
+      display: grid;
+      place-items: center;
+      width: 94px;
+      height: 94px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 28px;
+      color: #fff;
+      font-size: 55px;
+      font-weight: 950;
+      line-height: 1;
+      background: linear-gradient(135deg, #ff3347, #e70d44 56%, #8c22dc);
+      box-shadow: 0 14px 46px rgba(229, 9, 20, 0.34);
+      animation: nmBootMarkPulse 1.3s ease-in-out infinite alternate;
+    }
+    .nm-boot-name {
+      color: #fff;
+      font-size: 22px;
+      font-weight: 850;
+      letter-spacing: 0.18em;
+      text-indent: 0.18em;
+    }
+    .nm-boot-progress {
+      width: 150px;
+      height: 3px;
+      overflow: hidden;
+      margin-top: 34px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+    }
+    .nm-boot-progress span {
+      display: block;
+      width: 42%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #ff3347, #bb35f0);
+      animation: nmBootProgress 1.35s ease-in-out infinite;
+    }
+    .nm-boot-status {
+      margin-top: 14px;
+      color: #9ba4b2;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    @keyframes nmBootMarkPulse {
+      from { transform: scale(0.96); filter: brightness(0.9); }
+      to { transform: scale(1.04); filter: brightness(1.18); }
+    }
+    @keyframes nmBootProgress {
+      0% { transform: translateX(-115%); }
+      100% { transform: translateX(260%); }
     }
 
     .nm-chevron {
@@ -2958,6 +3302,18 @@
     setTimeout(cleanup, 380);
   }
 
+  function openProfileScreen() {
+    if (window.__NM_LIVE_TV_OPEN__) {
+      closeLiveTVScreen();
+    }
+    createSettingsDOM();
+    const profileScreen = document.getElementById('nm-settings-screen');
+    if (!profileScreen) return;
+    profileScreen.classList.add('active');
+    window.__NM_SETTINGS_OPEN__ = true;
+    updateDockIndicator(4);
+  }
+
   function setupProfileClickHook() {
     if (window.__NM_PROFILE_HOOKED__) return;
     window.__NM_PROFILE_HOOKED__ = true;
@@ -2967,7 +3323,7 @@
       e.preventDefault();
       e.stopPropagation();
       if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
-      openProfilePopup();
+      openProfileScreen();
     }, true);
   }
 
@@ -3249,18 +3605,61 @@
       : '';
     const sizeText = apkSize ? ' • ' + apkSize : '';
 
-    // Main Settings Screen (Matches photo_1_2026-11-28_22-13-26.jpg + requested section order)
+    // Profile screen keeps the existing settings controls underneath the account summary.
     const settingsDiv = document.createElement('div');
     settingsDiv.id = 'nm-settings-screen';
     settingsDiv.innerHTML = `
       <div class="nm-settings-topbar">
-        <div class="nm-settings-title-lg">Settings</div>
-        <button type="button" class="nm-top-icon-btn" id="nm-settings-search-btn" aria-label="Search Settings">${ICONS.search}</button>
+        <div class="nm-settings-title-lg">Profile</div>
+        <button type="button" class="nm-top-icon-btn" id="nm-settings-search-btn" aria-label="Search Profile and Settings">${ICONS.search}</button>
       </div>
       <div class="nm-search-bar-wrap" id="nm-settings-search-wrap">
-        <input type="search" class="nm-search-input" id="nm-settings-search-input" placeholder="Search settings...">
+        <input type="search" class="nm-search-input" id="nm-settings-search-input" placeholder="Search profile and settings...">
       </div>
       <div class="nm-content" id="nm-settings-content">
+        <div class="nm-profile-summary">
+          <div class="nm-profile-avatar" aria-hidden="true">H</div>
+          <div class="nm-item-text">
+            <div class="nm-item-title">Harry Flix</div>
+            <div class="nm-item-subtitle">Guest profile · Account sign-in is not connected</div>
+          </div>
+          <span class="nm-pill-badge">Guest</span>
+        </div>
+
+        <div class="nm-section-title" data-sec="plan">My Plan</div>
+        <div class="nm-profile-plan-card" data-sec="plan">
+          <div class="nm-profile-plan-head">
+            <span class="nm-profile-plan-label">Subscription</span>
+            <span class="nm-pill-badge">Not connected</span>
+          </div>
+          <div class="nm-profile-plan-name">Plan details will appear here</div>
+          <div class="nm-profile-metrics">
+            <div class="nm-profile-stat">
+              <span class="nm-profile-stat-label">Current plan</span>
+              <span class="nm-profile-stat-value">—</span>
+            </div>
+            <div class="nm-profile-stat">
+              <span class="nm-profile-stat-label">Expires</span>
+              <span class="nm-profile-stat-value">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nm-section-title" data-sec="downloads">Downloads</div>
+        <div class="nm-profile-empty" data-sec="downloads">
+          <div class="nm-profile-empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M5 19h14" />
+            </svg>
+          </div>
+          <div>
+            <div class="nm-profile-empty-title">No downloads yet</div>
+            <div class="nm-profile-empty-copy">Offline titles will appear here when download support is connected.</div>
+          </div>
+        </div>
+
         <div class="nm-section-title" data-sec="library">Library &amp; Personalization</div>
         <div class="nm-card-group" data-sec="library">
           <div class="nm-item" id="nm-btn-library-hub" data-keywords="history likes saved library watch my list">
@@ -5223,6 +5622,91 @@
     });
   }
 
+  function createLiveTVScreenDOM() {
+    if (!document.body || document.getElementById('nm-live-tv-screen')) return;
+    const screen = document.createElement('div');
+    screen.id = 'nm-live-tv-screen';
+    screen.className = 'nm-subpage';
+    const channels = [
+      { name: 'HUM TV', mark: 'H' },
+      { name: 'ARY News', mark: 'ARY' },
+      { name: 'Geo Entertainment', mark: 'G' },
+      { name: 'Dunya News', mark: 'D' },
+      { name: 'Samaa News', mark: 'S' },
+      { name: 'BOL Entertainment', mark: 'B' },
+      { name: 'KTN News', mark: 'K' },
+      { name: 'Colors HD', mark: 'C' }
+    ];
+    screen.innerHTML = `
+      <div class="nm-sub-header">
+        <div class="nm-sub-left">
+          <button type="button" class="nm-sub-back nm-live-back" aria-label="Back">${ICONS.chevLeft}</button>
+          <div class="nm-sub-title">Live TV</div>
+        </div>
+        <span class="nm-pill-badge">Preview</span>
+      </div>
+      <div class="nm-content">
+        <div class="nm-live-hero">
+          <div class="nm-live-stage">
+            <div class="nm-live-stage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="6" width="18" height="13" rx="2.5" />
+                <path d="m9 3 3 3 3-3" />
+                <path d="m10 10 5 2.5-5 2.5z" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="nm-live-stage-title">Live TV preview</div>
+            <div class="nm-live-stage-copy">Player and channel service will be connected later.</div>
+          </div>
+        </div>
+        <div class="nm-section-title">Channels · Coming soon</div>
+        <div class="nm-live-channel-grid">
+          ${channels.map(function (channel) {
+            return `
+              <button type="button" class="nm-live-channel-card" aria-label="${channel.name}, coming soon">
+                <span class="nm-live-channel-mark">${channel.mark}</span>
+                <span class="nm-live-channel-copy">
+                  <span class="nm-live-channel-name">${channel.name}</span>
+                  <span class="nm-live-channel-state">Coming soon</span>
+                </span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+    document.body.appendChild(screen);
+    screen.querySelector('.nm-live-back').addEventListener('click', closeLiveTVScreen);
+    screen.querySelectorAll('.nm-live-channel-card').forEach(function (button) {
+      button.addEventListener('click', function () {
+        showToast('Live TV channels will be connected later.');
+      });
+    });
+  }
+
+  function openLiveTVScreen() {
+    if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
+      window.__NM_CLOSE_SETTINGS__();
+    }
+    const profilePopup = document.getElementById('nm-profile-pop');
+    if (profilePopup && profilePopup.classList.contains('visible')) {
+      closeProfilePopup();
+    }
+    createLiveTVScreenDOM();
+    const screen = document.getElementById('nm-live-tv-screen');
+    if (!screen) return;
+    screen.classList.add('active');
+    window.__NM_LIVE_TV_OPEN__ = true;
+    updateDockIndicator(3);
+  }
+
+  function closeLiveTVScreen() {
+    const screen = document.getElementById('nm-live-tv-screen');
+    if (screen) screen.classList.remove('active');
+    window.__NM_LIVE_TV_OPEN__ = false;
+    updateDockIndicator(getRouteSectionIndex());
+  }
+
   function createFloatingDock() {
     if (!document.body || document.getElementById('nm-floating-dock')) return;
     if (!document.querySelector('.bottom-navigation-container')) return;
@@ -5257,48 +5741,17 @@
         <span class="nm-dock-label">Series</span>
       </button>
 
-      <div class="nm-dock-center">
+      <button type="button" data-section="3" class="nm-dock-center nm-dock-item" aria-label="Live TV">
         <div class="nm-dock-center-halo"></div>
-        <div class="nm-dock-n-wrap">
-          <svg viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="nmDockLeftGrad" x1="18" y1="12" x2="38" y2="98" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#FF3B1F" />
-                <stop offset="50%" stop-color="#E61414" />
-                <stop offset="100%" stop-color="#9A050A" />
-              </linearGradient>
-              <linearGradient id="nmDockRightGrad" x1="72" y1="10" x2="76" y2="96" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#9319E8" />
-                <stop offset="28%" stop-color="#D91686" />
-                <stop offset="65%" stop-color="#FF1E38" />
-                <stop offset="100%" stop-color="#FF2E1F" />
-              </linearGradient>
-              <linearGradient id="nmDockDiagGrad" x1="25" y1="12" x2="78" y2="98" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#FF381C" />
-                <stop offset="45%" stop-color="#FF1E1E" />
-                <stop offset="85%" stop-color="#E60B19" />
-                <stop offset="100%" stop-color="#FF3B1F" />
-              </linearGradient>
-              <filter id="nmDockDiagShadow" x="10%" y="0%" width="80%" height="100%">
-                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.65" />
-              </filter>
-            </defs>
-            <circle cx="50" cy="55" r="39" fill="url(#nmDockLeftGrad)" opacity="0.16" />
-            <path d="M18 32 C18 16, 26 12, 39 12 L39 98 C27 98, 18 93, 18 82 Z" fill="url(#nmDockLeftGrad)" />
-            <path d="M23 22 V92 M27 16 V95 M31 14 V96 M35 13 V97" stroke="#FF735C" stroke-width="0.9" stroke-opacity="0.35" />
-            <path d="M61 12 L82 12 C82 12, 82 68, 82 82 C82 93, 75 98, 61 98 Z" fill="url(#nmDockRightGrad)" />
-            <path d="M65 13 V96 M69 13 V96 M73 13 V94 M77 13 V89" stroke="#FF85D0" stroke-width="0.9" stroke-opacity="0.35" />
-            <path d="M61 12.8 L82 12.8" stroke="#C86BFF" stroke-width="1.6" stroke-linecap="round" />
-            <g filter="url(#nmDockDiagShadow)">
-              <path d="M21 19 C25 12, 33 12, 39 12 L79 89 C82 95, 75 98, 61 98 L21 19 Z" fill="url(#nmDockDiagGrad)" />
-              <path d="M26 16 L66 95" stroke="#FF8D7A" stroke-width="1.2" stroke-opacity="0.5" />
-              <path d="M30 14 L70 95" stroke="#FF6B57" stroke-width="1.1" stroke-opacity="0.45" />
-              <path d="M34 13 L74 93" stroke="#FFB2A6" stroke-width="1.3" stroke-opacity="0.55" />
-              <path d="M37 13 L77 90" stroke="#7A0308" stroke-width="1" stroke-opacity="0.4" />
-            </g>
+        <div class="nm-dock-live-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="6" width="18" height="13" rx="2.5" />
+            <path d="m9 3 3 3 3-3" />
+            <path d="m10 10 5 2.5-5 2.5z" fill="currentColor" stroke="none" />
           </svg>
         </div>
-      </div>
+        <span class="nm-dock-live-label">Live TV</span>
+      </button>
 
       <button type="button" data-section="2" class="nm-dock-item" aria-label="Movies">
         <div class="nm-dock-icon">
@@ -5313,14 +5766,14 @@
         <span class="nm-dock-label">Movies</span>
       </button>
 
-      <button type="button" data-section="3" class="nm-dock-item" aria-label="Setting">
+      <button type="button" data-section="4" class="nm-dock-item" aria-label="Profile">
         <div class="nm-dock-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3" />
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5" />
+            <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
           </svg>
         </div>
-        <span class="nm-dock-label">Setting</span>
+        <span class="nm-dock-label">Profile</span>
       </button>
     `;
     document.body.appendChild(dock);
@@ -5330,16 +5783,15 @@
         e.preventDefault();
         e.stopPropagation();
         const sec = Number(btn.getAttribute('data-section'));
-        if (sec === 3) {
-          createSettingsDOM();
-          const settingsScreen = document.getElementById('nm-settings-screen');
-          if (settingsScreen) {
-            settingsScreen.classList.add('active');
-            window.__NM_SETTINGS_OPEN__ = true;
-          }
-          updateDockIndicator(3);
+        if (sec === 4) {
+          openProfileScreen();
           return;
         }
+        if (sec === 3) {
+          openLiveTVScreen();
+          return;
+        }
+        if (window.__NM_LIVE_TV_OPEN__) closeLiveTVScreen();
         if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
           window.__NM_CLOSE_SETTINGS__();
         }
@@ -5349,7 +5801,7 @@
     });
 
     requestAnimationFrame(function () {
-      updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+      updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 4 : (window.__NM_LIVE_TV_OPEN__ ? 3 : getRouteSectionIndex()));
     });
   }
 
@@ -5358,7 +5810,7 @@
     window.__NM_NAV_HOOKED__ = true;
 
     window.addEventListener('resize', function () {
-      const idx = window.__NM_SETTINGS_OPEN__ ? 3 : (typeof window.__NM_DOCK_SECTION__ === 'number' ? window.__NM_DOCK_SECTION__ : getRouteSectionIndex());
+      const idx = window.__NM_SETTINGS_OPEN__ ? 4 : (window.__NM_LIVE_TV_OPEN__ ? 3 : (typeof window.__NM_DOCK_SECTION__ === 'number' ? window.__NM_DOCK_SECTION__ : getRouteSectionIndex()));
       updateDockIndicator(idx);
     });
 
@@ -5371,13 +5823,7 @@
         e.stopPropagation();
         if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
 
-        createSettingsDOM();
-        const settingsScreen = document.getElementById('nm-settings-screen');
-        if (settingsScreen) {
-          settingsScreen.classList.add('active');
-          window.__NM_SETTINGS_OPEN__ = true;
-        }
-        updateDockIndicator(3);
+        openProfileScreen();
         return;
       }
 
@@ -5390,6 +5836,7 @@
       e.preventDefault();
       e.stopPropagation();
 
+      if (window.__NM_LIVE_TV_OPEN__) closeLiveTVScreen();
       if (window.__NM_SETTINGS_OPEN__ && typeof window.__NM_CLOSE_SETTINGS__ === 'function') {
         window.__NM_CLOSE_SETTINGS__();
       }
@@ -5514,7 +5961,7 @@
         if (dock) {
           dock.style.removeProperty('display');
           requestAnimationFrame(function () {
-            updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+            updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 4 : (window.__NM_LIVE_TV_OPEN__ ? 3 : getRouteSectionIndex()));
           });
         }
       }
@@ -5548,6 +5995,13 @@
     const profilePop = document.getElementById('nm-profile-pop');
     if (profilePop && profilePop.classList.contains('visible')) {
       closeProfilePopup();
+      return true;
+    }
+
+    // Live TV is a top-level overlay, so close it before checking nested profile pages.
+    const liveTVScreen = document.getElementById('nm-live-tv-screen');
+    if (liveTVScreen && liveTVScreen.classList.contains('active')) {
+      closeLiveTVScreen();
       return true;
     }
 
@@ -5596,7 +6050,7 @@
       if (dock) {
         dock.style.removeProperty('display');
         requestAnimationFrame(function () {
-          updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 3 : getRouteSectionIndex());
+          updateDockIndicator(window.__NM_SETTINGS_OPEN__ ? 4 : (window.__NM_LIVE_TV_OPEN__ ? 3 : getRouteSectionIndex()));
         });
       }
       return true;
@@ -5667,10 +6121,118 @@
     setupSiteIntegrations();
   };
 
+  function hasCompletedBootForSession() {
+    try {
+      return window.sessionStorage.getItem('hf_boot_complete') === '1';
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function startBootSplash() {
+    if (window.__NM_BOOT_COMPLETED__ || hasCompletedBootForSession()) {
+      window.__NM_BOOT_COMPLETED__ = true;
+      return;
+    }
+    if (!window.__NM_BOOT_STARTED_AT__) {
+      try {
+        const storedStart = Number(window.sessionStorage.getItem('hf_boot_started_at'));
+        window.__NM_BOOT_STARTED_AT__ = storedStart > 0 ? storedStart : Date.now();
+        window.sessionStorage.setItem('hf_boot_started_at', String(window.__NM_BOOT_STARTED_AT__));
+      } catch (e) {
+        window.__NM_BOOT_STARTED_AT__ = Date.now();
+      }
+    }
+    if (document.getElementById('nm-boot-splash') || !document.documentElement) return;
+    const splash = document.createElement('div');
+    splash.id = 'nm-boot-splash';
+    splash.setAttribute('role', 'status');
+    splash.setAttribute('aria-live', 'polite');
+    splash.setAttribute('aria-label', 'Harry Flix loading');
+    splash.innerHTML = `
+      <div class="nm-boot-mark" aria-hidden="true">H</div>
+      <div class="nm-boot-name">HARRY FLIX</div>
+      <div class="nm-boot-progress" aria-hidden="true"><span></span></div>
+      <div class="nm-boot-status" id="nm-boot-status">Getting things ready</div>
+    `;
+    (document.body || document.documentElement).appendChild(splash);
+    setTimeout(function () {
+      const status = document.getElementById('nm-boot-status');
+      if (status && !window.__NM_BOOT_UI_READY__) {
+        status.textContent = 'Still connecting to the service…';
+      }
+    }, 7500);
+  }
+
+  function releaseBootSplashWhenReady() {
+    if (!window.__NM_BOOT_UI_READY__ || window.__NM_BOOT_COMPLETED__) return;
+    const startedAt = Number(window.__NM_BOOT_STARTED_AT__) || Date.now();
+    const remaining = Math.max(0, 5000 - (Date.now() - startedAt));
+    if (remaining > 0) {
+      clearTimeout(window.__NM_BOOT_RELEASE_TIMER__);
+      window.__NM_BOOT_RELEASE_TIMER__ = setTimeout(releaseBootSplashWhenReady, remaining);
+      return;
+    }
+
+    window.__NM_BOOT_COMPLETED__ = true;
+    try {
+      window.sessionStorage.setItem('hf_boot_complete', '1');
+      window.sessionStorage.removeItem('hf_boot_started_at');
+    } catch (e) {}
+    const splash = document.getElementById('nm-boot-splash');
+    if (splash) {
+      splash.classList.add('nm-boot-splash-exit');
+      setTimeout(function () { splash.remove(); }, 300);
+    }
+    if (window.__NM_BOOT_OBSERVER__) {
+      window.__NM_BOOT_OBSERVER__.disconnect();
+      window.__NM_BOOT_OBSERVER__ = null;
+    }
+  }
+
+  function tryCompleteBootWhenUiExists() {
+    if (!document.body) return;
+    createSettingsDOM();
+    setupProfileClickHook();
+    setupBottomNav();
+    if (!document.querySelector('.bottom-navigation-container')) return;
+    const mainContent = document.querySelector('.tray-container') ||
+                        document.querySelector('#main') ||
+                        document.querySelector('.content');
+    if (!mainContent || !mainContent.children.length) return;
+    createFloatingDock();
+    if (!document.getElementById('nm-floating-dock') || !document.getElementById('nm-settings-screen')) return;
+
+    if (window.__NM_BOOT_COMPLETED__ || hasCompletedBootForSession()) {
+      window.__NM_BOOT_COMPLETED__ = true;
+      if (window.__NM_BOOT_OBSERVER__) {
+        window.__NM_BOOT_OBSERVER__.disconnect();
+        window.__NM_BOOT_OBSERVER__ = null;
+      }
+      return;
+    }
+
+    window.__NM_BOOT_UI_READY__ = true;
+    if (window.__NM_BOOT_OBSERVER__) {
+      window.__NM_BOOT_OBSERVER__.disconnect();
+      window.__NM_BOOT_OBSERVER__ = null;
+    }
+    releaseBootSplashWhenReady();
+  }
+
+  function watchBootUiReadiness() {
+    if (document.documentElement && !window.__NM_BOOT_OBSERVER__ && typeof MutationObserver !== 'undefined') {
+      window.__NM_BOOT_OBSERVER__ = new MutationObserver(tryCompleteBootWhenUiExists);
+      window.__NM_BOOT_OBSERVER__.observe(document.documentElement, { childList: true, subtree: true });
+    }
+    tryCompleteBootWhenUiExists();
+  }
+
   // ==========================================
   // 12. INITIALIZATION
   // ==========================================
   function init() {
+    startBootSplash();
     applyThemeClasses(false);
     applyBlurIntensity(getBlurIntensityPx());
     applyTransparencyIntensity(getTransparencyPct());
@@ -5686,8 +6248,10 @@
     setupPlayerNavSync();
     setupSiteIntegrations();
     setupSystemThemeWatcher();
+    watchBootUiReadiness();
   }
 
+  startBootSplash();
   installBackHandler();
 
   if (document.readyState === 'loading') {
