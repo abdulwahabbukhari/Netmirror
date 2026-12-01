@@ -1,6 +1,8 @@
 # Build and cache outputs
 build/
 dist/
+node_modules/
+coverage/
 *.apk
 *.apks
 *.aab

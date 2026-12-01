@@ -13,6 +13,7 @@
   const NM_VERSION = '3.5.5';
   const NM_BUILD = 355;
   const NM_CHANNEL = 'Beta 2';
+  const HF_AUTH_API_BASE = String(window.__HF_AUTH_API_BASE__ || '').replace(/\/+$/, '');
   const NM_HARRY_FLIX_ICON_URI = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="hf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff243b"/><stop offset=".56" stop-color="#ed174f"/><stop offset="1" stop-color="#a331ff"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter></defs><rect width="512" height="512" rx="92" fill="#101317"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="58" stroke-linecap="square" filter="url(#glow)" opacity=".8"/><path d="M153 103v306m206-306v306M153 256h206" stroke="url(#hf)" stroke-width="48" stroke-linecap="square"/><path d="M160 111v111m0 72v108m192-300v108m0 72v120" fill="none" stroke="#ff9aad" stroke-opacity=".44" stroke-width="3"/></svg>');
   const NM_APP_ICON_URI = 'data:image/jpeg;base64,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';
 
@@ -1406,6 +1407,138 @@
       color: var(--nm-subtext);
       font-size: 10px;
       font-weight: 600;
+    }
+
+    html.nm-auth-locked,
+    html.nm-auth-locked body {
+      overflow: hidden !important;
+    }
+    html.nm-auth-locked body > *:not(#nm-boot-splash) {
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+    #nm-auth-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483646;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
+      padding: 24px;
+      color: #f5f5f7;
+      background:
+        radial-gradient(circle at 50% 24%, rgba(229, 9, 20, 0.20), transparent 36%),
+        radial-gradient(circle at 84% 82%, rgba(96, 35, 142, 0.16), transparent 42%),
+        #08090d;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    #nm-auth-gate[hidden] { display: none !important; }
+    .hf-auth-card {
+      width: min(100%, 390px);
+      padding: 30px 24px 26px;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(28, 30, 37, 0.97), rgba(14, 16, 21, 0.98));
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+      text-align: center;
+    }
+    .hf-auth-mark {
+      display: grid;
+      width: 64px;
+      height: 64px;
+      place-items: center;
+      margin: 0 auto 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 19px;
+      color: #fff;
+      font-size: 37px;
+      font-weight: 950;
+      background: linear-gradient(135deg, #ff3b1f, #e61414 56%, #9a050a);
+      box-shadow: 0 12px 36px rgba(229, 9, 20, 0.32);
+    }
+    .hf-auth-title {
+      margin: 0;
+      color: #fff;
+      font-size: 25px;
+      font-weight: 850;
+      letter-spacing: -0.04em;
+    }
+    .hf-auth-copy {
+      margin: 8px 0 22px;
+      color: #9ba4b2;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .hf-auth-form { display: grid; gap: 12px; text-align: left; }
+    .hf-auth-label {
+      display: grid;
+      gap: 6px;
+      color: #c9ced8;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hf-auth-input {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid #343943;
+      border-radius: 12px;
+      outline: none;
+      color: #f5f5f7;
+      background: #0b0d11;
+      font-size: 15px;
+      -webkit-appearance: none;
+    }
+    .hf-auth-input:focus { border-color: #e73645; box-shadow: 0 0 0 3px rgba(237, 27, 47, 0.14); }
+    .hf-auth-submit {
+      min-height: 48px;
+      margin-top: 4px;
+      border: 0;
+      border-radius: 12px;
+      color: #fff;
+      background: linear-gradient(120deg, #fa3343, #cf0c20);
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .hf-auth-submit:disabled { opacity: 0.6; cursor: wait; }
+    .hf-auth-message {
+      min-height: 18px;
+      margin: 0;
+      color: #ff8791;
+      font-size: 12px;
+      text-align: center;
+    }
+    .hf-auth-activate {
+      display: inline-block;
+      margin-top: 18px;
+      color: #ff727d;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .hf-auth-activate[aria-disabled="true"] { opacity: 0.55; pointer-events: none; }
+    .hf-auth-foot {
+      margin: 18px 0 0;
+      color: #77808e;
+      font-size: 11px;
+    }
+    .nm-profile-auth-row {
+      display: flex;
+      justify-content: flex-end;
+      margin: 16px 0 24px;
+    }
+    .nm-profile-logout {
+      min-height: 42px;
+      padding: 0 16px;
+      border: 1px solid rgba(237, 27, 47, 0.35);
+      border-radius: 12px;
+      color: #ff7783;
+      background: rgba(237, 27, 47, 0.09);
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
     }
 
     #nm-boot-splash {
@@ -3616,6 +3749,9 @@
             </div>
           </div>
         </div>
+        <div class="nm-profile-auth-row">
+          <button type="button" class="nm-profile-logout" id="nm-profile-logout">Log out</button>
+        </div>
 
         <div class="nm-section-title" data-sec="downloads">Downloads</div>
         <div class="nm-profile-empty" data-sec="downloads">
@@ -3719,6 +3855,9 @@
       </div>
     `;
     document.body.appendChild(settingsDiv);
+    const profileLogout = document.getElementById('nm-profile-logout');
+    if (profileLogout) profileLogout.addEventListener('click', logoutFromApp);
+    if (window.__HF_SESSION_USER__) updateProfileSummary(window.__HF_SESSION_USER__);
 
     // Hub Subpage A: History & Library
     const libHubSub = document.createElement('div');
@@ -6100,6 +6239,292 @@
     setupSiteIntegrations();
   };
 
+  function authApiRequest(path, options) {
+    if (!HF_AUTH_API_BASE) return Promise.reject(new Error('Account service is not connected yet.'));
+    return fetch(HF_AUTH_API_BASE + path, {
+      credentials: 'include',
+      cache: 'no-store',
+      ...(options || {})
+    });
+  }
+
+  function safeActivateUrl(value) {
+    try {
+      const url = new URL(String(value || ''));
+      return url.protocol === 'https:' && url.hostname === 'wa.me' ? url.href : '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function createAuthGate() {
+    if (window.__HF_AUTH_GATE_NODE__ || !document.documentElement) return window.__HF_AUTH_GATE_NODE__;
+    const gate = document.createElement('div');
+    gate.id = 'nm-auth-gate';
+    gate.hidden = true;
+    gate.setAttribute('role', 'dialog');
+    gate.setAttribute('aria-modal', 'true');
+    gate.setAttribute('aria-label', 'Harry Flix sign in');
+    gate.addEventListener('submit', submitAuthGateForm);
+    gate.addEventListener('click', handleAuthGateClick);
+    document.documentElement.appendChild(gate);
+    window.__HF_AUTH_GATE_NODE__ = gate;
+    return gate;
+  }
+
+  function renderAuthGate(state, message) {
+    window.__HF_AUTH_STATE__ = state;
+    const gate = createAuthGate();
+    if (!gate) return;
+    if (state === 'active') {
+      gate.hidden = true;
+      gate.innerHTML = '';
+      return;
+    }
+
+    gate.hidden = false;
+    const activateUrl = safeActivateUrl(window.__HF_ACTIVATE_URL__);
+    const activateLink = activateUrl
+      ? '<a class="hf-auth-activate" href="' + escapeHtml(activateUrl) + '" data-hf-action="activate">Activate your plan</a>'
+      : '<span class="hf-auth-activate" aria-disabled="true">Activate your plan</span>';
+
+    let content = '';
+    if (state === 'loading') {
+      content = '<h1 class="hf-auth-title">Checking your account</h1><p class="hf-auth-copy">Please wait while we verify your plan.</p><div class="hf-auth-message">Connecting securely…</div>';
+    } else if (state === 'login') {
+      content = `
+        <h1 class="hf-auth-title">Welcome back</h1>
+        <p class="hf-auth-copy">Log in with the username and password given by your admin.</p>
+        <form class="hf-auth-form" id="hf-login-form">
+          <label class="hf-auth-label">Username
+            <input class="hf-auth-input" name="username" autocomplete="username" autocapitalize="none" required maxlength="32">
+          </label>
+          <label class="hf-auth-label">Password
+            <input class="hf-auth-input" name="password" type="password" autocomplete="current-password" required maxlength="128">
+          </label>
+          <button class="hf-auth-submit" type="submit">Log in</button>
+          <p class="hf-auth-message" id="hf-auth-message" role="status">${escapeHtml(message || '')}</p>
+        </form>
+        ${activateLink}
+        <p class="hf-auth-foot">Accounts are created by the Hairflix admin.</p>
+      `;
+    } else if (state === 'expired') {
+      content = `
+        <h1 class="hf-auth-title">Plan expired</h1>
+        <p class="hf-auth-copy">Your Hairflix plan has expired. Contact the admin to renew it.</p>
+        ${activateLink}
+        <p class="hf-auth-message" id="hf-auth-message" role="status">${escapeHtml(message || '')}</p>
+        <button class="hf-auth-submit" type="button" data-hf-action="retry">Check plan status</button>
+        <button class="hf-auth-submit" type="button" data-hf-action="logout">Log out</button>
+      `;
+    } else {
+      content = `
+        <h1 class="hf-auth-title">Can’t connect</h1>
+        <p class="hf-auth-copy">${escapeHtml(message || 'Check your internet connection and try again.')}</p>
+        <button class="hf-auth-submit" type="button" data-hf-action="retry">Retry</button>
+        ${activateLink}
+        <p class="hf-auth-message" id="hf-auth-message" role="status"></p>
+      `;
+    }
+
+    gate.innerHTML = '<div class="hf-auth-card"><div class="hf-auth-mark" aria-hidden="true">H</div><p class="nm-boot-name">HARRY FLIX</p>' + content + '</div>';
+  }
+
+  function updateProfileSummary(user) {
+    const screen = document.getElementById('nm-settings-screen');
+    if (!screen || !user) return;
+    const summary = screen.querySelector('.nm-profile-summary');
+    if (summary) {
+      const subtitle = summary.querySelector('.nm-item-subtitle');
+      const badge = summary.querySelector('.nm-pill-badge');
+      if (subtitle) subtitle.textContent = 'Signed in as ' + user.username;
+      if (badge) badge.textContent = 'Active';
+    }
+    const planCard = screen.querySelector('.nm-profile-plan-card');
+    if (!planCard) return;
+    const headingBadge = planCard.querySelector('.nm-profile-plan-head .nm-pill-badge');
+    const planName = planCard.querySelector('.nm-profile-plan-name');
+    const values = planCard.querySelectorAll('.nm-profile-stat-value');
+    const expiry = user.planExpiresAt ? new Date(user.planExpiresAt) : null;
+    const expiryText = expiry && !Number.isNaN(expiry.getTime())
+      ? expiry.toLocaleDateString([], { year: 'numeric', month: 'short', day: 'numeric' })
+      : '—';
+    if (headingBadge) headingBadge.textContent = 'Active';
+    if (planName) planName.textContent = (user.planName || 'Active') + ' plan';
+    if (values[0]) values[0].textContent = user.planName || 'Active';
+    if (values[1]) values[1].textContent = expiryText;
+  }
+
+  function unlockApp() {
+    if (!window.__HF_AUTHENTICATED__) return;
+    if (document.documentElement) document.documentElement.classList.remove('nm-auth-locked');
+    const gate = createAuthGate();
+    if (gate) gate.hidden = true;
+    updateProfileSummary(window.__HF_SESSION_USER__);
+  }
+
+  function lockAppForAuth(state, message) {
+    window.__HF_AUTHENTICATED__ = false;
+    if (document.documentElement) document.documentElement.classList.add('nm-auth-locked');
+    document.querySelectorAll('video, audio').forEach(function (media) {
+      try { media.pause(); } catch (e) {}
+    });
+    renderAuthGate(state, message);
+  }
+
+  async function loadActivationConfig() {
+    if (!HF_AUTH_API_BASE) return;
+    try {
+      const response = await authApiRequest('/api/public/config');
+      if (!response.ok) return;
+      const config = await response.json();
+      window.__HF_ACTIVATE_URL__ = safeActivateUrl(config.activateUrl);
+      if (window.__HF_AUTH_STATE__ && window.__HF_AUTH_STATE__ !== 'active') {
+        renderAuthGate(window.__HF_AUTH_STATE__);
+      }
+    } catch (e) {}
+  }
+
+  async function checkAuthStatus(periodic) {
+    if (!HF_AUTH_API_BASE) {
+      if (!periodic) {
+        window.__HF_AUTH_CHECK_DONE__ = true;
+        renderAuthGate('offline', 'Account service is not connected yet.');
+        releaseBootSplashWhenReady();
+      }
+      return;
+    }
+    try {
+      const response = await authApiRequest('/api/auth/session');
+      const payload = await response.json().catch(function () { return {}; });
+      if (response.ok && payload.user) {
+        window.__HF_SESSION_USER__ = payload.user;
+        window.__HF_AUTHENTICATED__ = true;
+        window.__HF_AUTH_CHECK_DONE__ = true;
+        renderAuthGate('active');
+        updateProfileSummary(payload.user);
+        if (window.__NM_BOOT_COMPLETED__) unlockApp();
+        if (!window.__HF_AUTH_RECHECK_TIMER__) {
+          window.__HF_AUTH_RECHECK_TIMER__ = setInterval(function () {
+            if (window.__HF_AUTHENTICATED__) checkAuthStatus(true);
+          }, 60000);
+        }
+        releaseBootSplashWhenReady();
+        return;
+      }
+      if (periodic && response.status !== 401 && response.status !== 403) return;
+      window.__HF_SESSION_USER__ = null;
+      window.__HF_AUTH_CHECK_DONE__ = true;
+      if (payload.code === 'PLAN_EXPIRED') {
+        lockAppForAuth('expired', payload.error);
+      } else {
+        lockAppForAuth('login', payload.code === 'ACCOUNT_DISABLED' ? 'This account is disabled. Contact the admin.' : '');
+      }
+      releaseBootSplashWhenReady();
+    } catch (e) {
+      if (periodic) return;
+      window.__HF_AUTH_CHECK_DONE__ = true;
+      lockAppForAuth('offline', 'The account service could not be reached. Check your connection and retry.');
+      releaseBootSplashWhenReady();
+    }
+  }
+
+  async function submitAuthGateForm(event) {
+    const form = event.target.closest('#hf-login-form');
+    if (!form) return;
+    event.preventDefault();
+    const button = form.querySelector('button[type="submit"]');
+    const message = document.getElementById('hf-auth-message');
+    const formData = new FormData(form);
+    button.disabled = true;
+    if (message) message.textContent = 'Signing in…';
+    try {
+      const response = await authApiRequest('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          username: formData.get('username'),
+          password: formData.get('password')
+        })
+      });
+      const payload = await response.json().catch(function () { return {}; });
+      if (!response.ok) {
+        if (response.status === 403 && payload.code === 'PLAN_EXPIRED') {
+          lockAppForAuth('expired', payload.error);
+        } else if (message) {
+          message.textContent = payload.error || 'Username or password is incorrect.';
+        }
+        return;
+      }
+      const sessionResponse = await authApiRequest('/api/auth/session');
+      const sessionPayload = await sessionResponse.json().catch(function () { return {}; });
+      if (!sessionResponse.ok || !sessionPayload.user) {
+        if (message) message.textContent = 'Could not keep a secure session. Check the connection and try again.';
+        return;
+      }
+      window.__HF_SESSION_USER__ = sessionPayload.user;
+      window.__HF_AUTHENTICATED__ = true;
+      window.__HF_AUTH_CHECK_DONE__ = true;
+      renderAuthGate('active');
+      updateProfileSummary(sessionPayload.user);
+      if (window.__NM_BOOT_COMPLETED__) unlockApp();
+      if (!window.__HF_AUTH_RECHECK_TIMER__) {
+        window.__HF_AUTH_RECHECK_TIMER__ = setInterval(function () {
+          if (window.__HF_AUTHENTICATED__) checkAuthStatus(true);
+        }, 60000);
+      }
+      releaseBootSplashWhenReady();
+    } catch (e) {
+      if (message) message.textContent = 'The account service could not be reached. Try again.';
+    } finally {
+      if (button.isConnected) button.disabled = false;
+    }
+  }
+
+  async function logoutFromApp() {
+    const button = document.getElementById('nm-profile-logout') ||
+      (window.__HF_AUTH_GATE_NODE__ && window.__HF_AUTH_GATE_NODE__.querySelector('[data-hf-action="logout"]'));
+    if (button) button.disabled = true;
+    try {
+      await authApiRequest('/api/auth/logout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: '{}'
+      });
+      window.__HF_SESSION_USER__ = null;
+      lockAppForAuth('login', 'You have signed out.');
+      window.__HF_AUTH_CHECK_DONE__ = true;
+    } catch (e) {
+      if (button) button.disabled = false;
+      showToast('Could not reach the account service; you are still signed in.');
+    }
+  }
+
+  function handleAuthGateClick(event) {
+    const action = event.target.closest('[data-hf-action]');
+    if (!action) return;
+    if (action.getAttribute('data-hf-action') === 'retry') {
+      event.preventDefault();
+      renderAuthGate('loading');
+      checkAuthStatus(false);
+    } else if (action.getAttribute('data-hf-action') === 'logout') {
+      event.preventDefault();
+      logoutFromApp();
+    }
+  }
+
+  function startAuthGate() {
+    if (!document.documentElement) return;
+    if (window.__HF_AUTH_INITIALIZED__) return;
+    window.__HF_AUTH_INITIALIZED__ = true;
+    window.__HF_AUTH_CHECK_DONE__ = false;
+    document.documentElement.classList.add('nm-auth-locked');
+    createAuthGate();
+    renderAuthGate('loading');
+    loadActivationConfig();
+    checkAuthStatus(false);
+  }
+
   function startBootSplash() {
     if (window.__NM_BOOT_COMPLETED__) return;
     if (document.getElementById('nm-boot-splash') || !document.documentElement) return;
@@ -6132,6 +6557,11 @@
       window.__NM_BOOT_RELEASE_TIMER__ = setTimeout(releaseBootSplashWhenReady, remaining);
       return;
     }
+    if (!window.__HF_AUTH_CHECK_DONE__) {
+      clearTimeout(window.__NM_BOOT_RELEASE_TIMER__);
+      window.__NM_BOOT_RELEASE_TIMER__ = setTimeout(releaseBootSplashWhenReady, 250);
+      return;
+    }
 
     window.__NM_BOOT_COMPLETED__ = true;
     const splash = document.getElementById('nm-boot-splash');
@@ -6143,6 +6573,7 @@
       window.__NM_BOOT_OBSERVER__.disconnect();
       window.__NM_BOOT_OBSERVER__ = null;
     }
+    if (window.__HF_AUTHENTICATED__) unlockApp();
   }
 
   function tryCompleteBootWhenUiExists() {
@@ -6190,6 +6621,7 @@
   // ==========================================
   function init() {
     startBootSplash();
+    startAuthGate();
     applyThemeClasses(false);
     applyBlurIntensity(getBlurIntensityPx());
     applyTransparencyIntensity(getTransparencyPct());
@@ -6209,6 +6641,7 @@
   }
 
   startBootSplash();
+  startAuthGate();
   installBackHandler();
 
   if (document.readyState === 'loading') {
